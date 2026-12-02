@@ -1,6 +1,7 @@
 import { Resend } from 'resend';
 import { contactSchema } from '../src/utils/validation.js';
 import { renderContactEmail } from '../src/utils/email.js';
+import { resolveContactRecipients } from '../src/utils/recipients.js';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -39,12 +40,14 @@ export default async function handler(req, res) {
 
   const sender = process.env.SENDER_EMAIL || 'Toromac <noreply@toromac.com>';
   const { subject, html, text } = renderContactEmail(data);
+  const { to, cc } = resolveContactRecipients();
 
   try {
     const result = await resend.emails.send({
       from: sender,
-      to: process.env.CONTACT_EMAIL.split(',').map((s) => s.trim()),
-      reply_to: data.email,
+      to,
+      ...(cc.length ? { cc } : {}),
+      replyTo: data.email,
       subject,
       html,
       text,

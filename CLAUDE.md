@@ -74,7 +74,8 @@ Crear archivo `.env.local` para desarrollo. En producción, configurar en Vercel
 
 ```
 RESEND_API_KEY=re_xxxx
-CONTACT_EMAIL=jtoro@toromac.com
+CONTACT_EMAIL=jtoro@marobera.com  # Destino de contacto y presupuesto. toromac.com aún no tiene MX (sin buzón); cambiar a jtoro@toromac.com cuando exista
+CONTACT_EMAIL_CC=jtoro@marobera.com  # Opcional: copia (CC) del formulario de contacto. Por defecto jtoro@marobera.com; se descarta si ya está en CONTACT_EMAIL
 GITHUB_TOKEN=ghp_xxxx        # Personal Access Token con permisos repo (write)
 GITHUB_REPO=usuario/toromac  # Reemplazar con el repo real
 PUBLISH_SECRET=xxxx          # Token Bearer para autenticar peticiones de n8n

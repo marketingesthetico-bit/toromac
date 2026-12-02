@@ -57,7 +57,7 @@ export default async function handler(req, res) {
     const result = await resend.emails.send({
       from: sender,
       to: process.env.CONTACT_EMAIL.split(',').map((s) => s.trim()),
-      reply_to: data.email,
+      replyTo: data.email,
       subject,
       html,
       text,
