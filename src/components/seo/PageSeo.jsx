@@ -47,10 +47,11 @@ export default function PageSeo({
       {description && <meta name="description" content={description} />}
       {noindex && <meta name="robots" content="noindex,nofollow" />}
 
-      <link rel="canonical" href={canonical} />
-      <link rel="alternate" hrefLang="es" href={alts.es} />
-      <link rel="alternate" hrefLang="en" href={alts.en} />
-      <link rel="alternate" hrefLang="x-default" href={alts.xDefault} />
+      {/* Paginas noindex (404, legales): sin canonical ni hreflang. */}
+      {!noindex && <link rel="canonical" href={canonical} />}
+      {!noindex && <link rel="alternate" hrefLang="es" href={alts.es} />}
+      {!noindex && <link rel="alternate" hrefLang="en" href={alts.en} />}
+      {!noindex && <link rel="alternate" hrefLang="x-default" href={alts.xDefault} />}
 
       <meta property="og:type" content={type} />
       <meta property="og:title" content={title} />
