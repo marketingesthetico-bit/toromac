@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import Layout from './components/layout/Layout';
 import NotFound from './pages/NotFound';
 import DesignSystem from './pages/DesignSystem';
+import LegalPage, { LEGAL_ROUTES } from './pages/LegalPage';
 
 import HomeEs from './pages/es/Home';
 import CompaniaEs from './pages/es/Compania';
@@ -76,6 +77,11 @@ export default function App() {
           <Route path="/en/news/:slug" element={<ArticleDetailEn />} />
           <Route path="/en/contact" element={<ContactEn />} />
           <Route path="/en/quote" element={<QuoteEn />} />
+
+          {/* Legales ES + EN */}
+          {LEGAL_ROUTES.map((r) => (
+            <Route key={r.path} path={r.path} element={<LegalPage doc={r.doc} lang={r.lang} />} />
+          ))}
 
           {isDev && <Route path="/_design-system" element={<DesignSystem />} />}
           <Route path="*" element={<NotFound />} />

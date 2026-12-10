@@ -48,8 +48,8 @@
   },
   "home": {
     "seo": {
-      "title": "Toromac · Maquinaria industrial para alimentación, farma y química",
-      "description": "Fabricantes de elevadores de cangilones, cintas transportadoras, tamizadoras y equipos de procesado. +40 años. Acabados sanitarios 304L / 316L. Opciones ATEX. Propuesta técnica en 48 h."
+      "title": "Toromac · Elevadores de cangilones y maquinaria industrial",
+      "description": "Fabricantes de elevadores de cangilones, cintas transportadoras y tamizadoras. +40 años. Inox 304L / 316L, opciones ATEX. Propuesta técnica en 48 h."
     },
     "hero": {
       "eyebrow": "01 / Toromac · Industria",
@@ -116,7 +116,7 @@
   "catalog": {
     "seo": {
       "title": "Catálogo de productos · Toromac · Maquinaria industrial",
-      "description": "Catálogo completo Toromac: elevadores de cangilones, cintas transportadoras, tamizadoras, equipos de procesado, cangilones CALYON. 26 productos para alimentación, farma y química."
+      "description": "Catálogo Toromac: elevadores de cangilones, cintas transportadoras, tamizadoras, equipos de procesado y cangilones CALYON para alimentación, farma y química."
     },
     "eyebrow": "Toromac · Catálogo",
     "headline": "26 equipos para industrias que no toleran errores.",
@@ -144,8 +144,8 @@
   },
   "news": {
     "seo": {
-      "title": "Novedades · Toromac · Notas técnicas para ingeniería de proceso",
-      "description": "Guías técnicas, comparativas y checklists sobre elevadores de cangilones, cintas transportadoras y equipos de procesado industrial. Contenido para ingeniería de proceso."
+      "title": "Novedades · Toromac · Guías técnicas de proceso",
+      "description": "Guías técnicas, comparativas y checklists sobre elevadores de cangilones, cintas transportadoras y equipos de procesado industrial."
     },
     "eyebrow": "Toromac · Notas técnicas",
     "headline": "Notas técnicas para ingeniería de proceso.",
@@ -195,7 +195,7 @@
   },
   "quote": {
     "seo": {
-      "title": "Solicitar presupuesto · Toromac · Maquinaria industrial a medida",
+      "title": "Solicitar presupuesto · Toromac · Maquinaria a medida",
       "description": "Solicite presupuesto técnico para elevadores de cangilones, cintas transportadoras, tamizadoras y equipos de procesado. Respuesta en 48 horas hábiles."
     },
     "breadcrumb": "Presupuesto",
@@ -262,7 +262,7 @@
   "company": {
     "seo": {
       "title": "Compañía · Toromac · Fabricante de maquinaria industrial",
-      "description": "+40 años fabricando elevadores de cangilones, cintas transportadoras y equipos de procesado para alimentación, farma y química. Diseño propio y atención técnica directa con ingeniería."
+      "description": "+40 años fabricando elevadores de cangilones, cintas transportadoras y equipos de procesado para alimentación, farma y química. Ingeniería propia."
     },
     "breadcrumb": "Compañía",
     "hero": {

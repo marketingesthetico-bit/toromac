@@ -7,7 +7,22 @@
 // Cada articulo se escribe en src/data/articles/es/<slug-es>.json y
 // src/data/articles/en/<slug-en>.json. El hook useArticles deduplica por `id`.
 
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
 export const config = { runtime: 'nodejs' };
+
+// Slugs retirados con redirect 301 en vercel.json: publicar ahí dejaría el
+// artículo inaccesible (el redirect gana). Se leen en arranque.
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+let REDIRECTED = new Set();
+try {
+  const vercel = JSON.parse(readFileSync(path.join(__dirname, '..', 'vercel.json'), 'utf8'));
+  REDIRECTED = new Set((vercel.redirects || []).map((r) => r.source.replace(/\/$/, '')));
+} catch {
+  // sin vercel.json no hay redirects que comprobar
+}
 
 const GITHUB_API = 'https://api.github.com';
 
@@ -19,22 +34,26 @@ function slugSafe(value) {
     .replace(/^-|-$/g, '');
 }
 
-async function putFile({ repo, token, path, contentObj, message }) {
-  const url = `${GITHUB_API}/repos/${repo}/contents/${path}`;
-  const headers = {
+function ghHeaders(token) {
+  return {
     Authorization: `Bearer ${token}`,
     Accept: 'application/vnd.github+json',
     'Content-Type': 'application/json',
     'User-Agent': 'toromac-publish-article',
   };
+}
 
-  // Obtener sha si el archivo ya existe (para sobrescribir en vez de fallar).
-  let sha;
-  const existing = await fetch(url, { headers });
-  if (existing.status === 200) {
-    const json = await existing.json();
-    sha = json.sha;
-  }
+// Devuelve el sha del archivo si existe en main, o null.
+async function getSha({ repo, token, path: filePath }) {
+  const res = await fetch(`${GITHUB_API}/repos/${repo}/contents/${filePath}`, { headers: ghHeaders(token) });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`GitHub GET ${filePath} failed: ${res.status}`);
+  return (await res.json()).sha;
+}
+
+async function putFile({ repo, token, path: filePath, contentObj, message, sha }) {
+  const url = `${GITHUB_API}/repos/${repo}/contents/${filePath}`;
+  const headers = ghHeaders(token);
 
   const content = Buffer.from(JSON.stringify(contentObj, null, 2) + '\n', 'utf8').toString('base64');
   const res = await fetch(url, {
@@ -45,7 +64,7 @@ async function putFile({ repo, token, path, contentObj, message }) {
 
   if (!res.ok) {
     const detail = await res.text();
-    throw new Error(`GitHub PUT ${path} failed: ${res.status} ${detail}`);
+    throw new Error(`GitHub PUT ${filePath} failed: ${res.status} ${detail}`);
   }
   return res.json();
 }
@@ -84,23 +103,42 @@ export default async function handler(req, res) {
     return res.status(400).json({ ok: false, error: 'invalid-slug' });
   }
 
+  if (REDIRECTED.has(`/novedades/${slugEs}`) || REDIRECTED.has(`/en/news/${slugEn}`)) {
+    return res.status(409).json({ ok: false, error: 'slug-redirected', slugEs, slugEn });
+  }
+
   const repo = process.env.GITHUB_REPO;
   const token = process.env.GITHUB_TOKEN;
+  const pathEs = `src/data/articles/es/${slugEs}.json`;
+  const pathEn = `src/data/articles/en/${slugEn}.json`;
+  // Sobrescribir un artículo existente solo si se pide explícitamente. Sin esta
+  // guarda, un Writer que repite keyword reescribe el mismo archivo en bucle.
+  const overwrite = body.overwrite === true;
 
   try {
+    const [shaEs, shaEn] = await Promise.all([
+      getSha({ repo, token, path: pathEs }),
+      getSha({ repo, token, path: pathEn }),
+    ]);
+    if ((shaEs || shaEn) && !overwrite) {
+      return res.status(409).json({ ok: false, error: 'already-exists', slugEs, slugEn });
+    }
+
     await putFile({
       repo,
       token,
-      path: `src/data/articles/es/${slugEs}.json`,
+      path: pathEs,
       contentObj: articleEs,
       message: `Publica artículo ES: ${slugEs}`,
+      sha: shaEs || undefined,
     });
     await putFile({
       repo,
       token,
-      path: `src/data/articles/en/${slugEn}.json`,
+      path: pathEn,
       contentObj: articleEn,
       message: `Publica artículo EN: ${slugEn}`,
+      sha: shaEn || undefined,
     });
 
     return res.status(200).json({

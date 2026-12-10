@@ -9,6 +9,9 @@ export const STATIC_ROUTE_MAP = {
   '/novedades': '/en/news',
   '/contacto': '/en/contact',
   '/presupuesto': '/en/quote',
+  '/aviso-legal': '/en/legal',
+  '/politica-privacidad': '/en/privacy',
+  '/politica-cookies': '/en/cookies',
 };
 
 const STATIC_ROUTE_MAP_REVERSE = Object.fromEntries(

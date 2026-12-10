@@ -1,13 +1,18 @@
 import { Link } from 'react-router-dom';
 import { Mail, Linkedin } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { useLang } from '../../hooks/useLang';
+import { useLang, useAlternatePath } from '../../hooks/useLang';
+import Flag from '../ui/Flag';
 import Container from '../ui/Container';
 import { ORG } from '../../utils/schema';
 
 export default function Footer() {
   const { t } = useTranslation();
   const { isEn } = useLang();
+  // Enlace permanente a la version equivalente en el otro idioma: el selector
+  // del header solo pinta su enlace con el desplegable abierto, y sin este
+  // enlace la version EN quedaba sin enlaces internos rastreables.
+  const otherPath = useAlternatePath();
   const year = new Date().getFullYear();
 
   const productLinks = isEn
@@ -116,7 +121,18 @@ export default function Footer() {
           <p className="text-xs text-white/50">
             © {year} {ORG.name}. {t('footer.rights')}
           </p>
-          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-xs">
+          <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">
+            <li>
+              <Link
+                to={otherPath}
+                hrefLang={isEn ? 'es' : 'en'}
+                lang={isEn ? 'es' : 'en'}
+                className="inline-flex items-center gap-1.5 text-white/70 hover:text-white transition-colors"
+              >
+                <Flag code={isEn ? 'es' : 'en'} className="h-3 w-[20px]" />
+                {isEn ? 'Versión en español' : 'English version'}
+              </Link>
+            </li>
             {legalLinks.map((l) => (
               <li key={l.to}>
                 <Link to={l.to} className="text-white/50 hover:text-white transition-colors">

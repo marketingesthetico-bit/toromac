@@ -1,4 +1,5 @@
 import { SITE_URL } from './seo';
+import categoriesData from '../data/products/categories.json';
 
 // Datos de empresa centralizados. Actualizar cuando Toromac confirme
 // telefono, direccion fisica y emails finales.
@@ -8,6 +9,8 @@ export const ORG = {
   url: SITE_URL,
   logo: `${SITE_URL}/images/brand/logo-toromac.svg`,
   email: 'info@toromac.com',
+  // NIF/CIF del titular: obligatorio en el aviso legal (LSSI). Pendiente de Toromac.
+  taxId: '',
   foundingYear: 1985,
   sameAs: [],
   address: {
@@ -89,7 +92,7 @@ export function productSchema(product, lang = 'es') {
     url: `${SITE_URL}${productPath}`,
     brand: { '@type': 'Brand', name: ORG.name },
     manufacturer: { '@type': 'Organization', name: ORG.name },
-    category: product.category,
+    category: categoriesData[product.category]?.label?.[lang] || product.category,
   };
 }
 

@@ -53,10 +53,10 @@ export default function QuoteEn() {
 
                 <div className="rounded-xl bg-toro-black p-5 text-white">
                   <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/60 mb-1.5">
-                    You don't need to fill everything
+                    You don&apos;t need to fill everything
                   </p>
                   <p className="text-sm leading-relaxed text-white/85">
-                    If you don't know the capacity or sector yet, leave them blank. We'll call you to scope it together.
+                    If you don&apos;t know the capacity or sector yet, leave them blank. We&apos;ll call you to scope it together.
                   </p>
                 </div>
               </div>

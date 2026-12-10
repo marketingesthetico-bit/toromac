@@ -1,5 +1,4 @@
 import { useTranslation } from 'react-i18next';
-import { ArrowRight } from 'lucide-react';
 import Container from '../ui/Container';
 import Button from '../ui/Button';
 import Eyebrow from './Eyebrow';

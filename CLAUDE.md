@@ -60,6 +60,9 @@ Gallo (Pastas), BFR Groupe / Latinpack, Grefusa, Radar Process, Oromas, Rovema, 
 - Schema.org JSON-LD: Organization, Product, Article, BreadcrumbList, FAQPage
 - hreflang `es` / `en` / `x-default` en todas las páginas
 - Meta title + description únicos por ruta y por idioma vía i18next
+- **Prerenderizado estático (SSG):** `npm run build` = `vite build` + `scripts/prerender.mjs`, que renderiza cada ruta con `src/entry-server.jsx` y escribe `dist/<ruta>.html` (Vercel los sirve con `cleanUrls`). Las URLs inexistentes reciben `dist/404.html` (404 real, noindex). Sin esto los rastreadores solo veían un HTML vacío.
+- El idioma lo decide siempre la URL (`src/i18n.js`), nunca `localStorage` ni el navegador.
+- Los listados usan el índice virtual `virtual:articles-index` (plugin en `vite.config.js`, sin `content`/`faq`); el cuerpo de cada artículo se carga bajo demanda (`useArticles.loadArticle`).
 
 ### Despliegue
 - **Vercel** — Edge Network global, HTTP/2, Brotli, SSL automático, preview deployments
@@ -274,6 +277,9 @@ Los artículos se almacenan en `src/data/articles/es/[slug].json` y `src/data/ar
   }
 }
 ```
+
+### Publicación vía API: protección anti-duplicados
+`api/publish-article.js` responde **409** si el slug ya existe (`already-exists`) o si es el origen de un redirect de `vercel.json` (`slug-redirected`). Para reescribir un artículo existente a propósito, enviar `"overwrite": true`. En el Sheet `keywords-backlog` toda fila necesita `id` numérico: el Writer ignora filas sin `id`, sin `keyword_en` o sin `producto_relacionado` (las filas sin `id` causaron un bucle de republicación jul–nov 2026).
 
 ### Cómo añadir un artículo manualmente (checklist)
 - [ ] Crear archivo `src/data/articles/es/[slug-es].json`

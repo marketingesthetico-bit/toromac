@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Clock, Calendar } from 'lucide-react';
@@ -13,6 +14,8 @@ import { useLang } from '../../hooks/useLang';
 import { useSetAlternates } from '../../hooks/useAlternates';
 import {
   getArticleBySlug,
+  getLoadedArticle,
+  loadArticle,
   getRelatedArticles,
   getCategoryLabel,
   getReadingMinutes,
@@ -37,7 +40,20 @@ export default function ArticleDetail() {
   const { slug } = useParams();
   const { t } = useTranslation();
   const { lang, isEn } = useLang();
+  // `article` = metadatos (siempre disponibles). El cuerpo y las FAQ llegan en
+  // `full`: precargado antes de prerenderizar/hidratar, o cargado aqui al
+  // navegar entre paginas dentro de la SPA.
   const article = getArticleBySlug(slug, lang);
+  const [loaded, setLoaded] = useState(null);
+  const full = article ? getLoadedArticle(article.id) || (loaded?.id === article.id ? loaded : null) : null;
+  useEffect(() => {
+    if (!article || full) return undefined;
+    let alive = true;
+    loadArticle(slug, lang).then((a) => alive && setLoaded(a));
+    return () => {
+      alive = false;
+    };
+  }, [article, full, slug, lang]);
 
   // Publica las rutas alternas para el selector de idioma (Rules of Hooks:
   // se llama siempre, con null cuando no hay articulo).
@@ -55,8 +71,8 @@ export default function ArticleDetail() {
   const title = article.title?.[lang] || article.title?.es;
   const lead = article.metaDescription?.[lang] || article.metaDescription?.es;
   const heroAlt = article.heroImageAlt?.[lang] || article.heroImageAlt?.es || title;
-  const blocks = article.content?.[lang] || article.content?.es || [];
-  const faqs = Array.isArray(article.faq) ? article.faq : [];
+  const blocks = full?.content?.[lang] || full?.content?.es || [];
+  const faqs = Array.isArray(full?.faq) ? full.faq : [];
   const toc = buildToc(blocks);
   const categoryLabel = getCategoryLabel(article.category, lang);
   const minutes = getReadingMinutes(article, lang);

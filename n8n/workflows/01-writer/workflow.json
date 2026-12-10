@@ -16,7 +16,10 @@
       "name": "Schedule Trigger",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
-      "position": [-1200, 0],
+      "position": [
+        -1200,
+        0
+      ],
       "notes": "Lunes y Jueves 09:00 UTC"
     },
     {
@@ -32,23 +35,18 @@
           "value": "keywords-backlog",
           "mode": "name"
         },
-        "filtersUI": {
-          "values": [
-            {
-              "lookupColumn": "estado",
-              "lookupValue": "pendiente"
-            }
-          ]
-        },
         "options": {
           "returnFirstMatch": false
         }
       },
       "id": "11111111-1111-1111-1111-111111110002",
-      "name": "Read Backlog (pendiente)",
+      "name": "Read Backlog (todas)",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [-1000, 0],
+      "position": [
+        -1000,
+        0
+      ],
       "credentials": {
         "googleApi": {
           "id": "PENDING_REBIND",
@@ -58,13 +56,16 @@
     },
     {
       "parameters": {
-        "jsCode": "// Selecciona la fila pendiente con mayor prioridad. Si no hay, devuelve vacío.\nconst rows = $input.all().map(i => i.json);\nconst priorityRank = { alta: 3, media: 2, baja: 1 };\nconst pending = rows\n  .filter(r => (r.estado || '').toLowerCase() === 'pendiente')\n  .sort((a, b) => {\n    const pa = priorityRank[(a.prioridad || '').toLowerCase()] || 0;\n    const pb = priorityRank[(b.prioridad || '').toLowerCase()] || 0;\n    if (pb !== pa) return pb - pa;\n    return Number(a.id || 0) - Number(b.id || 0);\n  });\nif (pending.length === 0) return [];\nconst row = pending[0];\nreturn [{ json: row }];"
+        "jsCode": "// Selecciona la fila pendiente con mayor prioridad, con guardas anti-bucle:\n// - Solo filas con id numérico: Lock Row y Mark Published hacen match por id.\n//   Una fila sin id nunca se puede marcar y se reprocesaría en cada ejecución\n//   (causa del bucle jul-nov 2026 con \"cinta transportadora industrial\").\n// - Exige keyword_en y producto_relacionado (el artículo es bilingüe y lleva CTA).\n// - Descarta keywords que ya estén publicadas o en proceso (plural/acentos normalizados).\nconst norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').split(/\\s+/).filter(Boolean).map((w) => w.replace(/(es|s)$/, '')).join(' ');\nconst rows = $input.all().map(i => i.json);\nconst priorityRank = { alta: 3, media: 2, baja: 1 };\nconst done = new Set(rows\n  .filter(r => ['publicado', 'en_proceso'].includes(String(r.estado || '').toLowerCase()))\n  .map(r => norm(r.keyword_es)));\nconst pending = rows\n  .filter(r => String(r.estado || '').toLowerCase() === 'pendiente')\n  .filter(r => /^\\d+$/.test(String(r.id || '').trim()))\n  .filter(r => String(r.keyword_es || '').trim() && String(r.keyword_en || '').trim() && String(r.producto_relacionado || '').trim())\n  .filter(r => !done.has(norm(r.keyword_es)))\n  .sort((a, b) => {\n    const pa = priorityRank[String(a.prioridad || '').toLowerCase()] || 0;\n    const pb = priorityRank[String(b.prioridad || '').toLowerCase()] || 0;\n    if (pb !== pa) return pb - pa;\n    return Number(a.id) - Number(b.id);\n  });\nif (pending.length === 0) return [];\nreturn [{ json: pending[0] }];"
       },
       "id": "11111111-1111-1111-1111-111111110003",
       "name": "Pick Top Pending",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [-800, 0]
+      "position": [
+        -800,
+        0
+      ]
     },
     {
       "parameters": {
@@ -92,7 +93,10 @@
       "name": "IF Has Keyword",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
-      "position": [-600, 0]
+      "position": [
+        -600,
+        0
+      ]
     },
     {
       "parameters": {
@@ -102,7 +106,10 @@
       "name": "Build Lock Data",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [-500, -100]
+      "position": [
+        -500,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -121,7 +128,9 @@
         "columns": {
           "mappingMode": "autoMapInputData",
           "value": {},
-          "matchingColumns": ["id"],
+          "matchingColumns": [
+            "id"
+          ],
           "schema": []
         },
         "options": {}
@@ -130,7 +139,10 @@
       "name": "Lock Row (en_proceso)",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [-400, -100],
+      "position": [
+        -400,
+        -100
+      ],
       "credentials": {
         "googleApi": {
           "id": "PENDING_REBIND",
@@ -145,8 +157,14 @@
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
-            { "name": "X-API-KEY", "value": "={{ $env.TOROMAC_SERPER_API_KEY }}" },
-            { "name": "Content-Type", "value": "application/json" }
+            {
+              "name": "X-API-KEY",
+              "value": "={{ $env.TOROMAC_SERPER_API_KEY }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
           ]
         },
         "sendBody": true,
@@ -158,7 +176,10 @@
       "name": "SERPer ES",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [-200, -100]
+      "position": [
+        -200,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -168,7 +189,10 @@
       "name": "Parse SERP",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [0, -100]
+      "position": [
+        0,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -179,8 +203,14 @@
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
-            { "name": "anthropic-version", "value": "2023-06-01" },
-            { "name": "content-type", "value": "application/json" }
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
           ]
         },
         "sendBody": true,
@@ -194,7 +224,10 @@
       "name": "Write Bilingual Article (Claude Sonnet)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [200, -100],
+      "position": [
+        200,
+        -100
+      ],
       "credentials": {
         "anthropicApi": {
           "id": "PENDING_REBIND",
@@ -210,7 +243,10 @@
       "name": "Parse Article JSON",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [400, -100]
+      "position": [
+        400,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -219,8 +255,14 @@
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
-            { "name": "Authorization", "value": "=Bearer {{ $env.TOROMAC_PUBLISH_SECRET }}" },
-            { "name": "Content-Type", "value": "application/json" }
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.TOROMAC_PUBLISH_SECRET }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
           ]
         },
         "sendBody": true,
@@ -232,7 +274,10 @@
       "name": "POST /api/publish-article",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [600, -100]
+      "position": [
+        600,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -242,7 +287,10 @@
       "name": "Build Publish Data",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [700, -100]
+      "position": [
+        700,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -261,7 +309,9 @@
         "columns": {
           "mappingMode": "autoMapInputData",
           "value": {},
-          "matchingColumns": ["id"],
+          "matchingColumns": [
+            "id"
+          ],
           "schema": []
         },
         "options": {}
@@ -270,7 +320,10 @@
       "name": "Mark Published",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [800, -100],
+      "position": [
+        800,
+        -100
+      ],
       "credentials": {
         "googleApi": {
           "id": "PENDING_REBIND",
@@ -286,7 +339,10 @@
       "name": "Build Writer Changelog",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [900, -100]
+      "position": [
+        900,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -314,7 +370,10 @@
       "name": "Append Changelog",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [1000, -100],
+      "position": [
+        1000,
+        -100
+      ],
       "credentials": {
         "googleApi": {
           "id": "PENDING_REBIND",
@@ -332,7 +391,10 @@
       "name": "Telegram Success",
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
-      "position": [1200, -100],
+      "position": [
+        1200,
+        -100
+      ],
       "credentials": {
         "telegramApi": {
           "id": "PENDING_REBIND",
@@ -343,52 +405,170 @@
   ],
   "connections": {
     "Schedule Trigger": {
-      "main": [[{ "node": "Read Backlog (pendiente)", "type": "main", "index": 0 }]]
-    },
-    "Read Backlog (pendiente)": {
-      "main": [[{ "node": "Pick Top Pending", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Read Backlog (todas)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Pick Top Pending": {
-      "main": [[{ "node": "IF Has Keyword", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "IF Has Keyword",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "IF Has Keyword": {
       "main": [
-        [{ "node": "Build Lock Data", "type": "main", "index": 0 }],
+        [
+          {
+            "node": "Build Lock Data",
+            "type": "main",
+            "index": 0
+          }
+        ],
         []
       ]
     },
     "Build Lock Data": {
-      "main": [[{ "node": "Lock Row (en_proceso)", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Lock Row (en_proceso)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Lock Row (en_proceso)": {
-      "main": [[{ "node": "SERPer ES", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "SERPer ES",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "SERPer ES": {
-      "main": [[{ "node": "Parse SERP", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Parse SERP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Parse SERP": {
-      "main": [[{ "node": "Write Bilingual Article (Claude Sonnet)", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Write Bilingual Article (Claude Sonnet)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Write Bilingual Article (Claude Sonnet)": {
-      "main": [[{ "node": "Parse Article JSON", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Parse Article JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Parse Article JSON": {
-      "main": [[{ "node": "POST /api/publish-article", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "POST /api/publish-article",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "POST /api/publish-article": {
-      "main": [[{ "node": "Build Publish Data", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Build Publish Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Build Publish Data": {
-      "main": [[{ "node": "Mark Published", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Mark Published",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Mark Published": {
-      "main": [[{ "node": "Build Writer Changelog", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Build Writer Changelog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Build Writer Changelog": {
-      "main": [[{ "node": "Append Changelog", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Append Changelog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     },
     "Append Changelog": {
-      "main": [[{ "node": "Telegram Success", "type": "main", "index": 0 }]]
+      "main": [
+        [
+          {
+            "node": "Telegram Success",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Backlog (todas)": {
+      "main": [
+        [
+          {
+            "node": "Pick Top Pending",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "settings": {

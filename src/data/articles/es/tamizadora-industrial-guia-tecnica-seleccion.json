@@ -5,9 +5,9 @@
     "en": "industrial-sifter-technical-selection-guide"
   },
   "publishedAt": "2026-06-25T13:04:18.027Z",
-  "updatedAt": "2026-06-25T13:04:18.027Z",
+  "updatedAt": "2026-12-10T10:47:37.874Z",
   "author": "Equipo Toromac",
-  "category": "elevacion-transporte",
+  "category": "procesado",
   "relatedProduct": "tamizadora-centrifuga-tc1000",
   "title": {
     "es": "Tamizadora Industrial: Guía Técnica de Selección y Aplicaciones",
@@ -24,12 +24,12 @@
   },
   "seo": {
     "es": {
-      "title": "Tamizadora Industrial | Guía Técnica Toromac",
-      "description": "Análisis técnico de tamizadoras industriales: tipos, criterios de selección, capacidades y aplicaciones en alimentación, farma y química."
+      "title": "Tamizadora industrial: tipos, capacidad y selección | Toromac",
+      "description": "Tamizadoras industriales y tamices centrífugos: tipos, mallas, capacidad hasta 12 t/h y criterios de selección para alimentación, farma y química."
     },
     "en": {
-      "title": "Industrial Sifter | Toromac Technical Guide",
-      "description": "Technical analysis of industrial sifters: types, selection criteria, capacities and applications in food, pharma and chemical industries."
+      "title": "Industrial sifter: types, capacity and selection | Toromac",
+      "description": "Industrial sifters and centrifugal sieves: types, mesh, capacity up to 12 t/h and selection criteria for food, pharma and chemical plants."
     }
   },
   "content": {

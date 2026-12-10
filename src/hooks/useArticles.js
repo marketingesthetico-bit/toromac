@@ -1,20 +1,18 @@
+import ARTICLES_INDEX from 'virtual:articles-index';
 import { getCategoryLabel } from './useProducts';
 
-// Carga todos los articulos (objetos bilingues) desde src/data/articles/**.
-// Cada articulo se almacena una sola vez como objeto bilingue; el glob recorre
-// las subcarpetas es/ y en/ y se deduplica por `id` (n8n puede escribir en
-// ambas carpetas, ver api/publish-article.js).
-const modules = import.meta.glob('../data/articles/**/*.json', { eager: true });
-
-const byId = new Map();
-for (const mod of Object.values(modules)) {
-  const a = mod?.default ?? mod;
-  if (a && a.id && !byId.has(a.id)) byId.set(a.id, a);
-}
-
-const ARTICLES = [...byId.values()].sort(
+// Metadatos de todos los articulos (titulo, slug, fechas, imagen, SEO...) sin
+// el cuerpo. Los genera el plugin `articlesIndex` de vite.config.js a partir de
+// src/data/articles/{es,en}/*.json, deduplicando por `id` (n8n escribe el mismo
+// articulo bilingue en ambas carpetas, ver api/publish-article.js).
+const ARTICLES = [...ARTICLES_INDEX].sort(
   (a, b) => new Date(b.publishedAt || 0) - new Date(a.publishedAt || 0)
 );
+
+// El cuerpo (`content`, `faq`) de cada articulo va en su propio chunk y se
+// carga bajo demanda.
+const loaders = import.meta.glob('../data/articles/*/*.json', { import: 'default' });
+const cache = new Map();
 
 export function getAllArticles() {
   return ARTICLES;
@@ -33,7 +31,32 @@ export function getArticleBySlug(slug, lang = 'es') {
   return ARTICLES.find((a) => a.slug?.[lang] === slug || a.id === slug);
 }
 
-export function getRelatedArticles(article, lang = 'es', limit = 3) {
+// Articulo completo si ya esta cargado (sincrono, para render e hidratacion).
+export function getLoadedArticle(id) {
+  return cache.get(id) || null;
+}
+
+// Carga el articulo completo. Devuelve null si el slug no existe.
+export async function loadArticle(slug, lang = 'es') {
+  const meta = getArticleBySlug(slug, lang);
+  if (!meta) return null;
+  if (cache.has(meta.id)) return cache.get(meta.id);
+  const load = loaders[`../data/articles/${meta.file}`];
+  if (!load) return null;
+  const full = await load();
+  cache.set(meta.id, full);
+  return full;
+}
+
+// Precarga el articulo de una ruta de detalle antes de renderizar/hidratar,
+// para que el HTML prerenderizado y el primer render del cliente coincidan.
+export function preloadForPath(pathname) {
+  const m = /^\/(novedades|en\/news)\/([^/]+)\/?$/.exec(pathname || '');
+  if (!m) return Promise.resolve(null);
+  return loadArticle(decodeURIComponent(m[2]), m[1] === 'novedades' ? 'es' : 'en').catch(() => null);
+}
+
+export function getRelatedArticles(article, _lang = 'es', limit = 3) {
   if (!article) return [];
   const sameCategory = ARTICLES.filter(
     (a) => a.id !== article.id && a.category === article.category
@@ -61,14 +84,7 @@ export function getArticleCategories() {
 
 export { getCategoryLabel };
 
-// Lectura estimada en minutos a partir del contenido (bloques tipados).
+// Lectura estimada en minutos (precalculada en el indice de articulos).
 export function getReadingMinutes(article, lang = 'es') {
-  const blocks = article?.content?.[lang] || article?.content?.es || [];
-  let words = 0;
-  for (const b of blocks) {
-    if (b.text) words += b.text.split(/\s+/).length;
-    if (Array.isArray(b.items)) words += b.items.join(' ').split(/\s+/).length;
-    if (Array.isArray(b.rows)) words += b.rows.flat().join(' ').split(/\s+/).length;
-  }
-  return Math.max(1, Math.round(words / 200));
+  return article?.readingMinutes?.[lang] || article?.readingMinutes?.es || 1;
 }

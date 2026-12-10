@@ -40,7 +40,7 @@ export function getProductById(id) {
   return productsData.find((p) => p.id === id);
 }
 
-export function getRelatedProducts(product, lang = 'es', limit = 3) {
+export function getRelatedProducts(product, _lang = 'es', limit = 3) {
   if (!product) return [];
   return productsData
     .filter((p) => p.id !== product.id && p.category === product.category)

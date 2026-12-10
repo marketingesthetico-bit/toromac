@@ -44,4 +44,4 @@ public/images/   products/, articles/
 
 - ES por defecto: `/`, `/productos/`, `/novedades/`, etc.
 - EN bajo prefijo: `/en/`, `/en/products/`, `/en/news/`, etc.
-- Detección por path → localStorage → navegador. Persistencia en `localStorage` con clave `toromac-lang`.
+- El idioma lo decide siempre la URL (`src/i18n.js`). Cada ruta se prerenderiza a HTML estático en el build (`scripts/prerender.mjs`).

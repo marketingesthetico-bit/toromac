@@ -13,7 +13,16 @@ module.exports = {
   plugins: ['react-refresh'],
   rules: {
     'react/prop-types': 'off',
+    // React 18 no conoce fetchPriority: se usa el atributo HTML en minusculas.
+    'react/no-unknown-property': ['error', { ignore: ['fetchpriority'] }],
     'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
     'no-unused-vars': ['warn', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
   },
+  overrides: [
+    // Modulos de hooks/bloques que exportan componente + helpers a proposito.
+    {
+      files: ['src/hooks/useAlternates.jsx', 'src/components/marketing/ArticleBlocks.jsx', 'src/pages/LegalPage.jsx'],
+      rules: { 'react-refresh/only-export-components': 'off' },
+    },
+  ],
 };

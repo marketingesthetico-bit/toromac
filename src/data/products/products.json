@@ -101,12 +101,12 @@
     },
     "seo": {
       "es": {
-        "title": "Elevador de Cangilones Tipo Z Industrial 50 m³/h | Toromac",
-        "description": "Fabricantes de elevadores de cangilones tipo Z. Hasta 50 m³/h, acero inoxidable 304L / 316L, bajo consumo. Soluciones a medida para alimentación, química y farma."
+        "title": "Elevador de cangilones tipo Z hasta 50 m³/h | Toromac",
+        "description": "Fabricantes de elevadores de cangilones tipo Z. Hasta 50 m³/h, inox 304L / 316L, bajo consumo. Soluciones a medida para alimentación, química y farma."
       },
       "en": {
-        "title": "Z-Type Bucket Elevator Industrial 50 m³/h | Toromac",
-        "description": "Manufacturers of Z-type bucket elevators. Up to 50 m³/h, 304L / 316L stainless steel, low energy. Custom solutions for food, chemical and pharma industries."
+        "title": "Z Bucket Elevator (Z-Type) up to 50 m³/h | Toromac",
+        "description": "Z bucket elevator manufacturer: Z-type design up to 50 m³/h, 304L/316L stainless steel, low energy. Custom-built for food, pharma and chemical lines."
       }
     }
   },
@@ -188,7 +188,7 @@
     "seo": {
       "es": {
         "title": "Elevador de Cangilones Tipo C 50 m³/h | Toromac",
-        "description": "Elevador de cangilones tipo C con cadena central y recorrido vertical cerrado. Hasta 50 m³/h. Acero 304L / 316L. Para industria harinera, agroalimentaria y química."
+        "description": "Elevador de cangilones tipo C con cadena y recorrido vertical cerrado. Hasta 50 m³/h. Inox 304L / 316L. Para industria harinera, agroalimentaria y química."
       },
       "en": {
         "title": "C-Type Bucket Elevator 50 m³/h | Toromac",
@@ -266,7 +266,7 @@
     "seo": {
       "es": {
         "title": "Elevador de Cangilones Tipo O Oval | Toromac",
-        "description": "Elevador tipo O con recorrido oval cerrado. Combina elevación y transporte horizontal hasta 50 m³/h. Ideal para producto frágil en alimentación, farma y química."
+        "description": "Elevador tipo O con recorrido oval cerrado. Combina elevación y transporte horizontal hasta 50 m³/h. Para producto frágil en alimentación, farma y química."
       },
       "en": {
         "title": "O-Type Bucket Elevator Oval Path | Toromac",
@@ -501,11 +501,11 @@
     },
     "seo": {
       "es": {
-        "title": "Tornillo Sin Fin Elevador con Tolva Industrial | Toromac",
+        "title": "Elevador de tornillo sin fin con tolva | Toromac",
         "description": "Elevador sin-fin para polvos, granulados y productos semihúmedos hasta 50%. Tolva integrada, sellado higiénico opcional. Inclinación 0–90°. Hasta 15 m³/h."
       },
       "en": {
-        "title": "Screw Conveyor Elevator with Hopper Industrial | Toromac",
+        "title": "Screw Conveyor Elevator with Hopper | Toromac",
         "description": "Screw conveyor for powders, granulates and semi-moist product up to 50%. Integrated hopper, optional hygienic sealing. 0–90° incline. Up to 15 m³/h."
       }
     }
@@ -594,11 +594,11 @@
     },
     "seo": {
       "es": {
-        "title": "Cinta Transportadora Industrial FDA | Toromac",
+        "title": "Cinta transportadora industrial a medida | Toromac",
         "description": "Cintas transportadoras industriales a medida con banda alimentaria FDA. Anchura 300–1.200 mm, configuración modular horizontal, inclinada o con elevación."
       },
       "en": {
-        "title": "Industrial Belt Conveyor FDA Food-Grade | Toromac",
+        "title": "Industrial Belt Conveyor, Custom-Built | Toromac",
         "description": "Custom industrial belt conveyors with FDA food-grade belt. Width 300–1,200 mm, modular configuration horizontal, inclined or with lift."
       }
     }
@@ -1174,8 +1174,8 @@
     "image": "/images/products/tamizadora-centrifuga-tc1000.jpg",
     "imageAlt": { "es": "Tamizadora centrífuga industrial TC1000 acero inoxidable Toromac", "en": "TC1000 Toromac stainless steel industrial centrifugal sifter" },
     "seo": {
-      "es": { "title": "Tamizadora Centrífuga TC1000 Industrial 12 t/h | Toromac", "description": "Tamiz centrífugo industrial TC1000 hasta 12 t/h, diámetro 1.000 mm. Acero inoxidable. Para alimentación, farma y química con opciones ATEX." },
-      "en": { "title": "Centrifugal Sifter TC1000 Industrial 12 t/h | Toromac", "description": "TC1000 industrial centrifugal sifter up to 12 t/h, 1,000 mm diameter. Stainless steel. For food, pharma and chemical with ATEX options." }
+      "es": { "title": "Tamizadora industrial centrífuga TC1000 – 12 t/h | Toromac", "description": "Tamiz centrífugo industrial TC1000 hasta 12 t/h, diámetro 1.000 mm. Acero inoxidable. Para alimentación, farma y química con opciones ATEX." },
+      "en": { "title": "Industrial Centrifugal Sifter TC1000 – 12 t/h | Toromac", "description": "TC1000 industrial centrifugal sifter up to 12 t/h, 1,000 mm diameter. Stainless steel. For food, pharma and chemical with ATEX options." }
     }
   },
   {

@@ -5,31 +5,31 @@
     "en": "industrial-conveyor-belt"
   },
   "publishedAt": "2026-07-27T13:04:09.186Z",
-  "updatedAt": "2026-07-27T13:04:09.186Z",
+  "updatedAt": "2026-12-10T10:45:32.593Z",
   "author": "Equipo Toromac",
   "category": "elevacion-transporte",
-  "relatedProduct": "",
+  "relatedProduct": "cinta-transportadora-banda-industrial",
   "title": {
-    "es": "Cinta transportadora industrial",
-    "en": "Industrial conveyor belt"
+    "es": "Cinta transportadora industrial: tipos, cálculo y criterios de selección",
+    "en": "Industrial conveyor belt: types, sizing and selection criteria"
   },
   "metaDescription": {
     "es": "Análisis técnico de cintas transportadoras industriales: tipologías, componentes, dimensionamiento y criterios de selección para aplicaciones críticas.",
     "en": "Technical analysis of industrial conveyor belts: typologies, components, sizing and selection criteria for critical applications."
   },
-  "heroImage": "/images/products/cinta-transportadora-industrial.jpg",
+  "heroImage": "/images/products/cinta-transportadora-banda-industrial.jpg",
   "heroImageAlt": {
     "es": "Cinta transportadora industrial en instalación de procesado",
     "en": "Industrial conveyor belt in processing facility"
   },
   "seo": {
     "es": {
-      "title": "Cinta transportadora industrial | Guía técnica Toromac",
-      "description": "Análisis técnico de cintas transportadoras industriales: tipologías, componentes, dimensionamiento y criterios de selección para aplicaciones críticas."
+      "title": "Cinta transportadora industrial: tipos y cálculo | Toromac",
+      "description": "Cintas transportadoras industriales: tipos de banda, cálculo de capacidad, normativa alimentaria, mantenimiento y criterios de selección."
     },
     "en": {
-      "title": "Industrial conveyor belt | Toromac technical guide",
-      "description": "Technical analysis of industrial conveyor belts: typologies, components, sizing and selection criteria for critical applications."
+      "title": "Industrial conveyor belt: types and sizing | Toromac",
+      "description": "Industrial conveyor belts: belt types, capacity calculation, food-contact regulations, maintenance and selection criteria."
     }
   },
   "content": {
@@ -199,6 +199,93 @@
       {
         "type": "callout",
         "text": "Criterio de decisión técnico-económica: el coste total de propiedad (TCO) a 10 años de una cinta transportadora se distribuye aproximadamente en 15-20% inversión inicial, 40-50% energía consumida, 25-30% mantenimiento y recambios, y 10-15% paradas no programadas. Optimizar la eficiencia energética mediante rodillos de baja fricción y motores IE3/IE4 puede reducir el TCO hasta un 18%."
+      },
+      {
+        "type": "h2",
+        "text": "Cinta o elevador de cangilones: cuándo cada uno"
+      },
+      {
+        "type": "p",
+        "text": "La pregunta más frecuente al diseñar una línea es si usar una cinta o un elevador de cangilones. La respuesta depende del desnivel a salvar."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Necesidad",
+          "Cinta transportadora",
+          "Elevador de cangilones"
+        ],
+        "rows": [
+          [
+            "Transporte horizontal",
+            "Óptimo",
+            "No aplica"
+          ],
+          [
+            "Inclinación suave",
+            "Sí, con banda de perfiles",
+            "No necesario"
+          ],
+          [
+            "Elevación vertical",
+            "Limitada",
+            "Óptimo"
+          ],
+          [
+            "Ocupación en planta",
+            "Mayor en horizontal",
+            "Reducida en vertical"
+          ],
+          [
+            "Producto frágil en altura",
+            "Limitado",
+            "Muy bueno (tipo Z)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "En muchas plantas, cinta y elevador no compiten: se combinan. La cinta cubre el transporte horizontal y el elevador de cangilones salva el desnivel. Toromac fabrica ambos como parte de la misma línea de elevación y transporte, lo que facilita la integración."
+      },
+      {
+        "type": "h2",
+        "text": "Empalmes de banda"
+      },
+      {
+        "type": "p",
+        "text": "La banda sin fin se cierra mediante un empalme, y el tipo de empalme afecta a la durabilidad y a la higiene. El empalme vulcanizado, en caliente o en frío, crea una unión continua, lisa y resistente, preferible en alimentación por su facilidad de limpieza y por no tener elementos que retengan producto. El empalme mecánico por grapas es más rápido de instalar y reparar, pero deja una junta que puede acumular producto y es menos adecuada en sectores higiénicos. La elección del empalme forma parte de la especificación de la banda."
+      },
+      {
+        "type": "h2",
+        "text": "Transporte inclinado y bandas especiales"
+      },
+      {
+        "type": "p",
+        "text": "Cuando la cinta debe ganar altura, el ángulo máximo lo limita el deslizamiento del producto sobre la banda. Con banda lisa la inclinación práctica es reducida; con bandas de perfiles, tacos o nervios transversales se alcanzan ángulos mayores reteniendo el producto entre los relieves. Para producto a granel que debe subir mucho, llega un punto en que un elevador de cangilones es más eficiente que forzar la inclinación de una cinta. La frontera entre ambas soluciones es una decisión de proyecto que depende del ángulo, el producto y el caudal."
+      },
+      {
+        "type": "p",
+        "text": "Existen además bandas especiales para casos concretos: bandas con bordes de contención para evitar derrames laterales, bandas de malla metálica para procesos térmicos de horneado, secado o enfriamiento, y bandas modulares con tacos para transporte de producto suelto en pendiente."
+      },
+      {
+        "type": "h2",
+        "text": "Eficiencia energética"
+      },
+      {
+        "type": "p",
+        "text": "La cinta transportadora es uno de los métodos de transporte más eficientes en energía por unidad de producto movido, especialmente en horizontal. Ajustar la velocidad al caudal real con variador, evitar tramos innecesariamente largos y mantener la banda bien tensada y alineada reduce el consumo y el desgaste. Frente al transporte neumático, la cinta consume mucho menos para mover el mismo producto en horizontal."
+      },
+      {
+        "type": "p",
+        "text": "El estado mecánico influye directamente en el consumo: rodillos agarrotados, banda desalineada o tensión incorrecta obligan al motor a trabajar más para mover la misma carga. Un mantenimiento que mantenga la cinta en buen estado no solo evita averías, también reduce la factura energética a lo largo de la vida del equipo."
+      },
+      {
+        "type": "h2",
+        "text": "Errores frecuentes en la selección"
+      },
+      {
+        "type": "p",
+        "text": "Al especificar una cinta, los errores más comunes son elegir la velocidad demasiado alta —que provoca derrames y rotura— en lugar de ampliar el ancho de banda, subestimar los requisitos de higiene del sector y, sobre todo, optar por una cinta cuando el desnivel a salvar pide en realidad un elevador de cangilones. Definir producto, recorrido, caudal e higiene antes de comparar equipos evita estos errores y da ofertas comparables."
       },
       {
         "type": "h2",
@@ -394,6 +481,93 @@
       },
       {
         "type": "h2",
+        "text": "Conveyor or bucket elevator: when each one"
+      },
+      {
+        "type": "p",
+        "text": "The most frequent question when designing a line is whether to use a conveyor or a bucket elevator. The answer depends on the height to be overcome."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Need",
+          "Conveyor belt",
+          "Bucket elevator"
+        ],
+        "rows": [
+          [
+            "Horizontal transport",
+            "Optimal",
+            "Not applicable"
+          ],
+          [
+            "Gentle incline",
+            "Yes, with profiled belt",
+            "Not needed"
+          ],
+          [
+            "Vertical lifting",
+            "Limited",
+            "Optimal"
+          ],
+          [
+            "Floor footprint",
+            "Larger horizontally",
+            "Reduced vertically"
+          ],
+          [
+            "Fragile product at height",
+            "Limited",
+            "Very good (Z-type)"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "In many plants, conveyor and elevator do not compete: they combine. The conveyor covers horizontal transport and the bucket elevator overcomes the height. Toromac manufactures both as part of the same elevation and transport line, which eases integration."
+      },
+      {
+        "type": "h2",
+        "text": "Belt splices"
+      },
+      {
+        "type": "p",
+        "text": "The endless belt is closed with a splice, and the splice type affects durability and hygiene. The vulcanised splice, hot or cold, creates a continuous, smooth and strong joint, preferable in food for its ease of cleaning and for having no elements that retain product. The mechanical splice with clips is faster to install and repair, but leaves a joint that can accumulate product and is less suitable in hygienic sectors. The splice choice is part of the belt specification."
+      },
+      {
+        "type": "h2",
+        "text": "Inclined transport and special belts"
+      },
+      {
+        "type": "p",
+        "text": "When the conveyor must gain height, the maximum angle is limited by product sliding on the belt. With a smooth belt the practical incline is small; with profiled, cleated or transverse-ribbed belts greater angles are reached by retaining product between the reliefs. For bulk product that must rise a lot, there comes a point where a bucket elevator is more efficient than forcing a conveyor's incline. The boundary between the two solutions is a project decision depending on angle, product and throughput."
+      },
+      {
+        "type": "p",
+        "text": "There are also special belts for specific cases: belts with containment edges to prevent side spillage, wire-mesh belts for thermal processes of baking, drying or cooling, and modular belts with cleats for transporting loose product on a slope."
+      },
+      {
+        "type": "h2",
+        "text": "Energy efficiency"
+      },
+      {
+        "type": "p",
+        "text": "The conveyor belt is one of the most energy-efficient transport methods per unit of product moved, especially horizontally. Matching speed to real throughput with a variable frequency drive, avoiding unnecessarily long runs and keeping the belt well tensioned and aligned reduces consumption and wear. Compared with pneumatic conveying, the conveyor consumes far less to move the same product horizontally."
+      },
+      {
+        "type": "p",
+        "text": "Mechanical condition directly affects consumption: seized rollers, a misaligned belt or incorrect tension force the motor to work harder to move the same load. Maintenance that keeps the conveyor in good condition not only prevents breakdowns, it also reduces the energy bill over the life of the equipment."
+      },
+      {
+        "type": "h2",
+        "text": "Common selection mistakes"
+      },
+      {
+        "type": "p",
+        "text": "When specifying a conveyor, the most common mistakes are choosing too high a speed —which causes spillage and breakage— instead of widening the belt, underestimating the sector's hygiene requirements and, above all, opting for a conveyor when the height to overcome actually calls for a bucket elevator. Defining product, path, throughput and hygiene before comparing units avoids these mistakes and gives comparable offers."
+      },
+      {
+        "type": "h2",
         "text": "Predictive maintenance and expected service life"
       },
       {
@@ -478,28 +652,62 @@
         "es": "El sistema de tensado debe proporcionar tensión mínima T₁ en el lado flojo que cumpla dos condiciones: (1) Evitar deslizamiento en tambor motriz: T₁ ≥ F_u / (e^(μα) - 1), donde F_u es fuerza tangencial, μ coeficiente de fricción banda-tambor (0,35-0,45) y α ángulo de abrace (180°-220°). (2) Limitar flecha entre rodillos: flecha máxima = 0,01 × espaciamiento para materiales ligeros, 0,005 × espaciamiento para pesados. El recorrido de tensado debe ser mínimo 0,015 × longitud total de banda para compensar elongación elástica y variaciones térmicas. En instalaciones >50 m, sistemas automáticos con cilindros neumáticos (4-6 bar) o contrapesos (masa = 1,5-2,0% de masa total de banda) resultan preferibles.",
         "en": "The tensioning system must provide minimum tension T₁ on slack side meeting two conditions: (1) Prevent drive drum slippage: T₁ ≥ F_u / (e^(μα) - 1), where F_u is tangential force, μ belt-drum friction coefficient (0.35-0.45) and α wrap angle (180°-220°). (2) Limit sag between rollers: maximum sag = 0.01 × spacing for light materials, 0.005 × spacing for heavy ones. Tensioning stroke must be minimum 0.015 × total belt length to compensate elastic elongation and thermal variations. In installations >50 m, automatic systems with pneumatic cylinders (4-6 bar) or counterweights (mass = 1.5-2.0% of total belt mass) prove preferable."
       }
+    },
+    {
+      "question": {
+        "es": "¿Hasta qué inclinación puede trabajar una cinta?",
+        "en": "Up to what incline can a conveyor work?"
+      },
+      "answer": {
+        "es": "Depende del producto y del tipo de banda. Con banda lisa la inclinación es limitada porque el producto desliza; con bandas de perfiles, tacos o nervios se pueden alcanzar inclinaciones mayores. Para desniveles importantes suele ser más eficiente un elevador de cangilones.",
+        "en": "It depends on the product and the belt type. With a smooth belt the incline is limited because product slides; with profiled, cleated or ribbed belts greater inclines are possible. For significant height changes a bucket elevator is usually more efficient."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cinta transportadora o elevador de cangilones?",
+        "en": "Conveyor belt or bucket elevator?"
+      },
+      "answer": {
+        "es": "La cinta es óptima para transporte horizontal o en ligera inclinación; el elevador de cangilones, para salvar desniveles verticales con poca ocupación de planta. En muchas líneas se combinan: la cinta transporta en horizontal y el elevador eleva. La decisión depende del desnivel a salvar.",
+        "en": "The conveyor is optimal for horizontal or slightly inclined transport; the bucket elevator, for overcoming vertical height with a small footprint. In many lines they combine: the conveyor moves horizontally and the elevator lifts. The decision depends on the height to overcome."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Las cintas de Toromac son aptas para limpieza intensiva?",
+        "en": "Are Toromac conveyors suitable for intensive cleaning?"
+      },
+      "answer": {
+        "es": "Sí. Para sectores higiénicos se configuran con bandas lisas o modulares desmontables, bastidores en acero inoxidable y geometrías sin zonas de retención, con accesibilidad para el lavado. La configuración concreta se define según el sector y la frecuencia de limpieza.",
+        "en": "Yes. For hygienic sectors they are configured with smooth or removable modular belts, stainless steel frames and geometries with no retention zones, with accessibility for washdown. The specific configuration is defined according to the sector and cleaning frequency."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Se puede integrar la cinta con un elevador en la misma línea?",
+        "en": "Can the conveyor be integrated with an elevator in the same line?"
+      },
+      "answer": {
+        "es": "Sí, es lo habitual. Toromac fabrica cintas transportadoras y elevadores de cangilones como parte de la misma línea de elevación y transporte, lo que facilita la integración de transporte horizontal y elevación vertical en un único conjunto coordinado.",
+        "en": "Yes, it is the usual approach. Toromac manufactures conveyor belts and bucket elevators as part of the same elevation and transport line, which eases the integration of horizontal transport and vertical lifting into a single coordinated assembly."
+      }
     }
   ],
   "tags": {
     "es": [
-      "cinta transportadora",
-      "transporte industrial",
+      "cinta transportadora industrial",
+      "cintas transportadoras industriales",
       "banda transportadora",
-      "sistemas de elevación",
-      "maquinaria alimentaria",
-      "automatización industrial",
-      "transporte continuo",
-      "ingeniería de procesos"
+      "cálculo de capacidad",
+      "transporte industrial"
     ],
     "en": [
-      "conveyor belt",
-      "industrial transport",
+      "industrial conveyor belt",
+      "industrial conveyor belts",
       "belt conveyor",
-      "elevation systems",
-      "food machinery",
-      "industrial automation",
-      "continuous transport",
-      "process engineering"
+      "capacity calculation",
+      "industrial transport"
     ]
   }
 }

@@ -5,7 +5,10 @@
       "parameters": {
         "rule": {
           "interval": [
-            { "field": "cronExpression", "expression": "0 0 8 1 * *" }
+            {
+              "field": "cronExpression",
+              "expression": "0 0 8 1 * *"
+            }
           ]
         }
       },
@@ -13,7 +16,10 @@
       "name": "Schedule Trigger",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
-      "position": [-1200, 0],
+      "position": [
+        -1200,
+        0
+      ],
       "notes": "Día 1 de cada mes 08:00 UTC — informe mensual"
     },
     {
@@ -24,7 +30,10 @@
       "name": "Calc Date Range",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [-1000, 0]
+      "position": [
+        -1000,
+        0
+      ]
     },
     {
       "parameters": {
@@ -34,20 +43,33 @@
         "nodeCredentialType": "googleOAuth2Api",
         "sendHeaders": true,
         "headerParameters": {
-          "parameters": [{ "name": "Content-Type", "value": "application/json" }]
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
         },
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={{ JSON.stringify({\n  startDate: $json.range.start,\n  endDate: $json.range.end,\n  dimensions: ['query'],\n  rowLimit: 100\n}) }}",
-        "options": { "timeout": 60000 }
+        "options": {
+          "timeout": 60000
+        }
       },
       "id": "66666666-6666-6666-6666-666666660003",
       "name": "GSC Month Data",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [-800, -100],
+      "position": [
+        -800,
+        -100
+      ],
       "credentials": {
-        "googleOAuth2Api": { "id": "PENDING_REBIND", "name": "Toromac GSC OAuth" }
+        "googleOAuth2Api": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac GSC OAuth"
+        }
       }
     },
     {
@@ -58,20 +80,33 @@
         "nodeCredentialType": "googleOAuth2Api",
         "sendHeaders": true,
         "headerParameters": {
-          "parameters": [{ "name": "Content-Type", "value": "application/json" }]
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
         },
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={{ JSON.stringify({\n  startDate: $('Calc Date Range').item.json.range.start,\n  endDate: $('Calc Date Range').item.json.range.end,\n  dimensions: ['page'],\n  rowLimit: 20\n}) }}",
-        "options": { "timeout": 60000 }
+        "options": {
+          "timeout": 60000
+        }
       },
       "id": "66666666-6666-6666-6666-666666660004",
       "name": "GSC Top Pages",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [-800, 100],
+      "position": [
+        -800,
+        100
+      ],
       "credentials": {
-        "googleOAuth2Api": { "id": "PENDING_REBIND", "name": "Toromac GSC OAuth" }
+        "googleOAuth2Api": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac GSC OAuth"
+        }
       }
     },
     {
@@ -82,7 +117,10 @@
       "name": "Build Report Payload",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [-600, 0]
+      "position": [
+        -600,
+        0
+      ]
     },
     {
       "parameters": {
@@ -91,20 +129,31 @@
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
-            { "name": "Authorization", "value": "=Bearer {{ $env.TOROMAC_PUBLISH_SECRET }}" },
-            { "name": "Content-Type", "value": "application/json" }
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.TOROMAC_PUBLISH_SECRET }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
           ]
         },
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={{ JSON.stringify($json) }}",
-        "options": { "timeout": 30000 }
+        "options": {
+          "timeout": 30000
+        }
       },
       "id": "66666666-6666-6666-6666-666666660006",
       "name": "POST /api/agent-report",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [-400, 0]
+      "position": [
+        -400,
+        0
+      ]
     },
     {
       "parameters": {
@@ -114,7 +163,10 @@
       "name": "Build Monthly Row",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [-300, 0]
+      "position": [
+        -300,
+        0
+      ]
     },
     {
       "parameters": {
@@ -142,20 +194,29 @@
       "name": "Append Monthly Report",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [-100, 0],
+      "position": [
+        -100,
+        0
+      ],
       "credentials": {
-        "googleApi": { "id": "PENDING_REBIND", "name": "Toromac Google" }
+        "googleApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Google"
+        }
       }
     },
     {
       "parameters": {
-        "jsCode": "// Genera filas nuevas en keywords-backlog desde oportunidades GSC.\nconst opps = $('Build Report Payload').item.json.opportunities || [];\nreturn opps.map((o, i) => ({\n  json: {\n    keyword_es: o.keyword,\n    keyword_en: '',\n    intencion: 'commercial',\n    volumen_estimado: o.impressions,\n    dificultad: Math.round(o.position),\n    producto_relacionado: '',\n    prioridad: 'alta',\n    estado: 'pendiente',\n    origen: 'reporter',\n    notas: `Detectada en informe mensual ${$('Build Report Payload').item.json.month} · ${o.impressions} imp · pos ${o.position.toFixed(1)}`\n  }\n}));"
+        "jsCode": "// Genera filas nuevas en keywords-backlog desde oportunidades GSC.\n// - Asigna id numérico consecutivo (sin id el Writer no puede bloquear ni marcar\n//   la fila y entra en bucle).\n// - Omite keywords que ya existen en el backlog (plural/acentos normalizados).\n// - Entran como estado=revisar: falta keyword_en y producto_relacionado, que\n//   rellena una persona antes de pasarla a pendiente.\nconst norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').split(/\\s+/).filter(Boolean).map((w) => w.replace(/(es|s)$/, '')).join(' ');\nconst existing = $('Read Backlog (existing)').all().map(i => i.json).filter(r => r && (r.keyword_es || r.id));\nconst seen = new Set(existing.map(r => norm(r.keyword_es)));\nlet nextId = existing.reduce((m, r) => Math.max(m, Number(r.id) || 0), 0) + 1;\nconst month = $('Build Report Payload').item.json.month;\nconst out = [];\nfor (const o of $('Build Report Payload').item.json.opportunities || []) {\n  const key = norm(o.keyword);\n  if (!key || seen.has(key)) continue;\n  seen.add(key);\n  out.push({ json: {\n    id: nextId++,\n    keyword_es: o.keyword,\n    keyword_en: '',\n    intencion: 'commercial',\n    volumen_estimado: o.impressions,\n    dificultad: '',\n    producto_relacionado: '',\n    prioridad: 'media',\n    estado: 'revisar',\n    origen: 'reporter',\n    notas: `Detectada en informe mensual ${month} · ${o.impressions} imp · pos ${Number(o.position).toFixed(1)}`\n  }});\n}\nreturn out;"
       },
       "id": "66666666-6666-6666-6666-666666660008",
       "name": "Build Backlog Opportunities",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [0, 100]
+      "position": [
+        0,
+        100
+      ]
     },
     {
       "parameters": {
@@ -183,9 +244,15 @@
       "name": "Append to Backlog",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [200, 100],
+      "position": [
+        200,
+        100
+      ],
       "credentials": {
-        "googleApi": { "id": "PENDING_REBIND", "name": "Toromac Google" }
+        "googleApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Google"
+        }
       }
     },
     {
@@ -198,24 +265,169 @@
       "name": "Telegram Summary",
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
-      "position": [400, 0],
+      "position": [
+        400,
+        0
+      ],
       "credentials": {
-        "telegramApi": { "id": "PENDING_REBIND", "name": "Toromac Telegram" }
+        "telegramApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Telegram"
+        }
       }
+    },
+    {
+      "parameters": {
+        "authentication": "serviceAccount",
+        "documentId": {
+          "__rl": true,
+          "value": "={{ $env.TOROMAC_SHEET_ID }}",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "keywords-backlog",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "id": "66666666-6666-6666-6666-666666660011",
+      "name": "Read Backlog (existing)",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        -200,
+        100
+      ],
+      "credentials": {
+        "googleApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Google"
+        }
+      },
+      "alwaysOutputData": true
     }
   ],
   "connections": {
-    "Schedule Trigger": { "main": [[{ "node": "Calc Date Range", "type": "main", "index": 0 }]] },
-    "Calc Date Range": { "main": [[{ "node": "GSC Month Data", "type": "main", "index": 0 }]] },
-    "GSC Month Data": { "main": [[{ "node": "GSC Top Pages", "type": "main", "index": 0 }]] },
-    "GSC Top Pages": { "main": [[{ "node": "Build Report Payload", "type": "main", "index": 0 }]] },
-    "Build Report Payload": { "main": [[{ "node": "POST /api/agent-report", "type": "main", "index": 0 }]] },
-    "POST /api/agent-report": { "main": [[{ "node": "Build Monthly Row", "type": "main", "index": 0 }, { "node": "Build Backlog Opportunities", "type": "main", "index": 0 }]] },
-    "Build Monthly Row": { "main": [[{ "node": "Append Monthly Report", "type": "main", "index": 0 }]] },
-    "Append Monthly Report": { "main": [[{ "node": "Telegram Summary", "type": "main", "index": 0 }]] },
-    "Build Backlog Opportunities": { "main": [[{ "node": "Append to Backlog", "type": "main", "index": 0 }]] }
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Calc Date Range",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calc Date Range": {
+      "main": [
+        [
+          {
+            "node": "GSC Month Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GSC Month Data": {
+      "main": [
+        [
+          {
+            "node": "GSC Top Pages",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GSC Top Pages": {
+      "main": [
+        [
+          {
+            "node": "Build Report Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Report Payload": {
+      "main": [
+        [
+          {
+            "node": "POST /api/agent-report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "POST /api/agent-report": {
+      "main": [
+        [
+          {
+            "node": "Build Monthly Row",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Read Backlog (existing)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Monthly Row": {
+      "main": [
+        [
+          {
+            "node": "Append Monthly Report",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append Monthly Report": {
+      "main": [
+        [
+          {
+            "node": "Telegram Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Backlog Opportunities": {
+      "main": [
+        [
+          {
+            "node": "Append to Backlog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Backlog (existing)": {
+      "main": [
+        [
+          {
+            "node": "Build Backlog Opportunities",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
   },
-  "settings": { "executionOrder": "v1" },
+  "settings": {
+    "executionOrder": "v1"
+  },
   "active": false,
   "tags": []
 }
