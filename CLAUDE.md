@@ -605,6 +605,13 @@ toromac/
 
 ---
 
+## 13 bis. Tienda de consumibles (VISTA PREVIA interna)
+
+- URL oculta: `/tienda-preview-k7q3m` (ES) y `/en/shop-preview-k7q3m` (EN). Sin enlaces desde la web, `noindex` (meta + cabecera `X-Robots-Tag` en `vercel.json`) y fuera del sitemap. **No** se añade a `robots.txt` (es público y revelaría la ruta).
+- Código en `src/shop/`: `catalog.js` (referencias, **precios de ejemplo** sin IVA, descuentos por volumen, envío, IVA 21 %), `cart.jsx` (carrito en localStorage), `paths.js` (rutas), `text.js` (textos ES/EN), `components.jsx`, `ShopLayout.jsx` y `pages/`.
+- El checkout muestra el formulario completo pero el pago está desactivado: no se envía nada a ningún servidor.
+- Para publicarla: cambiar `SHOP_BASE` en `src/shop/paths.js`, quitar `noindex` en `ShopSeo` y las cabeceras de `vercel.json`, conectar pasarela de pago, sustituir precios y añadir rutas al sitemap y enlaces en la navegación.
+
 ## 14. Fases de desarrollo (orden de ejecución)
 
 ### Fase 1 — Scaffold + configuración base

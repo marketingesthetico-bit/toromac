@@ -26,3 +26,7 @@ export async function render(url) {
   );
   return { html, helmet: helmetContext.helmet };
 }
+
+// Para scripts/prerender.mjs: rutas de la tienda (vista previa).
+export { SHOP_PRODUCTS } from './shop/catalog';
+export { shopPath } from './shop/paths';

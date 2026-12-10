@@ -1,3 +1,5 @@
+import { SHOP_STATIC_MAP } from '../shop/paths';
+
 export const SITE_URL = 'https://toromac.com';
 
 // Mapeo de rutas estaticas ES <-> EN. Las rutas dinamicas (productos y articulos)
@@ -12,6 +14,7 @@ export const STATIC_ROUTE_MAP = {
   '/aviso-legal': '/en/legal',
   '/politica-privacidad': '/en/privacy',
   '/politica-cookies': '/en/cookies',
+  ...SHOP_STATIC_MAP,
 };
 
 const STATIC_ROUTE_MAP_REVERSE = Object.fromEntries(

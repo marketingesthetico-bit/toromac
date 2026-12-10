@@ -116,7 +116,10 @@ export default function ProductDetail() {
                     height="900"
                     loading="eager"
                     fetchpriority="high"
-                    className="aspect-[4/3] w-full object-cover bg-toro-gray-cold"
+                    className={`aspect-[4/3] w-full bg-toro-gray-cold ${
+                      // Fotos de estudio propias (.webp, fondo #F4F4F6): se muestran enteras.
+                      product.image.endsWith('.webp') ? 'object-contain' : 'object-cover'
+                    }`}
                   />
                 ) : (
                   <div className="aspect-[4/3] w-full bg-toro-gray-cold grid place-items-center text-toro-gray-mid">

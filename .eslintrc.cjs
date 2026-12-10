@@ -21,7 +21,13 @@ module.exports = {
   overrides: [
     // Modulos de hooks/bloques que exportan componente + helpers a proposito.
     {
-      files: ['src/hooks/useAlternates.jsx', 'src/components/marketing/ArticleBlocks.jsx', 'src/pages/LegalPage.jsx'],
+      files: [
+        'src/hooks/useAlternates.jsx',
+        'src/components/marketing/ArticleBlocks.jsx',
+        'src/pages/LegalPage.jsx',
+        'src/entry-server.jsx',
+        'src/shop/cart.jsx',
+      ],
       rules: { 'react-refresh/only-export-components': 'off' },
     },
   ],

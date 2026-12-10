@@ -37,3 +37,7 @@ pnpm-debug.log*
 lerna-debug.log*
 *.log
 dist-ssr
+
+# Fotos de trabajo (originales y generadas): no se versionan; las de la web van en public/images
+fotos iniciales producto/
+fotos producto generadas/

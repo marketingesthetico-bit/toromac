@@ -20,7 +20,16 @@ await build({
   build: { ssr: 'src/entry-server.jsx', outDir: ssrOut, emptyOutDir: true },
 });
 
-const { render } = await import(pathToFileURL(join(ssrOut, 'entry-server.js')).href);
+const { render, SHOP_PRODUCTS, shopPath } = await import(pathToFileURL(join(ssrOut, 'entry-server.js')).href);
+
+// Tienda de consumibles (vista previa, noindex): se prerenderiza para que la URL
+// directa responda 200, pero NO entra en el sitemap (vite.config.js).
+const shopRoutes = ['es', 'en'].flatMap((l) => [
+  shopPath.home(l),
+  shopPath.cart(l),
+  shopPath.checkout(l),
+  ...SHOP_PRODUCTS.map((p) => shopPath.product(l, p.slug[l])),
+]);
 
 // Rutas: las mismas que el sitemap (vite.config.js) + la home.
 const products = JSON.parse(readFileSync(join(root, 'src/data/products/products.json'), 'utf8'));
@@ -36,6 +45,7 @@ const routes = [
   '/en', '/en/products', '/en/company', '/en/news', '/en/contact', '/en/quote',
   // Legales (noindex, fuera del sitemap)
   '/aviso-legal', '/politica-privacidad', '/politica-cookies', '/en/legal', '/en/privacy', '/en/cookies',
+  ...shopRoutes,
   ...products.map((p) => `/productos/${p.slug?.es || p.id}`),
   ...products.map((p) => `/en/products/${p.slug?.en || p.id}`),
   ...[...articles.values()].map((a) => `/novedades/${a.slug?.es || a.id}`),

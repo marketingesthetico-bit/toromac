@@ -7,6 +7,14 @@ import NotFound from './pages/NotFound';
 import DesignSystem from './pages/DesignSystem';
 import LegalPage, { LEGAL_ROUTES } from './pages/LegalPage';
 
+// Tienda de consumibles: VISTA PREVIA interna (URL no enlazada, noindex).
+import ShopLayout from './shop/ShopLayout';
+import ShopHome from './shop/pages/ShopHome';
+import ShopProduct from './shop/pages/ShopProduct';
+import ShopCart from './shop/pages/ShopCart';
+import ShopCheckout from './shop/pages/ShopCheckout';
+import { SHOP_ROUTES } from './shop/paths';
+
 import HomeEs from './pages/es/Home';
 import CompaniaEs from './pages/es/Compania';
 import ProductosEs from './pages/es/Productos';
@@ -81,6 +89,16 @@ export default function App() {
           {/* Legales ES + EN */}
           {LEGAL_ROUTES.map((r) => (
             <Route key={r.path} path={r.path} element={<LegalPage doc={r.doc} lang={r.lang} />} />
+          ))}
+
+          {/* Tienda de consumibles (vista previa, ES + EN) */}
+          {['es', 'en'].map((l) => (
+            <Route key={`shop-${l}`} element={<ShopLayout />}>
+              <Route path={SHOP_ROUTES[l].home} element={<ShopHome />} />
+              <Route path={SHOP_ROUTES[l].product} element={<ShopProduct />} />
+              <Route path={SHOP_ROUTES[l].cart} element={<ShopCart />} />
+              <Route path={SHOP_ROUTES[l].checkout} element={<ShopCheckout />} />
+            </Route>
           ))}
 
           {isDev && <Route path="/_design-system" element={<DesignSystem />} />}
