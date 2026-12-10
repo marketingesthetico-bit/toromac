@@ -80,16 +80,16 @@ const CONTENT = {
       title: 'Política de cookies',
       sections: [
         ['Qué son las cookies', 'Archivos que el sitio almacena en el navegador del usuario para recordar información sobre su visita.'],
-        ['Cookies que utiliza este sitio', 'El sitio no utiliza cookies propias: el idioma se determina por la URL. Analítica: Google Analytics 4, cuando está activado, instala cookies de terceros (_ga, _ga_*) para medir de forma agregada las visitas, con la IP anonimizada.'],
-        ['Cómo desactivarlas', 'El usuario puede bloquear o eliminar las cookies desde la configuración de su navegador.'],
+        ['Cookies que utiliza este sitio', 'Técnicas (no requieren consentimiento): la elección sobre cookies se guarda en el almacenamiento local del navegador (clave «toromac-consent») durante 12 meses. El idioma se determina por la URL. Analíticas (solo con consentimiento): Google Analytics 4 (Google Ireland Ltd.) instala las cookies _ga y _ga_* (hasta 2 años) para medir de forma agregada las páginas visitadas y el origen de las visitas, con la IP anonimizada. Si no se aceptan, Google Analytics no se carga.'],
+        ['Cómo gestionarlas', 'El usuario puede aceptar, rechazar o cambiar su elección en cualquier momento desde el enlace «Configurar cookies» del pie de página. Al retirar el consentimiento se eliminan las cookies de analítica. También puede bloquearlas o eliminarlas desde la configuración del navegador.'],
       ],
     },
     en: {
       title: 'Cookie policy',
       sections: [
         ['What cookies are', 'Files the site stores in the user’s browser to remember information about the visit.'],
-        ['Cookies used by this site', 'The site sets no first-party cookies: the language is determined by the URL. Analytics: Google Analytics 4, when enabled, sets third-party cookies (_ga, _ga_*) to measure visits in aggregate with IP anonymisation.'],
-        ['How to disable them', 'Users can block or delete cookies in their browser settings.'],
+        ['Cookies used by this site', 'Technical (no consent required): your cookie choice is stored in the browser’s local storage (key “toromac-consent”) for 12 months. The language is determined by the URL. Analytics (consent only): Google Analytics 4 (Google Ireland Ltd.) sets the _ga and _ga_* cookies (up to 2 years) to measure pages visited and traffic sources in aggregate, with IP anonymisation. If not accepted, Google Analytics is not loaded.'],
+        ['How to manage them', 'Users can accept, reject or change their choice at any time through the “Cookie settings” link in the footer. Withdrawing consent deletes the analytics cookies. Cookies can also be blocked or deleted in the browser settings.'],
       ],
     },
   },

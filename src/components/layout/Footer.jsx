@@ -3,6 +3,8 @@ import { Mail, Linkedin } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useLang, useAlternatePath } from '../../hooks/useLang';
 import Flag from '../ui/Flag';
+import { openConsentSettings } from '../../utils/consent';
+import { analyticsConfigured } from '../../utils/analytics';
 import Container from '../ui/Container';
 import { ORG } from '../../utils/schema';
 
@@ -140,6 +142,17 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
+            {analyticsConfigured() && (
+              <li>
+                <button
+                  type="button"
+                  onClick={openConsentSettings}
+                  className="text-white/50 hover:text-white transition-colors"
+                >
+                  {isEn ? 'Cookie settings' : 'Configurar cookies'}
+                </button>
+              </li>
+            )}
           </ul>
         </div>
       </Container>

@@ -97,7 +97,7 @@ Reporta resultado y pasamos a los workflows 02-06 (los genero usando este JSON c
 
 ## Notas técnicas
 
-- **Modelo Claude usado:** `claude-sonnet-4-5-20250929` (el más nuevo a fecha del JSON).
+- **Modelo Claude usado:** `claude-sonnet-5-5` (desde 2026-12-10; `claude-sonnet-4-5` se retiró el 2026-11-30). Sin `temperature` (el modelo la rechaza), `effort: medium`, fallback server-side (`anthropic-beta: server-side-fallback-2026-07-01` + `fallbacks: "default"`). El parser busca el bloque `text` porque la respuesta puede incluir bloques `thinking`.
 - **Por qué un único modelo en v1:** simplificación. Una sola llamada bilingüe en lugar de 4 (brief + ES + EN + review). Una vez validado E2E, se pueden añadir nodos de OpenAI para brief y revisión SEO, mejorando calidad.
 - **Sin OpenAI en v1:** los specs del README mencionan GPT-4o-mini para brief y revisión. En v1 se omiten para minimizar puntos de fallo. Cuando E2E pase, añadimos.
 - **Coste estimado por ejecución v1:** ~$0.30-0.50 USD (1 llamada Claude Sonnet a ~16k tokens). En producción con 2x/sem × 4 sem = ~$4-8/mes.

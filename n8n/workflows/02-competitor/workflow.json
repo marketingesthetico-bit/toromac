@@ -5,7 +5,10 @@
       "parameters": {
         "rule": {
           "interval": [
-            { "field": "cronExpression", "expression": "0 0 6 * * 5" }
+            {
+              "field": "cronExpression",
+              "expression": "0 0 6 * * 5"
+            }
           ]
         }
       },
@@ -13,7 +16,10 @@
       "name": "Schedule Trigger",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
-      "position": [-1200, 0],
+      "position": [
+        -1200,
+        0
+      ],
       "notes": "Viernes 06:00 UTC — scan semanal de SERPs"
     },
     {
@@ -24,7 +30,10 @@
       "name": "Build Keyword Batch",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [-1000, 0]
+      "position": [
+        -1000,
+        0
+      ]
     },
     {
       "parameters": {
@@ -33,20 +42,31 @@
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
-            { "name": "X-API-KEY", "value": "={{ $env.TOROMAC_SERPER_API_KEY }}" },
-            { "name": "Content-Type", "value": "application/json" }
+            {
+              "name": "X-API-KEY",
+              "value": "={{ $env.TOROMAC_SERPER_API_KEY }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
           ]
         },
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={\n  \"q\": \"{{ $json.keyword }}\",\n  \"gl\": \"es\",\n  \"hl\": \"es\",\n  \"num\": 20\n}",
-        "options": { "timeout": 30000 }
+        "options": {
+          "timeout": 30000
+        }
       },
       "id": "22222222-2222-2222-2222-222222220003",
       "name": "Serper SERP",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [-800, 0]
+      "position": [
+        -800,
+        0
+      ]
     },
     {
       "parameters": {
@@ -56,17 +76,27 @@
       "name": "Analyze SERP",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [-600, 0]
+      "position": [
+        -600,
+        0
+      ]
     },
     {
       "parameters": {
         "conditions": {
-          "options": { "caseSensitive": true, "typeValidation": "loose" },
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
           "conditions": [
             {
               "leftValue": "={{ $json.hasGap }}",
               "rightValue": true,
-              "operator": { "type": "boolean", "operation": "true", "singleValue": true }
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
             }
           ],
           "combinator": "and"
@@ -76,7 +106,10 @@
       "name": "IF Has Gap",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
-      "position": [-400, 0]
+      "position": [
+        -400,
+        0
+      ]
     },
     {
       "parameters": {
@@ -87,33 +120,54 @@
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
-            { "name": "anthropic-version", "value": "2023-06-01" },
-            { "name": "content-type", "value": "application/json" }
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "anthropic-beta",
+              "value": "server-side-fallback-2026-07-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
           ]
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({\n  model: 'claude-sonnet-4-5-20250929',\n  max_tokens: 1500,\n  temperature: 0.3,\n  messages: [{ role: 'user', content: `Eres analista SEO de Toromac. Para la keyword \\\"${$json.keyword}\\\" un competidor (${$json.topCompetitor.domain}) está en posición ${$json.topCompetitor.position} y Toromac está en posición ${$json.toromacPos || 'no aparece en top 20'}.\\n\\nTitle del competidor: ${$json.topCompetitor.title}\\nSnippet: ${$json.topCompetitor.snippet}\\nURL: ${$json.topCompetitor.url}\\n\\nDevuelve EXCLUSIVAMENTE un JSON con esta estructura, sin markdown:\\n{\\n  \\\"analisis\\\": \\\"2-3 frases técnicas sobre el gap, sin marketing\\\",\\n  \\\"diferenciales_clave\\\": [\\\"item 1\\\", \\\"item 2\\\", \\\"item 3\\\"],\\n  \\\"accion_propuesta\\\": {\\n    \\\"tipo\\\": \\\"NEW_ARTICLE\\\" o \\\"ONSITE_TWEAK\\\",\\n    \\\"descripcion\\\": \\\"1-2 frases accionables\\\",\\n    \\\"asignado_a\\\": \\\"writer\\\" o \\\"onsite\\\",\\n    \\\"prioridad\\\": \\\"alta\\\", \\\"media\\\" o \\\"baja\\\"\\n  }\\n}\\n\\nSi Toromac no aparece en top 20: NEW_ARTICLE asignado a writer. Si aparece pero el competidor le supera: ONSITE_TWEAK asignado a onsite. Prioridad alta solo si el gap es grande y replicable.` }]\n}) }}",
-        "options": { "timeout": 60000 }
+        "jsonBody": "={{ JSON.stringify({\n  model: 'claude-sonnet-5-5',\n  max_tokens: 8000,\n  output_config: { effort: 'low' },\n  fallbacks: 'default',\n  messages: [{ role: 'user', content: `Eres analista SEO de Toromac. Para la keyword \\\"${$json.keyword}\\\" un competidor (${$json.topCompetitor.domain}) está en posición ${$json.topCompetitor.position} y Toromac está en posición ${$json.toromacPos || 'no aparece en top 20'}.\\n\\nTitle del competidor: ${$json.topCompetitor.title}\\nSnippet: ${$json.topCompetitor.snippet}\\nURL: ${$json.topCompetitor.url}\\n\\nDevuelve EXCLUSIVAMENTE un JSON con esta estructura, sin markdown:\\n{\\n  \\\"analisis\\\": \\\"2-3 frases técnicas sobre el gap, sin marketing\\\",\\n  \\\"diferenciales_clave\\\": [\\\"item 1\\\", \\\"item 2\\\", \\\"item 3\\\"],\\n  \\\"accion_propuesta\\\": {\\n    \\\"tipo\\\": \\\"NEW_ARTICLE\\\" o \\\"ONSITE_TWEAK\\\",\\n    \\\"descripcion\\\": \\\"1-2 frases accionables\\\",\\n    \\\"asignado_a\\\": \\\"writer\\\" o \\\"onsite\\\",\\n    \\\"prioridad\\\": \\\"alta\\\", \\\"media\\\" o \\\"baja\\\"\\n  }\\n}\\n\\nSi Toromac no aparece en top 20: NEW_ARTICLE asignado a writer. Si aparece pero el competidor le supera: ONSITE_TWEAK asignado a onsite. Prioridad alta solo si el gap es grande y replicable.` }]\n}) }}",
+        "options": {
+          "timeout": 180000
+        }
       },
       "id": "22222222-2222-2222-2222-222222220006",
       "name": "Anthropic Analyze Gap",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [-200, -100],
+      "position": [
+        -200,
+        -100
+      ],
       "credentials": {
-        "anthropicApi": { "id": "PENDING_REBIND", "name": "Toromac Anthropic" }
+        "anthropicApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Anthropic"
+        }
       }
     },
     {
       "parameters": {
-        "jsCode": "const raw = $input.first().json;\nconst text = raw.content?.[0]?.text || raw.message?.content?.[0]?.text || '';\nlet jsonStr = text.trim();\nconst fence = jsonStr.match(/```(?:json)?\\s*([\\s\\S]*?)```/);\nif (fence) jsonStr = fence[1].trim();\nconst first = jsonStr.indexOf('{');\nconst last = jsonStr.lastIndexOf('}');\nif (first !== -1 && last !== -1) jsonStr = jsonStr.slice(first, last + 1);\nlet analysis;\ntry { analysis = JSON.parse(jsonStr); } catch (e) { throw new Error('Analysis parse failed: ' + e.message); }\nconst gap = $('Analyze SERP').item.json;\nreturn [{ json: { ...gap, analysis } }];"
+        "jsCode": "const raw = $input.first().json;\nconst blocks = raw.content || raw.message?.content || [];\nif (raw.stop_reason === \"refusal\") throw new Error(\"Claude declinó la petición (refusal)\");\nif (raw.stop_reason === \"max_tokens\") throw new Error(\"Respuesta truncada por max_tokens\");\nconst text = blocks.filter(b => b.type === \"text\").map(b => b.text).join(\"\");\nlet jsonStr = text.trim();\nconst fence = jsonStr.match(/```(?:json)?\\s*([\\s\\S]*?)```/);\nif (fence) jsonStr = fence[1].trim();\nconst first = jsonStr.indexOf('{');\nconst last = jsonStr.lastIndexOf('}');\nif (first !== -1 && last !== -1) jsonStr = jsonStr.slice(first, last + 1);\nlet analysis;\ntry { analysis = JSON.parse(jsonStr); } catch (e) { throw new Error('Analysis parse failed: ' + e.message); }\nconst gap = $('Analyze SERP').item.json;\nreturn [{ json: { ...gap, analysis } }];"
       },
       "id": "22222222-2222-2222-2222-222222220007",
       "name": "Parse Analysis",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [0, -100]
+      "position": [
+        0,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -123,7 +177,10 @@
       "name": "Build Sheets Rows",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [100, -100]
+      "position": [
+        100,
+        -100
+      ]
     },
     {
       "parameters": {
@@ -151,9 +208,15 @@
       "name": "Append Finding",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [300, -100],
+      "position": [
+        300,
+        -100
+      ],
       "credentials": {
-        "googleApi": { "id": "PENDING_REBIND", "name": "Toromac Google" }
+        "googleApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Google"
+        }
       }
     },
     {
@@ -182,9 +245,15 @@
       "name": "Append Changelog",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [500, -100],
+      "position": [
+        500,
+        -100
+      ],
       "credentials": {
-        "googleApi": { "id": "PENDING_REBIND", "name": "Toromac Google" }
+        "googleApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Google"
+        }
       }
     },
     {
@@ -197,25 +266,134 @@
       "name": "Telegram Notify",
       "type": "n8n-nodes-base.telegram",
       "typeVersion": 1.2,
-      "position": [600, -100],
+      "position": [
+        600,
+        -100
+      ],
       "credentials": {
-        "telegramApi": { "id": "PENDING_REBIND", "name": "Toromac Telegram" }
+        "telegramApi": {
+          "id": "PENDING_REBIND",
+          "name": "Toromac Telegram"
+        }
       }
     }
   ],
   "connections": {
-    "Schedule Trigger": { "main": [[{ "node": "Build Keyword Batch", "type": "main", "index": 0 }]] },
-    "Build Keyword Batch": { "main": [[{ "node": "Serper SERP", "type": "main", "index": 0 }]] },
-    "Serper SERP": { "main": [[{ "node": "Analyze SERP", "type": "main", "index": 0 }]] },
-    "Analyze SERP": { "main": [[{ "node": "IF Has Gap", "type": "main", "index": 0 }]] },
-    "IF Has Gap": { "main": [[{ "node": "Anthropic Analyze Gap", "type": "main", "index": 0 }], []] },
-    "Anthropic Analyze Gap": { "main": [[{ "node": "Parse Analysis", "type": "main", "index": 0 }]] },
-    "Parse Analysis": { "main": [[{ "node": "Build Sheets Rows", "type": "main", "index": 0 }]] },
-    "Build Sheets Rows": { "main": [[{ "node": "Append Finding", "type": "main", "index": 0 }]] },
-    "Append Finding": { "main": [[{ "node": "Append Changelog", "type": "main", "index": 0 }]] },
-    "Append Changelog": { "main": [[{ "node": "Telegram Notify", "type": "main", "index": 0 }]] }
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Build Keyword Batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Keyword Batch": {
+      "main": [
+        [
+          {
+            "node": "Serper SERP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Serper SERP": {
+      "main": [
+        [
+          {
+            "node": "Analyze SERP",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze SERP": {
+      "main": [
+        [
+          {
+            "node": "IF Has Gap",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF Has Gap": {
+      "main": [
+        [
+          {
+            "node": "Anthropic Analyze Gap",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Anthropic Analyze Gap": {
+      "main": [
+        [
+          {
+            "node": "Parse Analysis",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Analysis": {
+      "main": [
+        [
+          {
+            "node": "Build Sheets Rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Sheets Rows": {
+      "main": [
+        [
+          {
+            "node": "Append Finding",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append Finding": {
+      "main": [
+        [
+          {
+            "node": "Append Changelog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Append Changelog": {
+      "main": [
+        [
+          {
+            "node": "Telegram Notify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
   },
-  "settings": { "executionOrder": "v1" },
+  "settings": {
+    "executionOrder": "v1"
+  },
   "active": false,
   "tags": []
 }
