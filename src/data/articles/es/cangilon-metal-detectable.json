@@ -1,0 +1,607 @@
+{
+  "id": "cangilon-metal-detectable",
+  "slug": {
+    "es": "cangilon-metal-detectable",
+    "en": "metal-detectable-bucket"
+  },
+  "publishedAt": "2026-12-14T08:01:44.820Z",
+  "updatedAt": "2026-12-14T08:01:44.820Z",
+  "author": "Equipo Toromac",
+  "category": "elevacion-transporte",
+  "relatedProduct": "cangilon-calyon-x-metal-detectable-5l",
+  "title": {
+    "es": "Cangilón metal detectable: guía técnica para elevadores en alimentación y farma",
+    "en": "Metal detectable bucket: technical guide for food and pharma elevators"
+  },
+  "metaDescription": {
+    "es": "Cangilón metal detectable: composición, detectabilidad real, factores de diseño, normativa y criterios de selección para elevadores de cangilones.",
+    "en": "Metal detectable bucket: composition, real detectability, design factors, regulations and selection criteria for bucket elevators."
+  },
+  "heroImage": "/images/products/cangilon-calyon-x-metal-detectable-5l.jpg",
+  "heroImageAlt": {
+    "es": "Cangilón metal detectable CALYON X de 5 litros en poliamida con aditivo metálico",
+    "en": "CALYON X 5-litre metal detectable bucket in polyamide with metallic additive"
+  },
+  "seo": {
+    "es": {
+      "title": "Cangilón metal detectable | Guía técnica Toromac",
+      "description": "Cangilón metal detectable: composición, detectabilidad real, normativa y selección para elevadores en alimentación, farma y química."
+    },
+    "en": {
+      "title": "Metal detectable bucket | Toromac technical guide",
+      "description": "Metal detectable bucket: composition, real detectability, regulations and selection for food, pharma and chemical elevators."
+    }
+  },
+  "content": {
+    "es": [
+      {
+        "type": "p",
+        "text": "Un cangilón de plástico convencional que se fractura dentro de un elevador genera un fragmento que atraviesa el detector de metales sin ser identificado. El cangilón metal detectable resuelve ese punto ciego: el polímero incorpora una carga metálica dispersa que modifica su respuesta electromagnética y permite que el detector de la línea reconozca y rechace el fragmento. Esta guía recoge qué es, cómo se comporta, qué variables condicionan su detectabilidad real, qué marco normativo lo rodea y cómo seleccionar e instalar una referencia de 5 litros en un elevador de cangilones para producto a granel."
+      },
+      {
+        "type": "h2",
+        "text": "Qué es un cangilón metal detectable y por qué el plástico estándar no se detecta"
+      },
+      {
+        "type": "p",
+        "text": "Un detector de metales de apertura (tipo túnel) genera un campo electromagnético y evalúa las perturbaciones que provoca el paso de un objeto conductor o ferromagnético. La poliamida natural es un dieléctrico: no es conductora ni ferromagnética y no altera de forma apreciable el campo. Un fragmento de cangilón estándar, por tanto, es invisible para el detector, con independencia de su tamaño. Esta es la razón por la que los cangilones convencionales de PA, PP o PE se consideran una fuente de contaminación física no controlable por detección metálica."
+      },
+      {
+        "type": "p",
+        "text": "El cangilón metal detectable parte de la misma geometría funcional que un cangilón de poliamida (labio de descarga, fondo, taladros de fijación y refuerzos), pero se fabrica con un compuesto al que se ha incorporado metal en polvo. El objetivo no es convertir la pieza en metálica, sino conferirle una señal medible dentro del rango de sensibilidad de los equipos instalados en industria alimentaria, farmacéutica, química y de nutrición animal."
+      },
+      {
+        "type": "p",
+        "text": "Conviene precisar el alcance. Un cangilón detectable no elimina el riesgo de rotura; reduce la consecuencia de que ocurra. Su función es convertir un peligro físico no detectable en un peligro detectable y rechazable, siempre que el sistema de detección esté correctamente dimensionado, ubicado y verificado."
+      },
+      {
+        "type": "h2",
+        "text": "Composición del material: poliamida con aditivo metálico"
+      },
+      {
+        "type": "p",
+        "text": "La referencia CALYON X metal detectable de 5 litros se fabrica en poliamida con aditivo de metal en polvo. La poliamida mantiene las propiedades que justifican su uso en elevadores: buena resistencia al impacto y a la abrasión, bajo coeficiente de fricción, masa reducida frente al acero y estabilidad dimensional en el rango de temperatura habitual de proceso. El aditivo metálico aporta la respuesta frente al detector."
+      },
+      {
+        "type": "p",
+        "text": "La pieza se presenta habitualmente en color azul, un tono prácticamente ausente en productos alimentarios y farmacéuticos de origen natural. Esto permite además su identificación visual en inspección, cribas, cintas de rechazo y ópticos de selección por color, como segunda barrera complementaria a la detección metálica."
+      },
+      {
+        "type": "p",
+        "text": "La incorporación de carga modifica el comportamiento mecánico respecto de una poliamida sin aditivar. Los puntos que debe verificar el departamento técnico son los siguientes:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Resistencia al impacto: la carga mineral o metálica puede reducir la tenacidad frente a un grado sin aditivar; debe valorarse con producto de granulometría gruesa o con riesgo de atascos.",
+          "Absorción de humedad: la poliamida es higroscópica y su rigidez y dimensiones varían con la humedad ambiental y del producto.",
+          "Resistencia química: la poliamida resiste bien aceites y grasas, pero es sensible a ácidos fuertes y oxidantes; debe contrastarse con los agentes de limpieza y con el producto.",
+          "Conformidad alimentaria: debe solicitarse la declaración de conformidad que cubra el compuesto completo, incluido el aditivo, y no solo la resina base."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Cómo interactúa el cangilón con el detector de metales"
+      },
+      {
+        "type": "p",
+        "text": "La respuesta del detector depende de la conductividad y de la permeabilidad magnética del objeto, de su tamaño y de su orientación respecto a las bobinas. En un compuesto con metal disperso, el volumen de metal efectivo por fragmento es pequeño y está distribuido en una matriz aislante. Por ello la señal es menor que la de una pieza maciza del mismo tamaño y crece con el volumen del fragmento: un trozo grande del labio genera una señal apreciablemente superior a una esquirla de pocos milímetros."
+      },
+      {
+        "type": "p",
+        "text": "Esto implica una consecuencia práctica: la detectabilidad de un cangilón aditivado debe entenderse como detección de fragmentos de dimensión relevante, no como detección de cualquier partícula de plástico. Las roturas típicas de un cangilón (desprendimiento del labio, grieta en el fondo, pérdida de una esquina por impacto) producen fragmentos de varios centímetros, que son los que el sistema está diseñado para capturar."
+      },
+      {
+        "type": "p",
+        "text": "El detector debe validarse con probetas certificadas ferrosas, no ferrosas y de acero inoxidable, y, además, se recomienda una prueba con un fragmento real del propio cangilón (por ejemplo, una sección cortada de una pieza nueva) para conocer el margen real de la línea. Esta prueba específica es la única que cuantifica la detectabilidad del compuesto en las condiciones de su producto."
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: no dé por válida la detección de un cangilón aditivado a partir de la hoja de datos del material. Corte una muestra de pieza nueva, páselo por el detector con el producto real en el túnel y registre el resultado como parte de la validación inicial."
+      },
+      {
+        "type": "h2",
+        "text": "Factores que determinan la detectabilidad real"
+      },
+      {
+        "type": "p",
+        "text": "La señal que recibe el detector es resultado de la combinación de la pieza, el producto, el equipo y la instalación. La tabla resume las variables con mayor influencia y el criterio de control asociado."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Variable",
+          "Efecto sobre la detección",
+          "Criterio de control"
+        ],
+        "rows": [
+          [
+            "Tamaño del fragmento",
+            "La señal aumenta con el volumen de compuesto metálico; fragmentos pequeños pueden quedar bajo el umbral",
+            "Validar con fragmento real cortado de pieza nueva"
+          ],
+          [
+            "Efecto producto",
+            "Productos húmedos, salinos o conductores generan señal propia y obligan a reducir sensibilidad",
+            "Ajustar el detector con producto en circulación"
+          ],
+          [
+            "Apertura del túnel",
+            "A mayor apertura, menor sensibilidad; el centro del túnel es la zona menos sensible",
+            "Dimensionar la apertura al flujo real y minimizarla"
+          ],
+          [
+            "Frecuencia de trabajo",
+            "Frecuencias altas favorecen metales no ferrosos y inoxidable; bajas, ferrosos y productos con efecto",
+            "Seleccionar o multifrecuencia según producto"
+          ],
+          [
+            "Orientación y velocidad",
+            "La orientación del fragmento y la velocidad de paso modifican la señal captada",
+            "Verificar a caudal máximo de línea"
+          ],
+          [
+            "Distancia al elevador",
+            "Una detección lejana del origen aumenta el volumen de producto afectado en un rechazo",
+            "Situar el detector lo más cerca posible aguas abajo"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "El efecto producto merece atención específica. En productos con alta humedad, contenido salino o elevada conductividad (algunas harinas húmedas, premezclas con sales, productos cárnicos en polvo), el detector debe trabajar con una sensibilidad inferior a la nominal para evitar falsos rechazos. En esas condiciones la capacidad de detectar un fragmento aditivado disminuye, y la verificación con fragmento real deja de ser opcional."
+      },
+      {
+        "type": "h2",
+        "text": "Marco normativo y gestión del riesgo físico"
+      },
+      {
+        "type": "p",
+        "text": "Los materiales en contacto con alimentos se rigen por el Reglamento (CE) 1935/2004 y, en el caso de los plásticos, por el Reglamento (UE) 10/2011, junto con las buenas prácticas de fabricación del Reglamento (CE) 2023/2006. En el sector farmacéutico y de nutrición animal aplican, además, las exigencias de las respectivas normas de GMP y de seguridad de piensos. El compuesto del cangilón, aditivo incluido, debe contar con documentación de conformidad que permita su uso en contacto con el producto declarado."
+      },
+      {
+        "type": "p",
+        "text": "Desde la perspectiva del sistema de gestión de la seguridad alimentaria (APPCC o HACCP, y esquemas como IFS, BRC o FSSC 22000), los cuerpos extraños constituyen un peligro físico que debe analizarse en cada etapa. Un elevador de cangilones con piezas plásticas es una fuente identificable. Las medidas habituales son:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sustituir los cangilones no detectables por cangilones metal detectables en líneas con detector aguas abajo.",
+          "Definir el punto crítico de control o prerrequisito operativo asociado a la detección, con límite crítico, frecuencia de verificación y acción correctiva.",
+          "Registrar las verificaciones con probetas y con fragmento real del cangilón.",
+          "Establecer el procedimiento de retención, segregación y revisión del producto rechazado.",
+          "Incluir la inspección de cangilones y tornillería en el plan de mantenimiento preventivo."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "La detección metálica no sustituye al resto de barreras. La inspección por rayos X, los tamices, los imanes y la selección óptica cubren categorías de contaminante distintas. La detectabilidad del compuesto en rayos X depende de su densidad frente al producto y no debe suponerse a partir de su respuesta al detector de metales; si la línea usa ese sistema, debe verificarse por separado."
+      },
+      {
+        "type": "h2",
+        "text": "Selección de capacidad: ejemplo numérico para un cangilón de 5 litros"
+      },
+      {
+        "type": "p",
+        "text": "La capacidad nominal de un cangilón no equivale al volumen transportado. El llenado efectivo depende del tipo de carga (por pala o por gravedad), de la fluidez del producto y de la velocidad de cinta. Para un dimensionamiento orientativo se emplea un coeficiente de llenado entre 0,6 y 0,8 sobre la capacidad nominal."
+      },
+      {
+        "type": "p",
+        "text": "Ejemplo orientativo con un producto granulado de densidad aparente 0,6 kg/l y un cangilón de 5 l:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Volumen útil por cangilón: 5 l × 0,75 = 3,75 l.",
+          "Masa por cangilón: 3,75 l × 0,6 kg/l = 2,25 kg.",
+          "Velocidad de cinta: 1,0 m/s; paso entre cangilones: 0,40 m.",
+          "Cangilones por segundo: 1,0 / 0,40 = 2,5; por hora: 2,5 × 3600 = 9000.",
+          "Caudal teórico: 9000 × 2,25 kg = 20 250 kg/h, es decir, unas 20 t/h."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Este valor es teórico y debe reducirse por el rendimiento real de carga y descarga, que depende de la geometría de la cabeza y de la velocidad centrífuga. Para productos pulverulentos o de baja fluidez, un paso mayor y una velocidad más baja reducen la recirculación y el desgaste. El objetivo de diseño es que la descarga sea limpia y que el producto no quede retenido en el fondo del cangilón."
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: parta del caudal requerido y calcule la masa por cangilón con un coeficiente de llenado de 0,7 a 0,75. Si el paso resultante es inferior a 2,5 veces la proyección del cangilón, aumente la capacidad o reduzca la velocidad para evitar interferencias en la descarga."
+      },
+      {
+        "type": "h2",
+        "text": "Instalación y ubicación del detector en la línea"
+      },
+      {
+        "type": "p",
+        "text": "El cangilón detectable solo es eficaz si existe un detector aguas abajo que cubra todo el producto transportado. La posición óptima es inmediatamente tras la descarga del elevador, o en el primer tramo de caída o transporte donde el producto circule en capa controlada y dentro de la apertura del túnel."
+      },
+      {
+        "type": "p",
+        "text": "Los criterios de implantación recomendados son:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Detector de caída libre o de tubería para producto a granel y pulverulento; detector de cinta solo si el producto se presenta en capa fina.",
+          "Sistema de rechazo automático (compuerta, válvula desviadora o soplado) con tiempo de actuación coherente con la velocidad del producto.",
+          "Eliminación de elementos metálicos en la zona del túnel que generen ruido: tornillería, soportes y refuerzos deben estar fuera del área de influencia o ser de material compatible.",
+          "Control del flujo para que el producto atraviese el túnel de forma uniforme, sin acumulaciones que reduzcan la sensibilidad efectiva.",
+          "Contenedor de rechazo bloqueable, identificado y con acceso controlado."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "En el propio elevador, la sustitución parcial de cangilones no es recomendable. Una mezcla de piezas detectables y no detectables deja sin cubrir el riesgo asociado a estas últimas. El criterio es sustituir el juego completo y mantener el control documental de la referencia instalada, de la fecha y del lote del compuesto."
+      },
+      {
+        "type": "h2",
+        "text": "Mantenimiento, inspección y criterios de sustitución"
+      },
+      {
+        "type": "p",
+        "text": "La mejor estrategia de control del peligro es prevenir la rotura. Un programa de inspección periódica del elevador permite retirar piezas con daño incipiente antes de que se fragmenten. La frecuencia depende de la abrasividad del producto, de las horas de operación y de la presencia de cuerpos duros en la alimentación."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Inspección visual de labios, fondo y zona de fijación en cada parada programada, buscando grietas, deformaciones y desgaste irregular.",
+          "Control del par de apriete de la tornillería y verificación de que las cabezas no sobresalen en el recorrido del producto.",
+          "Comprobación de la tensión y el alineamiento de la cinta, ya que un roce lateral genera desgaste y fatiga localizada.",
+          "Sustitución inmediata de cualquier cangilón con grieta, pérdida de material o deformación que afecte a la descarga.",
+          "Registro de las sustituciones y reconciliación del número de piezas retiradas con las instaladas."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Si se produce una rotura con fragmentos no localizados, debe ejecutarse el procedimiento de incidencia: parada, inspección del elevador y de los puntos de acumulación, revisión del producto rechazado y comprobación de que el número de fragmentos recuperados coincide con la pieza dañada. La detectabilidad reduce la incertidumbre, pero la reconciliación de masa de la pieza es la prueba más sólida de que no ha quedado material en la línea."
+      },
+      {
+        "type": "h2",
+        "text": "Cuándo elegir cangilón detectable frente a otras alternativas"
+      },
+      {
+        "type": "p",
+        "text": "La elección entre poliamida estándar, poliamida detectable y acero inoxidable depende del producto, del riesgo, del sistema de detección disponible y del coste de ciclo de vida."
+      },
+      {
+        "type": "p",
+        "text": "El cangilón detectable es la opción coherente cuando la línea dispone de detector de metales aguas abajo, el producto es de alto valor o sensible, el cliente o el esquema de certificación exige control de cuerpos extraños plásticos y se requiere un elemento ligero y de baja fricción. Es especialmente adecuado en granulados, harinas, azúcares, cereales, aditivos y premezclas."
+      },
+      {
+        "type": "p",
+        "text": "El acero inoxidable resulta preferible en producto muy abrasivo, con temperaturas elevadas o con requisitos de higiene que excluyan el polímero. Su masa es mayor, aumenta la carga sobre cinta y motorización, y los fragmentos metálicos, aunque detectables, pueden dañar equipos posteriores. La poliamida estándar solo es defendible en líneas donde no existe detección metálica y el riesgo se controla por otros medios documentados, como cribado fino previo al envasado."
+      },
+      {
+        "type": "p",
+        "text": "Para evaluar una sustitución en un elevador existente, Toromac dispone de la referencia CALYON X metal detectable de 5 litros, fabricada en poliamida con aditivo de metal en polvo. Puede consultar sus dimensiones, tipo de fijación y compatibilidad con su cinta en la ficha del producto: cangilón CALYON X metal detectable 5 l (/productos/cangilon-calyon-x-metal-detectable-5l). Para validar la detectabilidad con su producto y su equipo, solicite una muestra de pieza al departamento técnico."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "A conventional plastic bucket that fractures inside an elevator produces a fragment that passes through the metal detector unidentified. The metal detectable bucket addresses that blind spot: the polymer includes a dispersed metallic filler that changes its electromagnetic response, allowing the line detector to recognise and reject the fragment. This guide covers what it is, how it behaves, which variables determine real-world detectability, the regulatory framework around it and how to select and install a 5-litre reference in a bucket elevator handling bulk product."
+      },
+      {
+        "type": "h2",
+        "text": "What a metal detectable bucket is and why standard plastic goes undetected"
+      },
+      {
+        "type": "p",
+        "text": "An aperture-type (tunnel) metal detector generates an electromagnetic field and evaluates the disturbances caused by a conductive or ferromagnetic object passing through it. Natural polyamide is a dielectric: it is neither conductive nor ferromagnetic and does not appreciably alter the field. A fragment from a standard bucket is therefore invisible to the detector regardless of its size. This is why conventional PA, PP or PE buckets are regarded as a source of physical contamination that metal detection cannot control."
+      },
+      {
+        "type": "p",
+        "text": "The metal detectable bucket starts from the same functional geometry as a polyamide bucket (discharge lip, base, fixing holes and ribs) but is made from a compound containing metal powder. The aim is not to make the part metallic but to give it a measurable signal within the sensitivity range of equipment installed in food, pharmaceutical, chemical and animal nutrition plants."
+      },
+      {
+        "type": "p",
+        "text": "The scope should be stated precisely. A detectable bucket does not remove the risk of breakage; it reduces the consequence of it. Its function is to turn an undetectable physical hazard into a detectable, rejectable one, provided the detection system is correctly sized, located and verified."
+      },
+      {
+        "type": "h2",
+        "text": "Material composition: polyamide with metallic additive"
+      },
+      {
+        "type": "p",
+        "text": "The CALYON X metal detectable 5-litre reference is made from polyamide with a metal powder additive. The polyamide retains the properties that justify its use in elevators: good impact and abrasion resistance, low friction coefficient, low mass compared with steel and dimensional stability across the usual process temperature range. The metallic additive provides the response to the detector."
+      },
+      {
+        "type": "p",
+        "text": "The part is usually supplied in blue, a colour practically absent from natural food and pharmaceutical products. This allows visual identification during inspection, on sieves, reject belts and optical colour sorters, as a second barrier complementing metal detection."
+      },
+      {
+        "type": "p",
+        "text": "Adding filler changes the mechanical behaviour compared with unfilled polyamide. The technical department should verify the following points:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Impact resistance: mineral or metallic filler can reduce toughness relative to an unfilled grade; assess it with coarse-grain product or where blockages are possible.",
+          "Moisture absorption: polyamide is hygroscopic and its stiffness and dimensions vary with ambient and product moisture.",
+          "Chemical resistance: polyamide withstands oils and fats well but is sensitive to strong acids and oxidisers; check against the product and cleaning agents.",
+          "Food contact compliance: request the declaration of conformity covering the complete compound, additive included, and not only the base resin."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "How the bucket interacts with the metal detector"
+      },
+      {
+        "type": "p",
+        "text": "The detector response depends on the object's conductivity and magnetic permeability, its size and its orientation relative to the coils. In a compound with dispersed metal, the effective metal volume per fragment is small and distributed in an insulating matrix. The signal is therefore lower than that of a solid metal piece of the same size and increases with fragment volume: a large piece of the lip produces a markedly higher signal than a splinter of a few millimetres."
+      },
+      {
+        "type": "p",
+        "text": "This has a practical consequence: the detectability of a filled bucket should be understood as detection of fragments of relevant size, not detection of any plastic particle. Typical bucket failures (lip detachment, base cracks, loss of a corner through impact) produce fragments of several centimetres, which are those the system is designed to capture."
+      },
+      {
+        "type": "p",
+        "text": "The detector must be validated with certified ferrous, non-ferrous and stainless steel test pieces, and a test with a real fragment of the bucket itself is also recommended (for example, a section cut from a new part) to establish the actual margin of the line. This specific test is the only one that quantifies the compound's detectability under your product conditions."
+      },
+      {
+        "type": "callout",
+        "text": "Practical rule: do not accept the detection of a filled bucket on the basis of the material data sheet. Cut a sample from a new part, pass it through the detector with the actual product in the tunnel and record the result as part of the initial validation."
+      },
+      {
+        "type": "h2",
+        "text": "Factors that determine real-world detectability"
+      },
+      {
+        "type": "p",
+        "text": "The signal received by the detector results from the combination of part, product, equipment and installation. The table summarises the most influential variables and the associated control criterion."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Variable",
+          "Effect on detection",
+          "Control criterion"
+        ],
+        "rows": [
+          [
+            "Fragment size",
+            "Signal increases with the volume of metallic compound; small fragments may fall below threshold",
+            "Validate with a real fragment cut from a new part"
+          ],
+          [
+            "Product effect",
+            "Wet, salty or conductive products generate their own signal and force sensitivity to be reduced",
+            "Set the detector with product flowing"
+          ],
+          [
+            "Tunnel aperture",
+            "Larger aperture means lower sensitivity; the tunnel centre is the least sensitive zone",
+            "Size the aperture to the actual flow and keep it minimal"
+          ],
+          [
+            "Operating frequency",
+            "High frequencies favour non-ferrous metals and stainless steel; low ones favour ferrous metals and products with effect",
+            "Select single or multi-frequency according to product"
+          ],
+          [
+            "Orientation and speed",
+            "Fragment orientation and passing speed alter the captured signal",
+            "Verify at maximum line throughput"
+          ],
+          [
+            "Distance from elevator",
+            "Detection far from the source increases the volume of product affected by a rejection",
+            "Locate the detector as close as possible downstream"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Product effect deserves specific attention. With products of high moisture, salt content or conductivity (some wet flours, premixes with salts, powdered meat products), the detector must run below nominal sensitivity to avoid false rejects. Under those conditions the ability to detect a filled fragment decreases, and verification with a real fragment ceases to be optional."
+      },
+      {
+        "type": "h2",
+        "text": "Regulatory framework and physical hazard management"
+      },
+      {
+        "type": "p",
+        "text": "Food contact materials are governed by Regulation (EC) 1935/2004 and, for plastics, by Regulation (EU) 10/2011, together with the good manufacturing practice requirements of Regulation (EC) 2023/2006. In pharmaceutical and animal nutrition sectors, the relevant GMP and feed safety standards also apply. The bucket compound, additive included, must have conformity documentation allowing its use in contact with the declared product."
+      },
+      {
+        "type": "p",
+        "text": "From the standpoint of the food safety management system (HACCP and schemes such as IFS, BRC or FSSC 22000), foreign bodies are a physical hazard that must be analysed at each stage. A bucket elevator with plastic parts is an identifiable source. The usual measures are:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Replace undetectable buckets with metal detectable buckets on lines with a detector downstream.",
+          "Define the critical control point or operational prerequisite associated with detection, with critical limit, verification frequency and corrective action.",
+          "Record verifications with test pieces and with a real fragment of the bucket.",
+          "Establish the procedure for holding, segregating and reviewing rejected product.",
+          "Include inspection of buckets and fasteners in the preventive maintenance plan."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Metal detection does not replace the other barriers. X-ray inspection, sieves, magnets and optical sorting cover different contaminant categories. The X-ray detectability of the compound depends on its density relative to the product and must not be assumed from its response to the metal detector; if the line uses that system, it must be verified separately."
+      },
+      {
+        "type": "h2",
+        "text": "Capacity selection: numerical example for a 5-litre bucket"
+      },
+      {
+        "type": "p",
+        "text": "The nominal capacity of a bucket is not the volume conveyed. Effective filling depends on the loading type (scooping or gravity feed), product flowability and belt speed. For indicative sizing, a fill factor between 0.6 and 0.8 of nominal capacity is used."
+      },
+      {
+        "type": "p",
+        "text": "Indicative example with a granular product of 0.6 kg/l bulk density and a 5 l bucket:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Useful volume per bucket: 5 l × 0.75 = 3.75 l.",
+          "Mass per bucket: 3.75 l × 0.6 kg/l = 2.25 kg.",
+          "Belt speed: 1.0 m/s; bucket pitch: 0.40 m.",
+          "Buckets per second: 1.0 / 0.40 = 2.5; per hour: 2.5 × 3600 = 9000.",
+          "Theoretical throughput: 9000 × 2.25 kg = 20,250 kg/h, approximately 20 t/h."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "This value is theoretical and must be reduced by the actual loading and discharge efficiency, which depends on head geometry and centrifugal velocity. For powdery or low-flow products, a larger pitch and lower speed reduce recirculation and wear. The design objective is clean discharge, with no product retained in the bucket base."
+      },
+      {
+        "type": "callout",
+        "text": "Practical rule: start from the required throughput and calculate mass per bucket with a fill factor of 0.7 to 0.75. If the resulting pitch is less than 2.5 times the bucket projection, increase capacity or reduce speed to avoid discharge interference."
+      },
+      {
+        "type": "h2",
+        "text": "Installation and detector placement in the line"
+      },
+      {
+        "type": "p",
+        "text": "The detectable bucket is only effective if a detector downstream covers all the conveyed product. The optimal position is immediately after the elevator discharge, or in the first drop or conveying section where the product moves in a controlled layer and within the tunnel aperture."
+      },
+      {
+        "type": "p",
+        "text": "The recommended implementation criteria are:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Free-fall or pipeline detector for bulk and powdery product; belt detector only if the product is presented in a thin layer.",
+          "Automatic reject system (gate, diverter valve or air blast) with actuation time consistent with product speed.",
+          "Elimination of metallic elements in the tunnel zone that generate noise: fasteners, supports and reinforcements must be outside the influence area or of compatible material.",
+          "Flow control so that the product crosses the tunnel uniformly, without accumulations that reduce effective sensitivity.",
+          "Lockable, identified reject bin with controlled access."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Within the elevator itself, partial replacement of buckets is not recommended. A mix of detectable and undetectable parts leaves the risk associated with the latter uncovered. The criterion is to replace the complete set and maintain documentary control of the installed reference, date and compound batch."
+      },
+      {
+        "type": "h2",
+        "text": "Maintenance, inspection and replacement criteria"
+      },
+      {
+        "type": "p",
+        "text": "The best hazard control strategy is to prevent breakage. A periodic elevator inspection programme allows parts with incipient damage to be removed before they fragment. Frequency depends on product abrasiveness, operating hours and the presence of hard bodies in the feed."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Visual inspection of lips, base and fixing area at each scheduled stop, looking for cracks, deformation and uneven wear.",
+          "Check of fastener tightening torque and verification that heads do not protrude into the product path.",
+          "Check of belt tension and alignment, since lateral rubbing causes wear and localised fatigue.",
+          "Immediate replacement of any bucket with a crack, material loss or deformation affecting discharge.",
+          "Recording of replacements and reconciliation of the number of parts removed against those installed."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If a breakage occurs with unlocated fragments, the incident procedure must be run: stop, inspect the elevator and accumulation points, review rejected product and confirm that the recovered fragments match the damaged part. Detectability reduces uncertainty, but mass reconciliation of the part is the most robust evidence that no material remains in the line."
+      },
+      {
+        "type": "h2",
+        "text": "When to choose a detectable bucket over other alternatives"
+      },
+      {
+        "type": "p",
+        "text": "The choice between standard polyamide, detectable polyamide and stainless steel depends on the product, the risk, the available detection system and life-cycle cost."
+      },
+      {
+        "type": "p",
+        "text": "The detectable bucket is the consistent option when the line has a metal detector downstream, the product is high-value or sensitive, the customer or certification scheme requires control of plastic foreign bodies and a light, low-friction element is needed. It is particularly suitable for granulates, flours, sugars, cereals, additives and premixes."
+      },
+      {
+        "type": "p",
+        "text": "Stainless steel is preferable for highly abrasive product, high temperatures or hygiene requirements that exclude polymer. Its mass is greater, it increases load on belt and drive, and metal fragments, although detectable, can damage downstream equipment. Standard polyamide is only defensible on lines without metal detection where the risk is controlled by other documented means, such as fine sieving before packing."
+      },
+      {
+        "type": "p",
+        "text": "To assess a replacement in an existing elevator, Toromac offers the CALYON X metal detectable 5-litre reference, made from polyamide with a metal powder additive. Dimensions, fixing type and belt compatibility are available on the product sheet: CALYON X metal detectable bucket 5 l (/productos/cangilon-calyon-x-metal-detectable-5l). To validate detectability with your product and equipment, request a part sample from the technical department."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": {
+        "es": "¿Un cangilón metal detectable es completamente detectable en cualquier tamaño de fragmento?",
+        "en": "Is a metal detectable bucket fully detectable at any fragment size?"
+      },
+      "answer": {
+        "es": "No. La señal depende del volumen de compuesto metálico del fragmento, del efecto producto, de la apertura del túnel y de la frecuencia del detector. Los fragmentos de rotura habituales, de varios centímetros, son los que el sistema está diseñado para detectar; una esquirla de pocos milímetros puede quedar bajo el umbral. Por ello debe validarse el detector con un fragmento real cortado de una pieza nueva, con el producto en circulación, y registrar el resultado como parte del plan de control.",
+        "en": "No. The signal depends on the metallic compound volume of the fragment, product effect, tunnel aperture and detector frequency. Typical breakage fragments of several centimetres are those the system is designed to detect; a splinter of a few millimetres may fall below threshold. The detector should therefore be validated with a real fragment cut from a new part, with product flowing, and the result recorded as part of the control plan."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Sirve un cangilón metal detectable si la línea no tiene detector de metales?",
+        "en": "Is a metal detectable bucket useful if the line has no metal detector?"
+      },
+      "answer": {
+        "es": "No aporta ventaja de seguridad por sí solo. La detectabilidad es una propiedad pasiva: requiere un detector aguas abajo que cubra todo el producto y un sistema de rechazo operativo. Sin ellos, el cangilón funciona como un cangilón de poliamida convencional. Si no se prevé instalar detección, debe documentarse otra medida de control del peligro, como tamizado o inspección, y valorar si la inversión en el detector está justificada por el análisis de riesgos.",
+        "en": "It provides no safety advantage on its own. Detectability is a passive property: it requires a detector downstream covering all the product and an operational reject system. Without them, the bucket behaves like a conventional polyamide bucket. If detection is not planned, another hazard control measure must be documented, such as sieving or inspection, and the risk analysis should determine whether investing in a detector is justified."
+      }
+    },
+    {
+      "question": {
+        "es": "¿El cangilón detectable también se detecta por rayos X?",
+        "en": "Is the detectable bucket also detected by X-ray?"
+      },
+      "answer": {
+        "es": "No debe suponerse. La detección por rayos X depende de la diferencia de densidad entre el fragmento y el producto, no de la conductividad. Un compuesto de poliamida con carga metálica puede aumentar su densidad aparente respecto a la poliamida natural, pero el resultado varía con el producto, el espesor y la resolución del equipo. Si la línea emplea rayos X, debe realizarse una prueba específica con un fragmento de la pieza y documentarla por separado.",
+        "en": "It should not be assumed. X-ray detection depends on the density difference between fragment and product, not on conductivity. A polyamide compound with metallic filler may have higher apparent density than natural polyamide, but the result varies with product, thickness and equipment resolution. If the line uses X-ray, a specific test with a fragment of the part must be carried out and documented separately."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Se pueden mezclar cangilones detectables y no detectables en el mismo elevador?",
+        "en": "Can detectable and non-detectable buckets be mixed in the same elevator?"
+      },
+      "answer": {
+        "es": "No es recomendable. Las piezas no detectables mantienen el riesgo original y el detector no puede identificar sus fragmentos, de modo que la mezcla invalida la justificación del control. Lo correcto es sustituir el juego completo, registrar la referencia y la fecha de instalación y retirar del almacén las piezas no detectables destinadas a ese elevador, para evitar errores de recambio en futuras paradas de mantenimiento.",
+        "en": "It is not recommended. Non-detectable parts retain the original risk and the detector cannot identify their fragments, so mixing invalidates the control rationale. The correct approach is to replace the complete set, record the reference and installation date and remove non-detectable parts intended for that elevator from stock, to avoid replacement errors during future maintenance stops."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Qué documentación debe solicitarse para el uso alimentario del cangilón?",
+        "en": "What documentation should be requested for food use of the bucket?"
+      },
+      "answer": {
+        "es": "Debe solicitarse la declaración de conformidad para materiales en contacto con alimentos conforme al Reglamento (CE) 1935/2004 y, para plásticos, al Reglamento (UE) 10/2011, que cubra el compuesto completo y no solo la resina base. Conviene añadir la información de trazabilidad por lote, la ficha técnica del material y, si el sector lo requiere, la documentación de ausencia de sustancias específicas. Esta documentación se integra en el expediente de proveedores del sistema APPCC.",
+        "en": "Request the declaration of conformity for food contact materials under Regulation (EC) 1935/2004 and, for plastics, Regulation (EU) 10/2011, covering the complete compound and not only the base resin. Add batch traceability information, the material technical sheet and, where the sector requires it, documentation on the absence of specific substances. This documentation is incorporated into the supplier file of the HACCP system."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cuándo debe sustituirse un cangilón detectable aunque no se haya roto?",
+        "en": "When should a detectable bucket be replaced even if it has not broken?"
+      },
+      "answer": {
+        "es": "Debe sustituirse ante grietas visibles, deformación que afecte a la descarga, desgaste del labio que reduzca la geometría original, holgura en los taladros de fijación o pérdida de material superficial. No existe una vida útil fija: depende de la abrasividad del producto, la velocidad y la humedad. Se recomienda fijar un criterio por horas de servicio a partir de la inspección en las primeras paradas y actualizarlo con el histórico de desgaste de su instalación.",
+        "en": "Replace it upon visible cracks, deformation affecting discharge, lip wear reducing the original geometry, play in the fixing holes or loss of surface material. There is no fixed service life: it depends on product abrasiveness, speed and moisture. It is advisable to set an operating-hours criterion based on inspection at the first stops and update it with the wear history of your installation."
+      }
+    }
+  ],
+  "tags": {
+    "es": [
+      "cangilón metal detectable",
+      "cangilones de poliamida",
+      "elevador de cangilones",
+      "detector de metales",
+      "seguridad alimentaria",
+      "cuerpos extraños",
+      "APPCC",
+      "CALYON X"
+    ],
+    "en": [
+      "metal detectable bucket",
+      "polyamide buckets",
+      "bucket elevator",
+      "metal detector",
+      "food safety",
+      "foreign bodies",
+      "HACCP",
+      "CALYON X"
+    ]
+  }
+}
