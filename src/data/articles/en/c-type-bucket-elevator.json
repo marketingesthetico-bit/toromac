@@ -1,0 +1,755 @@
+{
+  "id": "elevador-de-cangilones-tipo-c",
+  "slug": {
+    "es": "elevador-de-cangilones-tipo-c",
+    "en": "c-type-bucket-elevator"
+  },
+  "publishedAt": "2026-12-17T08:02:18.379Z",
+  "updatedAt": "2026-12-17T08:02:18.379Z",
+  "author": "Equipo Toromac",
+  "category": "elevacion-transporte",
+  "relatedProduct": "elevador-cangilones-tipo-c",
+  "title": {
+    "es": "Elevador de cangilones tipo C: guía técnica de selección y dimensionamiento",
+    "en": "C-type bucket elevator: technical guide to selection and sizing"
+  },
+  "metaDescription": {
+    "es": "Elevador de cangilones tipo C: funcionamiento, dimensionamiento, materiales, ATEX y mantenimiento para granulados y polvos. Guía técnica de Toromac.",
+    "en": "C-type bucket elevator: operation, sizing, materials, ATEX and maintenance for granules and powders. Technical guide by Toromac."
+  },
+  "heroImage": "/images/products/elevador-cangilones-tipo-c.jpg",
+  "heroImageAlt": {
+    "es": "Elevador de cangilones tipo C en acero inoxidable instalado en línea de proceso",
+    "en": "Stainless steel c-type bucket elevator installed in a process line"
+  },
+  "seo": {
+    "es": {
+      "title": "Elevador de cangilones tipo C: guía técnica | Toromac",
+      "description": "Elevador de cangilones tipo C: funcionamiento, dimensionamiento, materiales, ATEX y mantenimiento para granulados y polvos. Guía técnica de Toromac."
+    },
+    "en": {
+      "title": "C-type bucket elevator: technical guide | Toromac",
+      "description": "C-type bucket elevator: operation, sizing, materials, ATEX and maintenance for granules and powders. Technical guide by Toromac."
+    }
+  },
+  "content": {
+    "es": [
+      {
+        "type": "p",
+        "text": "El elevador de cangilones tipo C es un equipo de transporte vertical continuo para productos a granel de flujo libre y para polvos de granulometría fina o media. Eleva el material mediante cangilones fijados a una banda o a una cadena, que circulan dentro de una carcasa cerrada entre una cabeza motriz y un pie tensor. Se utiliza en plantas de alimentación, farmacia, química y nutrición animal para alimentar silos, mezcladoras, tolvas de envasado, líneas de extrusión o cribas. Este artículo describe el principio de funcionamiento, la geometría del cangilón, el dimensionamiento con un ejemplo numérico, los criterios de selección de materiales y los requisitos de higiene y seguridad, con el objetivo de que el responsable de proyecto o de mantenimiento pueda especificar el equipo con datos completos."
+      },
+      {
+        "type": "h2",
+        "text": "Qué es un elevador de cangilones tipo C"
+      },
+      {
+        "type": "p",
+        "text": "La denominación «tipo C» se asocia en el mercado a una configuración compacta de elevador con cangilones de perfil redondeado y poca profundidad, montados a paso regular sobre banda textil o cadena, con carga por dragado en el pie y descarga por fuerza centrífuga en la cabeza. La nomenclatura no está armonizada entre fabricantes: algunos catálogos usan A, B, C o Z para designar la forma del cangilón, otros para designar la configuración completa del elevador. Por ello conviene confirmar siempre en la ficha técnica el tipo de cangilón, el paso, el tipo de descarga y el elemento de tracción antes de comparar ofertas."
+      },
+      {
+        "type": "p",
+        "text": "En su formulación habitual, el elevador tipo C está pensado para materiales de caída libre: cereales, piensos en harina o granulados, pellets, semillas, azúcar, sal, granulados plásticos, excipientes y productos químicos de baja abrasividad. No es la solución indicada para productos húmedos, pegajosos, muy abrasivos o frágiles que no toleren el impacto de la descarga centrífuga. En esos casos se evalúan elevadores de descarga continua por gravedad, cadenas con cangilones de poliuretano o transportadores alternativos."
+      },
+      {
+        "type": "p",
+        "text": "Sus rasgos distintivos frente a otros equipos de elevación son la baja potencia específica, la estanqueidad al polvo por carcasa cerrada, la altura de elevación elevada con una huella en planta reducida y la posibilidad de fabricación en acero al carbono, galvanizado o acero inoxidable AISI 304 y 316."
+      },
+      {
+        "type": "h2",
+        "text": "Principio de funcionamiento: carga, ascenso y descarga"
+      },
+      {
+        "type": "p",
+        "text": "El ciclo se compone de tres fases. En la carga, el material entra por la boca de alimentación situada en el tramo inferior y se acumula en el pie del elevador. Los cangilones, al girar sobre el tambor inferior, dragan el producto y se llenan por inmersión parcial. Es el método habitual en materiales finos y polvorientos. Cuando el producto es granulado y fluido, puede utilizarse alimentación directa sobre el ramal ascendente, que reduce la resistencia de dragado y el desgaste."
+      },
+      {
+        "type": "p",
+        "text": "En el ascenso, los cangilones cargados viajan por el ramal ascendente, guiados por la banda o la cadena. La carcasa se divide habitualmente en dos conductos, uno por ramal, o en un único conducto con ambos ramales. La velocidad lineal se mantiene constante, normalmente entre 1 y 2,5 m/s según el producto y el diámetro de la polea de cabeza."
+      },
+      {
+        "type": "p",
+        "text": "En la descarga, al contornear la polea de cabeza, el material sale proyectado por la fuerza centrífuga hacia la boca de descarga. Para que la descarga sea correcta, la relación entre la velocidad y el radio debe situarse en un rango que garantice la trayectoria del producto hacia la salida y no hacia el ramal descendente. El parámetro de referencia es la distancia polar, definida como g/ω², donde ω es la velocidad angular de la polea. Si la distancia polar es menor que el radio de giro de los cangilones, la descarga es centrífuga; si es mayor, el producto tiende a salir por gravedad y requiere otra geometría de cangilón."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Carga por dragado: adecuada para polvos y granulados finos; mayor esfuerzo en el pie y mayor desgaste del borde del cangilón.",
+          "Carga directa: adecuada para granulados fluidos; menor consumo energético y menor degradación del producto.",
+          "Descarga centrífuga: requiere velocidad suficiente; produce proyección del producto y puede generar finos en productos frágiles.",
+          "Retorno de producto: si la velocidad es excesiva o insuficiente, parte del material cae al pie y se recircula, lo que reduce la capacidad efectiva."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Componentes principales y materiales de construcción"
+      },
+      {
+        "type": "p",
+        "text": "Un elevador de cangilones tipo C consta de cabeza, tramos intermedios, pie, elemento de tracción, cangilones, grupo motriz y elementos de seguridad. Cada conjunto condiciona la vida útil y el mantenimiento."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cabeza: aloja la polea motriz, el eje, los rodamientos y la boca de descarga. Incluye la tapa de inspección y, en equipos con requisitos de seguridad, el sensor de velocidad.",
+          "Tramos intermedios: módulos de carcasa de longitud estándar que permiten ajustar la altura total. Las uniones atornilladas con junta evitan emisiones de polvo.",
+          "Pie: contiene la polea tensora, el mecanismo de tensado por husillo y la boca de alimentación. Debe disponer de trampilla de limpieza.",
+          "Elemento de tracción: banda textil de poliéster-poliamida (EP) o cadena de acero. La banda es la opción estándar en productos de baja temperatura; la cadena se emplea con temperaturas elevadas o esfuerzos altos.",
+          "Cangilones: de acero estampado, acero inoxidable, polietileno o polipropileno, según el producto y el requisito de higiene.",
+          "Grupo motriz: motorreductor de ejes paralelos o ortogonales, con variador de frecuencia si se requiere ajuste de velocidad, y antirretorno para evitar el giro inverso con los cangilones cargados.",
+          "Elementos de seguridad: detector de giro, sensor de desalineación de banda, control de temperatura en rodamientos y paneles de venteo en aplicaciones con atmósfera explosiva."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "En cuanto a materiales, el acero al carbono con pintura epoxi es suficiente en piensos y cereales secos. El acero galvanizado mejora la resistencia a la corrosión en ambientes húmedos. El acero inoxidable AISI 304 es el estándar en alimentación y farmacia; el AISI 316 se reserva para productos con cloruros, ácidos orgánicos o limpiezas con agentes agresivos."
+      },
+      {
+        "type": "h2",
+        "text": "El cangilón tipo C: geometría, material y paso"
+      },
+      {
+        "type": "p",
+        "text": "El cangilón es el elemento que determina la capacidad volumétrica y el comportamiento en la descarga. El perfil tipo C presenta un frontal redondeado y una profundidad moderada respecto a la proyección, lo que facilita el vaciado centrífugo de productos de flujo libre y limita la retención de residuos en el fondo. Los cangilones de acero estampado se fabrican sin soldaduras internas, lo que reduce los puntos de acumulación."
+      },
+      {
+        "type": "p",
+        "text": "La selección del material del cangilón depende del producto. El acero estampado es robusto y económico para granulados no abrasivos. El acero inoxidable cumple requisitos sanitarios y soporta limpieza intensiva. El polietileno y el polipropileno son ligeros, silenciosos y reducen la generación de chispas, con la limitación de la temperatura máxima de servicio y de la rigidez en cangilones de gran tamaño."
+      },
+      {
+        "type": "p",
+        "text": "El paso, es decir, la distancia entre ejes de cangilones consecutivos, influye en la capacidad y en la calidad de la descarga. Un paso corto aumenta la capacidad, pero puede provocar interferencia entre el producto que sale de un cangilón y el siguiente. Un paso largo reduce la capacidad y mejora la limpieza de la descarga. Como valor de partida, el paso suele situarse entre 1,5 y 3 veces la proyección del cangilón, a validar con el fabricante según la densidad y la fluidez del producto."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Parámetro",
+          "Valor orientativo",
+          "Observaciones"
+        ],
+        "rows": [
+          [
+            "Tipo de descarga",
+            "Centrífuga",
+            "Requiere velocidad ajustada al diámetro de la polea"
+          ],
+          [
+            "Elemento de tracción",
+            "Banda textil o cadena",
+            "Cadena para temperatura o esfuerzo elevados"
+          ],
+          [
+            "Velocidad lineal",
+            "1,0 a 2,5 m/s",
+            "Mayor velocidad con polea de mayor diámetro"
+          ],
+          [
+            "Coeficiente de llenado",
+            "0,6 a 0,85",
+            "Depende de fluidez y método de carga"
+          ],
+          [
+            "Altura de elevación",
+            "Hasta 30 m",
+            "Valores superiores requieren análisis específico"
+          ],
+          [
+            "Material de cangilón",
+            "Acero, inox, PE, PP",
+            "Según producto, temperatura e higiene"
+          ],
+          [
+            "Capacidad típica",
+            "1 a 100 m³/h",
+            "Según ancho de cangilón y velocidad"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Los valores de la tabla son orientativos y varían con el tamaño de equipo, el producto y la configuración. El dimensionamiento definitivo debe basarse en la densidad aparente, la granulometría, la humedad y la temperatura reales del material."
+      },
+      {
+        "type": "h2",
+        "text": "Productos y aplicaciones adecuados"
+      },
+      {
+        "type": "p",
+        "text": "El elevador tipo C funciona bien con productos secos, de flujo libre y con tamaño de partícula homogéneo. En nutrición animal se emplea para elevar harinas, piensos granulados, cereales, soja y correctores. En alimentación se utiliza con azúcar, sal, arroz, legumbres, frutos secos, café y cacao en grano, así como para alimentar envasadoras y dosificadoras multicabezal. En farmacia se aplica a excipientes granulados y principios activos no friables. En química se emplea con sales, resinas granuladas, fertilizantes y catalizadores de baja abrasividad."
+      },
+      {
+        "type": "p",
+        "text": "Los productos que requieren análisis específico son los siguientes:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Productos higroscópicos o con humedad superior al 12 o 14 por ciento: tienden a adherirse al fondo del cangilón y a formar puentes en el pie.",
+          "Productos abrasivos como arena, cemento o minerales duros: aceleran el desgaste del borde del cangilón y de la banda; requieren cadena y cangilones reforzados.",
+          "Productos frágiles como cereales inflados, copos o snacks: la descarga centrífuga y el dragado provocan rotura; es preferible un elevador de descarga por gravedad o de baja velocidad.",
+          "Productos con alta temperatura: la banda textil limita la temperatura de servicio; por encima de aproximadamente 100 a 120 grados Celsius se utiliza cadena.",
+          "Polvos muy finos y fluidizables: pueden desbordar por el efecto de aireación en el pie; requieren desaireación y control del caudal de alimentación."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Cuando el proceso exige trazabilidad y cambio frecuente de producto, se recomienda un diseño con carcasa de fácil apertura, fondo del pie con vaciado total y superficies interiores sin retenciones."
+      },
+      {
+        "type": "h2",
+        "text": "Dimensionamiento: capacidad, velocidad y potencia"
+      },
+      {
+        "type": "p",
+        "text": "La capacidad teórica de un elevador de cangilones se obtiene a partir del volumen del cangilón, del número de cangilones por metro de banda, de la velocidad y del coeficiente de llenado. La fórmula es Q = 3,6 × (V / p) × v × φ × ρ, con Q en t/h, V el volumen del cangilón en litros, p el paso en metros, v la velocidad en m/s, φ el coeficiente de llenado y ρ la densidad aparente en t/m³."
+      },
+      {
+        "type": "p",
+        "text": "Ejemplo orientativo: cangilón de 1,2 litros, paso de 0,20 m, velocidad de 1,4 m/s, coeficiente de llenado de 0,75 y densidad aparente de 0,75 t/m³. El número de cangilones por segundo es 1,4 / 0,20 = 7. El volumen transportado es 7 × 1,2 × 0,75 = 6,3 litros por segundo, es decir, 22,7 m³/h. La capacidad másica resulta 22,7 × 0,75 ≈ 17 t/h."
+      },
+      {
+        "type": "p",
+        "text": "Para verificar la descarga se calcula el número de Froude en la polea de cabeza, Fr = v² / (g × R). Con una polea de 400 mm de diámetro, con el radio efectivo de giro de los cangilones aproximado a 0,20 m, y v = 1,4 m/s, resulta Fr = 1,96 / (9,81 × 0,20) ≈ 1,0. Esto equivale a una distancia polar igual al radio, en el límite de la descarga centrífuga. Para productos de flujo libre es habitual trabajar con valores algo superiores, por ejemplo Fr entre 1,1 y 1,5, lo que implica aumentar la velocidad (por ejemplo, 1,6 m/s da Fr ≈ 1,3) o ajustar el diámetro de la polea. Al modificar la velocidad debe recalcularse la capacidad."
+      },
+      {
+        "type": "p",
+        "text": "La potencia teórica de elevación es P = Q × g × H / 3600, con Q en kg/h... en unidades prácticas: para 17 t/h y 12 m de altura, el flujo másico es 4,72 kg/s, y P = 4,72 × 9,81 × 12 ≈ 0,56 kW. A esta cifra se suman las pérdidas por dragado, rozamiento de rodamientos, inercia de arranque y rendimiento de transmisión. Con un rendimiento global de 0,5 a 0,6 en carga por dragado, la potencia absorbida se sitúa en torno a 1 a 1,2 kW, y la selección habitual del motor sería de 2,2 kW para disponer de margen de arranque y de variación de producto."
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: calcule la capacidad con un coeficiente de llenado conservador de 0,65 a 0,75 y sobredimensione la capacidad nominal un 15 a 25 por ciento respecto al caudal máximo de proceso. Verifique siempre el número de Froude en cabeza tras fijar la velocidad; una capacidad correcta con descarga deficiente genera recirculación y consumo adicional."
+      },
+      {
+        "type": "h2",
+        "text": "Elevador tipo C frente a otras configuraciones"
+      },
+      {
+        "type": "p",
+        "text": "La elección entre configuraciones depende del producto, de la altura y de los requisitos de higiene. El elevador tipo C de descarga centrífuga es la opción más extendida en granulados de flujo libre por su sencillez, su bajo coste de adquisición y su consumo energético moderado."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Elevador tipo Z o de transporte en Z: combina un tramo horizontal o inclinado con otro vertical, útil cuando el layout exige un desplazamiento lateral; la configuración geométrica es distinta de la del elevador vertical simple.",
+          "Elevador de descarga continua por gravedad: cangilones contiguos, velocidad baja de 0,5 a 1 m/s, para productos frágiles, pegajosos o de baja fluidez; menor capacidad por metro cuadrado de sección, pero menor degradación.",
+          "Elevador de cadena con cangilones pesados: para productos abrasivos, calientes o de alta densidad; mayor coste y mantenimiento por lubricación y desgaste de eslabones.",
+          "Transportador helicoidal inclinado: solución para alturas reducidas y distancias cortas; mayor consumo y mayor degradación del producto.",
+          "Transporte neumático: resuelve trazados complejos; consumo energético por tonelada superior y mayor rotura en productos frágiles."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Como criterio general, a partir de 6 a 8 metros de altura y con productos de flujo libre, el elevador de cangilones presenta mejor consumo energético por tonelada elevada que el transporte neumático o el helicoidal. Por debajo de esa altura, el balance depende del layout y de la limpieza."
+      },
+      {
+        "type": "h2",
+        "text": "Higiene, atmósferas explosivas y seguridad"
+      },
+      {
+        "type": "p",
+        "text": "En alimentación y farmacia, el diseño debe cumplir con el Reglamento (CE) 1935/2004 sobre materiales en contacto con alimentos y con las buenas prácticas de fabricación del Reglamento (CE) 2023/2006. Esto implica acero inoxidable en las superficies de contacto, soldaduras continuas y pulidas, acabados con rugosidad Ra por debajo de 0,8 micras en zonas críticas, ausencia de zonas muertas y acceso a inspección y limpieza. Las bandas y los cangilones de plástico deben disponer de declaración de conformidad para contacto alimentario."
+      },
+      {
+        "type": "p",
+        "text": "En polvos combustibles como harinas, almidón, azúcar, piensos o excipientes orgánicos, el interior del elevador puede constituir una zona clasificada. La Directiva 2014/34/UE (ATEX) exige que el equipo se suministre con la categoría adecuada a la zona (20, 21 o 22) y que el usuario realice la evaluación de riesgos según la Directiva 1999/92/CE. Las medidas habituales incluyen:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Banda antiestática y puesta a tierra de todos los componentes metálicos.",
+          "Cangilones antiestáticos o metálicos, evitando plásticos no disipativos.",
+          "Detector de giro y de desalineación de banda con parada automática.",
+          "Sensores de temperatura en rodamientos de cabeza y pie.",
+          "Paneles de venteo dimensionados según EN 14491 o sistemas de supresión, con conducción segura de los gases de venteo.",
+          "Trampillas y puertas de inspección con cierre seguro y, en su caso, enclavamiento.",
+          "Evitar fuentes de ignición mecánicas mediante holguras correctas entre cangilones y carcasa."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Desde el punto de vista de seguridad de máquinas, el equipo debe cumplir con la Directiva 2006/42/CE: protecciones fijas en transmisiones, enclavamientos en accesos y parada de emergencia accesible. En instalaciones con operarios en plataformas elevadas se requiere acceso seguro a cabeza y a los puntos de lubricación."
+      },
+      {
+        "type": "h2",
+        "text": "Mantenimiento y fallos frecuentes"
+      },
+      {
+        "type": "p",
+        "text": "El mantenimiento de un elevador de cangilones se basa en inspecciones periódicas del elemento de tracción, de los cangilones, de los rodamientos y de la alineación. Una frecuencia orientativa es la inspección visual semanal, la comprobación de tensión y alineación mensual y la revisión completa semestral o anual según horas de servicio y abrasividad del producto."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Síntoma",
+          "Causa probable",
+          "Acción correctiva"
+        ],
+        "rows": [
+          [
+            "Banda desplazada hacia un lado",
+            "Desalineación de poleas o tensión desigual",
+            "Reajustar husillos de tensado y verificar paralelismo de ejes"
+          ],
+          [
+            "Producto en el pie de forma continua",
+            "Velocidad insuficiente, cangilones deformados o llenado excesivo",
+            "Revisar Froude, sustituir cangilones y regular alimentación"
+          ],
+          [
+            "Deslizamiento de banda en polea motriz",
+            "Tensión baja o humedad en la polea",
+            "Tensar, revisar recubrimiento de polea y causa de humedad"
+          ],
+          [
+            "Rotura de cangilones o de tornillería",
+            "Atascos, cuerpos extraños o fatiga",
+            "Instalar imán o tamiz previo y revisar fijaciones por par"
+          ],
+          [
+            "Sobrecalentamiento de rodamientos",
+            "Lubricación inadecuada o contaminación por polvo",
+            "Revisar engrase, juntas y sellado de eje"
+          ],
+          [
+            "Consumo eléctrico elevado",
+            "Dragado excesivo, retorno de producto o tensión alta",
+            "Pasar a carga directa y revisar tensión y velocidad"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: sustituya los cangilones y los tornillos por juegos completos o por tramos continuos, no de forma aislada. Un cangilón nuevo junto a otros desgastados modifica el llenado y el equilibrio de la banda, y un tornillo de diferente calidad es origen frecuente de rotura y de cuerpos extraños en el producto."
+      },
+      {
+        "type": "p",
+        "text": "Conviene registrar las horas de servicio, la corriente del motor en régimen estable y los cambios de producto. Un incremento sostenido de la corriente es un indicador temprano de desgaste, de tensión incorrecta o de acumulación en el pie. Debe disponerse además de un stock mínimo de recambios críticos: cangilones, tornillería, banda o tramo de cadena, rodamientos y juntas."
+      },
+      {
+        "type": "h2",
+        "text": "Criterios de selección y datos para solicitar oferta"
+      },
+      {
+        "type": "p",
+        "text": "Una especificación completa reduce las iteraciones y evita desviaciones de capacidad o de higiene. Los datos mínimos para dimensionar un elevador de cangilones tipo C son los siguientes:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Producto: denominación, densidad aparente suelta y compactada, granulometría, humedad, temperatura, abrasividad y fragilidad.",
+          "Capacidad nominal y máxima en t/h o m³/h, y régimen de trabajo en horas por día.",
+          "Altura entre bocas de carga y descarga, y condicionantes de layout: ubicación de plataformas, huecos y alturas libres.",
+          "Tipo de alimentación: por gravedad desde tolva, desde transportador o dosificador, y caudal de entrada.",
+          "Requisitos de higiene: acero inoxidable AISI 304 o 316, acabado superficial, necesidad de limpieza húmeda y declaración de conformidad.",
+          "Clasificación ATEX de la zona, si procede, y características de explosividad del polvo (Kst, Pmax, energía mínima de ignición).",
+          "Alimentación eléctrica, necesidad de variador de frecuencia y requisitos de integración con el sistema de control.",
+          "Condiciones ambientales: interior o exterior, temperatura, humedad y atmósfera corrosiva."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Toromac fabrica elevadores de cangilones tipo C a medida, con carcasa en acero al carbono o inoxidable, cangilones de acero o plástico alimentario y opciones de seguridad ATEX. Puede consultar la configuración, las dimensiones disponibles y solicitar un estudio técnico en la ficha del producto: elevador de cangilones tipo C (/productos/elevador-cangilones-tipo-c). Con los datos de producto, capacidad y altura, el departamento técnico verifica la capacidad, el número de Froude, la potencia y el diseño de la carcasa antes de emitir oferta."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "The c-type bucket elevator is a continuous vertical conveying machine for free-flowing bulk materials and for fine to medium powders. It lifts the product in buckets fixed to a belt or chain, which run inside a closed casing between a drive head and a take-up boot. It is used in food, pharmaceutical, chemical and animal-feed plants to feed silos, mixers, packing hoppers, extrusion lines or screens. This article describes the operating principle, bucket geometry, sizing with a numerical example, material selection criteria, and hygiene and safety requirements, so that project and maintenance managers can specify the equipment with complete data."
+      },
+      {
+        "type": "h2",
+        "text": "What a c-type bucket elevator is"
+      },
+      {
+        "type": "p",
+        "text": "The term 'type C' is associated in the market with a compact elevator configuration using shallow, rounded-profile buckets mounted at regular pitch on a textile belt or chain, with loading by scooping at the boot and discharge by centrifugal force at the head. The nomenclature is not harmonised between manufacturers: some catalogues use A, B, C or Z to describe the bucket shape, others to describe the complete elevator layout. Always confirm bucket type, pitch, discharge type and traction element on the datasheet before comparing quotations."
+      },
+      {
+        "type": "p",
+        "text": "In its usual form, the type C elevator is designed for free-flowing materials: cereals, mash and pelleted feed, seeds, sugar, salt, plastic granules, excipients and low-abrasion chemicals. It is not the right solution for wet, sticky, highly abrasive or fragile products that cannot tolerate the impact of centrifugal discharge. In those cases, continuous gravity-discharge elevators, chain elevators with polyurethane buckets, or alternative conveyors are assessed."
+      },
+      {
+        "type": "p",
+        "text": "Its distinguishing features compared with other lifting equipment are low specific power, dust tightness through the closed casing, high lift with a small footprint, and the option of manufacture in carbon steel, galvanised steel or AISI 304 and 316 stainless steel."
+      },
+      {
+        "type": "h2",
+        "text": "Operating principle: loading, lifting and discharge"
+      },
+      {
+        "type": "p",
+        "text": "The cycle has three phases. During loading, the material enters through the feed inlet in the lower section and accumulates in the boot. As the buckets turn around the lower pulley, they scoop the product and fill by partial immersion. This is the usual method for fine and dusty materials. When the product is granular and fluid, direct feeding onto the ascending leg can be used, which reduces scooping resistance and wear."
+      },
+      {
+        "type": "p",
+        "text": "During the lift, loaded buckets travel up the ascending leg, guided by the belt or chain. The casing is usually divided into two ducts, one per leg, or built as a single duct housing both legs. Linear speed is kept constant, normally between 1 and 2.5 m/s depending on the product and head pulley diameter."
+      },
+      {
+        "type": "p",
+        "text": "At discharge, as the buckets pass around the head pulley, the material is thrown by centrifugal force towards the discharge spout. For correct discharge, the relationship between speed and radius must fall within a range that sends the product to the outlet and not into the descending leg. The reference parameter is the pole distance, defined as g/ω², where ω is the angular speed of the pulley. If the pole distance is less than the bucket turning radius, discharge is centrifugal; if it is greater, the product tends to fall out by gravity and requires a different bucket geometry."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Scooping load: suitable for powders and fine granules; higher boot effort and greater wear of the bucket lip.",
+          "Direct load: suitable for fluid granules; lower energy consumption and less product degradation.",
+          "Centrifugal discharge: requires sufficient speed; throws the product and can generate fines in fragile materials.",
+          "Product backlegging: if speed is too high or too low, part of the material falls back to the boot and recirculates, reducing effective capacity."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Main components and construction materials"
+      },
+      {
+        "type": "p",
+        "text": "A c-type bucket elevator consists of a head, intermediate sections, a boot, a traction element, buckets, a drive unit and safety devices. Each assembly affects service life and maintenance."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Head: houses the drive pulley, shaft, bearings and discharge spout. It includes the inspection cover and, where safety requirements apply, the speed sensor.",
+          "Intermediate sections: standard-length casing modules that allow the total height to be adjusted. Bolted joints with gaskets prevent dust emissions.",
+          "Boot: contains the tail pulley, the screw take-up mechanism and the feed inlet. It must have a clean-out hatch.",
+          "Traction element: polyester-polyamide (EP) textile belt or steel chain. The belt is the standard option for low-temperature products; chain is used for high temperatures or heavy loads.",
+          "Buckets: stamped steel, stainless steel, polyethylene or polypropylene, depending on the product and hygiene requirement.",
+          "Drive unit: parallel-shaft or right-angle geared motor, with a frequency inverter if speed adjustment is required, and a backstop to prevent reverse rotation with loaded buckets.",
+          "Safety devices: rotation detector, belt misalignment sensor, bearing temperature monitoring, and explosion vent panels in explosive atmospheres."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Regarding materials, carbon steel with epoxy paint is sufficient for dry feed and cereals. Galvanised steel improves corrosion resistance in humid environments. AISI 304 stainless steel is the standard in food and pharmaceutical applications; AISI 316 is reserved for products with chlorides, organic acids or aggressive cleaning agents."
+      },
+      {
+        "type": "h2",
+        "text": "The type C bucket: geometry, material and pitch"
+      },
+      {
+        "type": "p",
+        "text": "The bucket determines volumetric capacity and discharge behaviour. The type C profile has a rounded front and moderate depth relative to its projection, which facilitates centrifugal emptying of free-flowing products and limits residue retention at the bottom. Stamped steel buckets are produced without internal welds, which reduces accumulation points."
+      },
+      {
+        "type": "p",
+        "text": "Bucket material depends on the product. Stamped steel is robust and economical for non-abrasive granules. Stainless steel meets sanitary requirements and withstands intensive cleaning. Polyethylene and polypropylene are light, quiet and reduce spark generation, with the limitation of maximum service temperature and lower stiffness in large buckets."
+      },
+      {
+        "type": "p",
+        "text": "Pitch, the distance between the axes of consecutive buckets, influences capacity and discharge quality. A short pitch increases capacity but can cause interference between the product leaving one bucket and the next. A long pitch reduces capacity and improves discharge clearance. As a starting value, pitch is typically between 1.5 and 3 times the bucket projection, to be validated with the manufacturer according to product density and flowability."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Parameter",
+          "Indicative value",
+          "Remarks"
+        ],
+        "rows": [
+          [
+            "Discharge type",
+            "Centrifugal",
+            "Requires speed matched to pulley diameter"
+          ],
+          [
+            "Traction element",
+            "Textile belt or chain",
+            "Chain for high temperature or heavy duty"
+          ],
+          [
+            "Linear speed",
+            "1.0 to 2.5 m/s",
+            "Higher speed with larger pulley diameter"
+          ],
+          [
+            "Fill factor",
+            "0.6 to 0.85",
+            "Depends on flowability and loading method"
+          ],
+          [
+            "Lift height",
+            "Up to 30 m",
+            "Higher values require specific analysis"
+          ],
+          [
+            "Bucket material",
+            "Steel, stainless, PE, PP",
+            "According to product, temperature and hygiene"
+          ],
+          [
+            "Typical capacity",
+            "1 to 100 m³/h",
+            "Depends on bucket width and speed"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The table values are indicative and vary with equipment size, product and configuration. Final sizing must be based on the actual bulk density, particle size, moisture and temperature of the material."
+      },
+      {
+        "type": "h2",
+        "text": "Suitable products and applications"
+      },
+      {
+        "type": "p",
+        "text": "The type C elevator performs well with dry, free-flowing products of uniform particle size. In animal nutrition it is used to lift meals, pelleted feed, cereals, soya and correctors. In food processing it handles sugar, salt, rice, pulses, nuts, coffee and cocoa beans, and feeds packing machines and multihead dosers. In pharmaceuticals it is applied to granulated excipients and non-friable active ingredients. In chemicals it is used with salts, granulated resins, fertilisers and low-abrasion catalysts."
+      },
+      {
+        "type": "p",
+        "text": "The following products require specific analysis:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Hygroscopic products or those with moisture above 12 to 14 percent: they tend to stick to the bucket bottom and form bridges in the boot.",
+          "Abrasive products such as sand, cement or hard minerals: they accelerate wear of the bucket lip and belt; they require chain and reinforced buckets.",
+          "Fragile products such as puffed cereals, flakes or snacks: centrifugal discharge and scooping cause breakage; a gravity-discharge or low-speed elevator is preferable.",
+          "High-temperature products: the textile belt limits service temperature; above approximately 100 to 120 degrees Celsius, chain is used.",
+          "Very fine, fluidisable powders: they can flood through aeration in the boot; they require deaeration and control of the feed rate."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Where the process demands traceability and frequent product changes, a design with an easy-opening casing, a boot with full drain-down and interior surfaces free of retention points is recommended."
+      },
+      {
+        "type": "h2",
+        "text": "Sizing: capacity, speed and power"
+      },
+      {
+        "type": "p",
+        "text": "Theoretical elevator capacity is obtained from bucket volume, number of buckets per metre of belt, speed and fill factor. The formula is Q = 3.6 × (V / p) × v × φ × ρ, with Q in t/h, V the bucket volume in litres, p the pitch in metres, v the speed in m/s, φ the fill factor and ρ the bulk density in t/m³."
+      },
+      {
+        "type": "p",
+        "text": "Indicative example: 1.2-litre bucket, 0.20 m pitch, 1.4 m/s speed, 0.75 fill factor and 0.75 t/m³ bulk density. The number of buckets per second is 1.4 / 0.20 = 7. The transported volume is 7 × 1.2 × 0.75 = 6.3 litres per second, or 22.7 m³/h. Mass capacity is 22.7 × 0.75 ≈ 17 t/h."
+      },
+      {
+        "type": "p",
+        "text": "To verify discharge, the Froude number at the head pulley is calculated, Fr = v² / (g × R). With a 400 mm pulley, the effective bucket turning radius approximated at 0.20 m, and v = 1.4 m/s, Fr = 1.96 / (9.81 × 0.20) ≈ 1.0. This corresponds to a pole distance equal to the radius, at the limit of centrifugal discharge. For free-flowing products it is usual to work with somewhat higher values, for example Fr between 1.1 and 1.5, which means increasing speed (1.6 m/s gives Fr ≈ 1.3) or adjusting pulley diameter. When speed is changed, capacity must be recalculated."
+      },
+      {
+        "type": "p",
+        "text": "Theoretical lifting power is P = ṁ × g × H. For 17 t/h and 12 m height, the mass flow is 4.72 kg/s and P = 4.72 × 9.81 × 12 ≈ 0.56 kW. Losses from scooping, bearing friction, starting inertia and transmission efficiency are added to this figure. With an overall efficiency of 0.5 to 0.6 under scooping load, absorbed power is around 1 to 1.2 kW, and the usual motor selection would be 2.2 kW to provide starting margin and tolerance for product variation."
+      },
+      {
+        "type": "callout",
+        "text": "Rule of thumb: calculate capacity with a conservative fill factor of 0.65 to 0.75 and oversize nominal capacity by 15 to 25 percent over the maximum process flow. Always verify the Froude number at the head once speed is set; correct capacity with poor discharge generates backlegging and extra power consumption."
+      },
+      {
+        "type": "h2",
+        "text": "Type C elevator compared with other configurations"
+      },
+      {
+        "type": "p",
+        "text": "The choice between configurations depends on the product, height and hygiene requirements. The centrifugal-discharge type C elevator is the most widespread option for free-flowing granules because of its simplicity, low purchase cost and moderate energy consumption."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Type Z or Z-shaped elevator: combines a horizontal or inclined section with a vertical one, useful when the layout requires lateral displacement; its geometry differs from that of a simple vertical elevator.",
+          "Continuous gravity-discharge elevator: contiguous buckets, low speed of 0.5 to 1 m/s, for fragile, sticky or poorly flowing products; lower capacity per unit of cross-section but less degradation.",
+          "Chain elevator with heavy-duty buckets: for abrasive, hot or high-density products; higher cost and maintenance due to lubrication and link wear.",
+          "Inclined screw conveyor: a solution for low heights and short distances; higher consumption and greater product degradation.",
+          "Pneumatic conveying: solves complex routes; higher energy consumption per tonne and greater breakage of fragile products."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "As a general criterion, from 6 to 8 metres of height and with free-flowing products, the bucket elevator has better energy consumption per tonne lifted than pneumatic or screw conveying. Below that height, the balance depends on layout and cleaning."
+      },
+      {
+        "type": "h2",
+        "text": "Hygiene, explosive atmospheres and safety"
+      },
+      {
+        "type": "p",
+        "text": "In food and pharmaceutical applications, the design must comply with Regulation (EC) 1935/2004 on food contact materials and the good manufacturing practice of Regulation (EC) 2023/2006. This implies stainless steel on contact surfaces, continuous polished welds, finishes with roughness Ra below 0.8 microns in critical areas, absence of dead zones, and access for inspection and cleaning. Plastic belts and buckets must have a declaration of conformity for food contact."
+      },
+      {
+        "type": "p",
+        "text": "With combustible dusts such as flour, starch, sugar, feed or organic excipients, the interior of the elevator may be a classified zone. Directive 2014/34/EU (ATEX) requires the equipment to be supplied in the category suited to the zone (20, 21 or 22), and the user must carry out a risk assessment under Directive 1999/92/EC. Usual measures include:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Antistatic belt and earthing of all metal components.",
+          "Antistatic or metal buckets, avoiding non-dissipative plastics.",
+          "Rotation detector and belt misalignment sensor with automatic stop.",
+          "Temperature sensors on head and boot bearings.",
+          "Vent panels sized according to EN 14491 or suppression systems, with safe routing of vented gases.",
+          "Inspection hatches and doors with secure closure and, where applicable, interlocking.",
+          "Avoiding mechanical ignition sources through correct clearances between buckets and casing."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "From a machinery safety standpoint, the equipment must comply with Directive 2006/42/EC: fixed guards on transmissions, interlocks on access points and an accessible emergency stop. In installations with operators on elevated platforms, safe access to the head and lubrication points is required."
+      },
+      {
+        "type": "h2",
+        "text": "Maintenance and common failures"
+      },
+      {
+        "type": "p",
+        "text": "Maintenance of a bucket elevator is based on periodic inspection of the traction element, buckets, bearings and alignment. An indicative schedule is weekly visual inspection, monthly tension and alignment checks, and a full semi-annual or annual review according to service hours and product abrasiveness."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Symptom",
+          "Probable cause",
+          "Corrective action"
+        ],
+        "rows": [
+          [
+            "Belt drifting to one side",
+            "Pulley misalignment or uneven tension",
+            "Readjust take-up screws and verify shaft parallelism"
+          ],
+          [
+            "Continuous product in the boot",
+            "Insufficient speed, deformed buckets or overfilling",
+            "Check Froude number, replace buckets and regulate feed"
+          ],
+          [
+            "Belt slip on drive pulley",
+            "Low tension or moisture on the pulley",
+            "Tension, check pulley lagging and source of moisture"
+          ],
+          [
+            "Broken buckets or fasteners",
+            "Jams, foreign bodies or fatigue",
+            "Install a magnet or pre-screen and check fastener torque"
+          ],
+          [
+            "Bearing overheating",
+            "Inadequate lubrication or dust contamination",
+            "Check greasing, seals and shaft sealing"
+          ],
+          [
+            "High power consumption",
+            "Excessive scooping, backlegging or high tension",
+            "Switch to direct loading and check tension and speed"
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "Rule of thumb: replace buckets and bolts as complete sets or continuous sections, not individually. A new bucket next to worn ones alters filling and belt balance, and a bolt of different grade is a frequent source of breakage and foreign bodies in the product."
+      },
+      {
+        "type": "p",
+        "text": "Service hours, motor current at steady state and product changes should be recorded. A sustained rise in current is an early indicator of wear, incorrect tension or accumulation in the boot. A minimum stock of critical spares should also be held: buckets, fasteners, belt or chain section, bearings and gaskets."
+      },
+      {
+        "type": "h2",
+        "text": "Selection criteria and data required for a quotation"
+      },
+      {
+        "type": "p",
+        "text": "A complete specification reduces iterations and avoids deviations in capacity or hygiene. The minimum data required to size a c-type bucket elevator are:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Product: name, loose and tapped bulk density, particle size, moisture, temperature, abrasiveness and fragility.",
+          "Nominal and maximum capacity in t/h or m³/h, and duty cycle in hours per day.",
+          "Height between loading and discharge points, and layout constraints: platform locations, openings and clearances.",
+          "Feed type: gravity from a hopper, from a conveyor or doser, and inlet flow rate.",
+          "Hygiene requirements: AISI 304 or 316 stainless steel, surface finish, need for wet cleaning and declaration of conformity.",
+          "ATEX classification of the zone, if applicable, and dust explosion characteristics (Kst, Pmax, minimum ignition energy).",
+          "Electrical supply, need for a frequency inverter and requirements for integration with the control system.",
+          "Ambient conditions: indoor or outdoor, temperature, humidity and corrosive atmosphere."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Toromac manufactures made-to-measure c-type bucket elevators, with carbon or stainless steel casing, steel or food-grade plastic buckets and ATEX safety options. The configuration, available dimensions and technical study request are available on the product page: c-type bucket elevator (/productos/elevador-cangilones-tipo-c). With product, capacity and height data, the technical department verifies capacity, Froude number, power and casing design before issuing a quotation."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": {
+        "es": "¿Qué diferencia hay entre un elevador de cangilones tipo C y uno de descarga continua?",
+        "en": "What is the difference between a c-type bucket elevator and a continuous-discharge one?"
+      },
+      "answer": {
+        "es": "El tipo C descarga por fuerza centrífuga a velocidades de 1 a 2,5 m/s, con cangilones separados por un paso definido. Es adecuado para productos de flujo libre y ofrece mayor capacidad por sección. El de descarga continua usa cangilones contiguos y velocidades de 0,5 a 1 m/s; el producto se vierte por gravedad sobre el dorso del cangilón anterior. Reduce la rotura y funciona mejor con productos frágiles, pegajosos o de baja fluidez, a costa de menor capacidad por sección y mayor coste. La elección depende de la fluidez y fragilidad del producto.",
+        "en": "The type C discharges by centrifugal force at speeds of 1 to 2.5 m/s, with buckets separated by a defined pitch. It suits free-flowing products and offers higher capacity per cross-section. The continuous-discharge type uses contiguous buckets and speeds of 0.5 to 1 m/s; the product pours by gravity over the back of the preceding bucket. It reduces breakage and works better with fragile, sticky or poorly flowing products, at the cost of lower capacity per cross-section and higher price. The choice depends on product flowability and fragility."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Qué altura máxima puede alcanzar un elevador de cangilones tipo C?",
+        "en": "What maximum height can a c-type bucket elevator reach?"
+      },
+      "answer": {
+        "es": "Los equipos estándar se fabrican hasta unos 30 m de altura entre bocas, aunque el límite real depende del elemento de tracción, de la carga y de la resistencia de la banda o cadena. Con banda textil, la tensión admisible y el empalme limitan la altura; con cadena se alcanzan valores superiores. A mayor altura aumentan la potencia, el esfuerzo en el eje motriz y la exigencia de rigidez de la carcasa. Por encima de 30 m se requiere un análisis estructural y de tracción específico para cada proyecto.",
+        "en": "Standard units are built up to about 30 m between inlet and outlet, although the real limit depends on the traction element, the load and the strength of the belt or chain. With a textile belt, permissible tension and the splice limit the height; chain reaches higher values. With greater height, power, drive shaft load and casing stiffness requirements increase. Above 30 m, a structural and traction analysis specific to each project is required."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Es válido un elevador tipo C para productos alimentarios y farmacéuticos?",
+        "en": "Is a c-type elevator suitable for food and pharmaceutical products?"
+      },
+      "answer": {
+        "es": "Sí, siempre que se fabrique con materiales y acabados adecuados. Para contacto alimentario se emplea acero inoxidable AISI 304 o 316, soldaduras continuas pulidas, ausencia de zonas muertas y bandas y cangilones con declaración de conformidad según el Reglamento (CE) 1935/2004. En farmacia se añaden requisitos de documentación, rugosidad superficial y facilidad de limpieza o desmontaje. Debe valorarse también el riesgo de contaminación cruzada en cambios de producto y la necesidad de vaciado total del pie del elevador.",
+        "en": "Yes, provided it is built with suitable materials and finishes. For food contact, AISI 304 or 316 stainless steel, continuous polished welds, no dead zones, and belts and buckets with a declaration of conformity under Regulation (EC) 1935/2004 are used. In pharmaceuticals, documentation, surface roughness and ease of cleaning or dismantling requirements are added. The risk of cross-contamination at product changeovers and the need for full drain-down of the boot must also be assessed."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cómo se calcula la capacidad real de un elevador de cangilones?",
+        "en": "How is the real capacity of a bucket elevator calculated?"
+      },
+      "answer": {
+        "es": "Se parte de Q = 3,6 × (V/p) × v × φ × ρ, con V en litros, p en metros, v en m/s, φ el coeficiente de llenado y ρ la densidad en t/m³. El llenado real suele estar entre 0,6 y 0,85 según fluidez y método de carga. Debe verificarse que la velocidad produce una descarga centrífuga correcta mediante el número de Froude en cabeza. Como margen, se recomienda sobredimensionar la capacidad nominal entre un 15 y un 25 por ciento respecto al caudal máximo de proceso.",
+        "en": "Start from Q = 3.6 × (V/p) × v × φ × ρ, with V in litres, p in metres, v in m/s, φ the fill factor and ρ the density in t/m³. Real filling is usually between 0.6 and 0.85 depending on flowability and loading method. It must be verified that the speed produces correct centrifugal discharge using the Froude number at the head. As a margin, it is advisable to oversize nominal capacity by 15 to 25 percent over the maximum process flow."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cuándo conviene usar cadena en lugar de banda?",
+        "en": "When is chain preferable to belt?"
+      },
+      "answer": {
+        "es": "La cadena es preferible con temperaturas superiores a unos 100 a 120 grados Celsius, con productos abrasivos o de alta densidad, con alturas elevadas o con esfuerzos de tracción que superen la capacidad de la banda textil. También cuando se requiere resistencia al aceite o al calor. Como contrapartida, implica mayor coste, mayor ruido, necesidad de lubricación y desgaste de eslabones y piñones. La banda ofrece menor peso, funcionamiento silencioso y menor mantenimiento en productos secos a temperatura ambiente.",
+        "en": "Chain is preferable at temperatures above about 100 to 120 degrees Celsius, with abrasive or high-density products, at greater heights, or when traction forces exceed the capacity of a textile belt. It is also used where oil or heat resistance is required. The trade-off is higher cost, more noise, lubrication needs and wear of links and sprockets. Belt offers lower weight, quiet operation and lower maintenance with dry products at ambient temperature."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Qué medidas ATEX requiere un elevador de cangilones que maneja polvo combustible?",
+        "en": "What ATEX measures does a bucket elevator handling combustible dust require?"
+      },
+      "answer": {
+        "es": "Depende de la zona clasificada y de las características del polvo. Las medidas habituales son banda antiestática, puesta a tierra, detector de giro y desalineación, sensores de temperatura en rodamientos, paneles de venteo según EN 14491 o supresión, y cangilones sin riesgo de chispa. El equipo debe suministrarse en la categoría exigida por la Directiva 2014/34/UE para la zona 20, 21 o 22. El usuario debe documentar la evaluación de riesgos y el documento de protección contra explosiones conforme a la Directiva 1999/92/CE.",
+        "en": "It depends on the classified zone and the dust characteristics. Usual measures are antistatic belt, earthing, rotation and misalignment detectors, bearing temperature sensors, vent panels according to EN 14491 or suppression, and buckets with no spark risk. The equipment must be supplied in the category required by Directive 2014/34/EU for zone 20, 21 or 22. The user must document the risk assessment and the explosion protection document in accordance with Directive 1999/92/EC."
+      }
+    }
+  ],
+  "tags": {
+    "es": [
+      "elevador de cangilones tipo C",
+      "elevador de cangilones",
+      "cangilones",
+      "transporte vertical",
+      "granulados",
+      "nutrición animal",
+      "ATEX",
+      "acero inoxidable"
+    ],
+    "en": [
+      "c-type bucket elevator",
+      "bucket elevator",
+      "buckets",
+      "vertical conveying",
+      "granules",
+      "animal nutrition",
+      "ATEX",
+      "stainless steel"
+    ]
+  }
+}
