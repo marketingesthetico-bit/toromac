@@ -1,0 +1,631 @@
+{
+  "id": "elevador-de-cangilones-movil",
+  "slug": {
+    "es": "elevador-de-cangilones-movil",
+    "en": "mobile-bucket-elevator"
+  },
+  "publishedAt": "2026-12-21T08:01:55.627Z",
+  "updatedAt": "2026-12-21T08:01:55.627Z",
+  "author": "Equipo Toromac",
+  "category": "elevacion-transporte",
+  "relatedProduct": "elevador-cangilones-movil",
+  "title": {
+    "es": "Elevador de cangilones móvil: selección, dimensionamiento y operación",
+    "en": "Mobile bucket elevator: selection, sizing and operation"
+  },
+  "metaDescription": {
+    "es": "Elevador de cangilones móvil: principio, capacidad, materiales, higiene y criterios de selección para alimentación, farma, química y piensos.",
+    "en": "Mobile bucket elevator: operating principle, capacity, materials, hygiene and selection criteria for food, pharma, chemical and feed plants."
+  },
+  "heroImage": "/images/products/elevador-cangilones-movil.jpg",
+  "heroImageAlt": {
+    "es": "Elevador de cangilones móvil sobre ruedas con tolva de alimentación inferior",
+    "en": "Mobile bucket elevator on wheels with bottom feed hopper"
+  },
+  "seo": {
+    "es": {
+      "title": "Elevador de cangilones móvil | Guía técnica Toromac",
+      "description": "Elevador de cangilones móvil: principio, capacidad, materiales, higiene y criterios de selección para alimentación, farma, química y piensos."
+    },
+    "en": {
+      "title": "Mobile bucket elevator | Toromac technical guide",
+      "description": "Mobile bucket elevator: operating principle, capacity, materials, hygiene and selection criteria for food, pharma, chemical and feed plants."
+    }
+  },
+  "content": {
+    "es": [
+      {
+        "type": "p",
+        "text": "Un elevador de cangilones móvil es un transportador vertical o inclinado de cangilones montado sobre un chasis con ruedas, que se desplaza entre puntos de carga y descarga sin obra civil ni anclajes. Se utiliza para elevar producto a granel, seco y fluyente, desde una tolva de recepción a nivel de suelo hasta una boca de descarga situada a una altura de entre 1,5 y 6 m, según configuración. Su función es la misma que la de una noria fija, pero el criterio de diseño cambia: se prioriza la compacidad, la estabilidad en desplazamiento, la limpieza rápida y la capacidad de servir a varias estaciones con una sola máquina."
+      },
+      {
+        "type": "p",
+        "text": "Este artículo recoge los parámetros que determinan la selección de un equipo móvil: configuración, componentes, capacidad real, compatibilidad con el producto, requisitos higiénicos, seguridad de movimiento y mantenimiento. Los datos numéricos son orientativos y deben validarse con el producto real y las condiciones de planta."
+      },
+      {
+        "type": "h2",
+        "text": "Cuándo se justifica un elevador de cangilones móvil"
+      },
+      {
+        "type": "p",
+        "text": "La versión móvil es adecuada cuando la necesidad de elevación es intermitente, cambia de ubicación o se reparte entre varias líneas. Casos habituales: alimentación de tolvas de dosificación en una planta de mezclas, carga de big bags o de reactores desde un punto de recepción, trasvase entre silos de poca altura, alimentación de envasadoras o de líneas de pesaje en turnos alternos, y tareas de producción por lotes en las que la máquina debe retirarse para limpieza o cambio de producto."
+      },
+      {
+        "type": "p",
+        "text": "Frente a un elevador fijo, el equipo móvil evita cimentación, reduce el tiempo de puesta en marcha a horas y permite reubicar la capacidad de elevación cuando cambia la distribución de planta. A cambio, tiene limitaciones: altura máxima menor, capacidad acotada, necesidad de superficie plana para su estabilidad y, en la mayoría de los casos, conexión eléctrica por cable flexible. Si el servicio es continuo, la altura supera los 6-8 m o el caudal exige más de 20-30 t/h, la solución habitual es un elevador fijo dimensionado a medida."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Servicio intermitente o por lotes, con varios puntos de carga o descarga.",
+          "Plantas con distribución cambiante o con necesidad de liberar espacio entre turnos.",
+          "Alturas de descarga moderadas, normalmente inferiores a 6 m.",
+          "Producto a granel de flujo libre, con densidad aparente conocida y granulometría estable.",
+          "Necesidad de limpieza completa entre producciones por riesgo de contaminación cruzada o alérgenos."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Principio de funcionamiento y configuraciones"
+      },
+      {
+        "type": "p",
+        "text": "El elevador consta de una cinta o cadena sin fin que circula entre un tambor o rueda motriz en la cabeza y un tambor tensor en el pie. Sobre esa cinta se fijan los cangilones a paso constante. En la zona de carga, los cangilones recogen el producto de la tolva inferior; al ascender lo transportan por el interior de una carcasa cerrada; al pasar por la cabeza, la curvatura del tambor y la velocidad provocan la descarga por gravedad o por fuerza centrífuga a través de la boca de salida."
+      },
+      {
+        "type": "p",
+        "text": "En equipos móviles existen dos configuraciones principales. La vertical mantiene el eje del elevador perpendicular al suelo y minimiza la superficie ocupada, pero requiere mayor altura para una misma cota de descarga y suele ser más sensible a la estabilidad lateral. La inclinada, con ángulos habituales de 60° a 75° respecto a la horizontal, aumenta el alcance horizontal, permite situar la tolva de alimentación más accesible y reduce la altura total del conjunto, a costa de una mayor huella y de un recorrido de cinta más largo para la misma elevación."
+      },
+      {
+        "type": "p",
+        "text": "La descarga puede ser centrífuga, adecuada para productos secos y de flujo libre a velocidades de cinta de 1 a 2 m/s, o por gravedad o continua, con cangilones contiguos y velocidades inferiores a 1 m/s, preferible para productos frágiles, pulverulentos o que no deben fragmentarse. En equipos móviles pequeños predomina la descarga por gravedad a baja velocidad, porque reduce la rotura, la generación de polvo y el desgaste."
+      },
+      {
+        "type": "h2",
+        "text": "Componentes críticos y materiales de construcción"
+      },
+      {
+        "type": "p",
+        "text": "La vida útil y la aptitud higiénica del equipo dependen de pocos elementos. Conviene revisar cada uno en la especificación, no solo el material de la carcasa."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cangilones: en plástico alimentario (polipropileno o polietileno de alta densidad) para productos no abrasivos y entornos higiénicos; en acero inoxidable para temperaturas elevadas, productos con cierta abrasividad o cuando se exige rigidez. El perfil y la inclinación del labio condicionan el llenado y la descarga.",
+          "Cinta o cadena: la cinta de PVC o PU de grado alimentario es habitual en equipos ligeros; la cadena se reserva para temperaturas altas o cargas elevadas. La unión de la cinta debe ser vulcanizada o mecánica sin cavidades retenedoras.",
+          "Carcasa y tolva: acero inoxidable AISI 304 en alimentación y nutrición; AISI 316L en farma, química con cloruros o agentes corrosivos; acero al carbono pintado solo en productos no sensibles y ambientes secos.",
+          "Accionamiento: motorreductor de ejes paralelos o ortogonales con grado de protección mínimo IP55; variador de frecuencia si se requiere ajuste de caudal o arranque suave.",
+          "Tensado y centrado: sistema de tensión por husillo en el pie con acceso desde el exterior; el centrado de la cinta evita roces y desgaste lateral.",
+          "Chasis y ruedas: bastidor soldado con ruedas giratorias con freno, o dos ruedas fijas y dos giratorias; sistema de calzos o patas niveladoras para el funcionamiento."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "La calidad del acabado superficial es relevante en usos higiénicos. Para producto alimentario se recomienda rugosidad Ra inferior a 0,8 µm en superficies de contacto accesibles, soldaduras continuas y pulidas, ausencia de rincones muertos y radios interiores amplios. En farma, además, se exige trazabilidad de materiales con certificados 3.1 y documentación de acabado."
+      },
+      {
+        "type": "h2",
+        "text": "Dimensionamiento: capacidad, velocidad y potencia"
+      },
+      {
+        "type": "p",
+        "text": "La capacidad teórica en volumen es el producto del volumen útil del cangilón, el número de cangilones que pasan por unidad de tiempo y el coeficiente de llenado. El número de cangilones por segundo es la velocidad de la cinta dividida entre el paso. El coeficiente de llenado realista oscila entre 0,6 y 0,85, según fluidez y forma del cangilón. Para convertir a masa se multiplica por la densidad aparente del producto."
+      },
+      {
+        "type": "p",
+        "text": "Ejemplo orientativo. Se desea elevar un pienso granulado con densidad aparente de 0,6 t/m³ hasta 4 m. Se selecciona un cangilón de 1,0 L, un paso de 200 mm, una velocidad de cinta de 0,8 m/s y un llenado del 75 %."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cangilones por segundo: 0,8 m/s ÷ 0,2 m = 4 cangilones/s.",
+          "Caudal volumétrico: 4 × 1,0 L × 0,75 = 3 L/s = 10,8 m³/h.",
+          "Caudal másico: 10,8 m³/h × 0,6 t/m³ = 6,5 t/h aproximadamente.",
+          "Potencia teórica de elevación: 1,8 kg/s × 9,81 m/s² × 4 m ≈ 70 W.",
+          "Potencia de motor instalada: entre 0,37 y 0,75 kW, por rozamientos, llenado de cangilones, inercia de la cinta y márgenes de arranque."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "La diferencia entre la potencia teórica y la instalada es amplia en equipos pequeños porque dominan las pérdidas mecánicas. Por ello, el motor no debe calcularse solo por la potencia de elevación. Debe verificarse con el fabricante en función de la longitud de cinta, la masa de los cangilones y el par de arranque."
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: calcule el caudal con el 70-75 % de llenado y no con el volumen nominal del cangilón. Si el producto es cohesivo o de baja fluidez, reduzca a 60 %. Dimensionar con llenado del 100 % es la causa más habitual de equipos que no alcanzan el caudal prometido."
+      },
+      {
+        "type": "h2",
+        "text": "Comparativa entre elevador móvil y elevador fijo"
+      },
+      {
+        "type": "p",
+        "text": "La decisión entre móvil y fijo se basa en un número limitado de parámetros. La siguiente tabla resume los valores típicos de cada opción; son rangos orientativos, no especificaciones de un modelo concreto."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Parámetro",
+          "Elevador móvil",
+          "Elevador fijo"
+        ],
+        "rows": [
+          [
+            "Altura de descarga habitual",
+            "1,5 - 6 m",
+            "3 - 40 m o más"
+          ],
+          [
+            "Capacidad típica",
+            "0,5 - 20 t/h",
+            "1 - 200 t/h"
+          ],
+          [
+            "Instalación",
+            "Sin cimentación, conexión eléctrica por cable",
+            "Cimentación, anclajes y cableado fijo"
+          ],
+          [
+            "Flexibilidad de ubicación",
+            "Alta, varios puntos de servicio",
+            "Nula o muy limitada"
+          ],
+          [
+            "Limpieza entre productos",
+            "Acceso fácil, desmontaje parcial o total",
+            "Depende del diseño; suele requerir parada prolongada"
+          ],
+          [
+            "Servicio recomendado",
+            "Intermitente o por lotes",
+            "Continuo y de alta carga"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Productos compatibles y limitaciones"
+      },
+      {
+        "type": "p",
+        "text": "El elevador de cangilones es apropiado para granulados, pellets, semillas, cereales, harinas gruesas, azúcar, sal, aditivos, minerales finos, productos químicos en polvo grueso y mezclas secas. La condición esencial es que el producto fluya y se descargue sin adherirse al cangilón. Un ángulo de reposo bajo y un contenido de humedad estable son indicadores de buena compatibilidad."
+      },
+      {
+        "type": "p",
+        "text": "Presentan dificultad los productos higroscópicos que se apelmazan, los que contienen grasa libre elevada, los que tienden a formar puentes y los fibrosos de longitud elevada. En productos muy abrasivos, como sílice o determinados minerales, el desgaste de cangilones, cinta y carcasa reduce de forma notable la vida útil; en esos casos debe valorarse el uso de acero de mayor dureza o un transportador alternativo. Los productos frágiles, como copos, cereales extruidos o pellets de baja dureza, requieren velocidad reducida, descarga por gravedad y un diseño de tolva que evite caídas altas."
+      },
+      {
+        "type": "p",
+        "text": "En polvos finos combustibles, como harinas, almidones, azúcar glas o ciertos productos químicos, la nube de polvo en el interior de la carcasa puede alcanzar concentraciones explosivas. Un equipo móvil estándar no es válido en atmósferas clasificadas. Si el análisis de riesgo lo exige, el equipo debe diseñarse conforme a la Directiva 2014/34/UE (ATEX), con carcasa antiestática, puesta a tierra, sensores de desalineación y de temperatura, y paneles de venteo cuando proceda."
+      },
+      {
+        "type": "h2",
+        "text": "Movilidad: chasis, estabilidad y seguridad de uso"
+      },
+      {
+        "type": "p",
+        "text": "El desplazamiento introduce riesgos que no existen en equipos fijos: vuelco, atrapamiento, tirones de cable y arranques accidentales con la máquina en movimiento. El diseño debe controlar el centro de gravedad. Con el elevador en posición de trabajo, la proyección vertical del centro de gravedad debe quedar dentro del polígono de apoyo con un margen suficiente, también con la tolva llena. La base debe ampliarse con estabilizadores o patas niveladoras cuando la altura de descarga supera aproximadamente tres veces el ancho del chasis."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Ruedas con freno de pedal o calzos de bloqueo; las ruedas giratorias deben poder inmovilizarse.",
+          "Enclavamiento eléctrico que impida el arranque con la compuerta de inspección abierta.",
+          "Parada de emergencia accesible desde la zona de carga.",
+          "Protección de partes móviles en la cabeza y en el pie, con resguardos fijos o enclavados.",
+          "Cable de alimentación con longitud suficiente y sistema de recogida, para evitar arrastres y pisadas.",
+          "Marcado de la zona de descarga y señalización de la carga máxima en tolva."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "El marco normativo aplicable es la Directiva de Máquinas 2006/42/CE, sustituida progresivamente por el Reglamento (UE) 2023/1230, cuya aplicación plena está prevista para 2027. El fabricante debe aportar marcado CE, declaración de conformidad, manual de instrucciones y análisis de riesgos. Para el cuadro eléctrico es de aplicación la normativa de baja tensión y compatibilidad electromagnética."
+      },
+      {
+        "type": "h2",
+        "text": "Higiene, limpieza y contaminación cruzada"
+      },
+      {
+        "type": "p",
+        "text": "En alimentación, farma y nutrición animal, el equipo móvil se elige con frecuencia por su capacidad de limpieza. Un diseño higiénico debe permitir inspección visual de las superficies en contacto con producto, vaciado completo sin retenciones y desmontaje sin herramientas complejas. Conviene que las tapas de inspección sean amplias, que la cinta se pueda aflojar y extraer y que el fondo de la tolva tenga pendiente hacia una boca de vaciado."
+      },
+      {
+        "type": "p",
+        "text": "Los materiales en contacto con alimentos deben cumplir el Reglamento (CE) 1935/2004 y, para plásticos, el Reglamento (UE) 10/2011. Para productos farmacéuticos se exige la documentación de materiales y, según la aplicación, requisitos adicionales de GMP. Si se aplica limpieza húmeda, el grado de protección eléctrico debe ser como mínimo IP65 en los elementos expuestos, y el motorreductor debe admitir lavado o protegerse con una carcasa adecuada."
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: si el equipo va a trabajar con más de un alérgeno o con productos medicados y no medicados, defina por escrito el procedimiento de limpieza y el tiempo de cambio antes de la compra. Un elevador cuyo desmontaje supera una hora por cambio acaba, en la práctica, limpiándose de forma incompleta."
+      },
+      {
+        "type": "h2",
+        "text": "Mantenimiento y puntos de desgaste"
+      },
+      {
+        "type": "p",
+        "text": "El mantenimiento de un elevador móvil es sencillo si se programan revisiones periódicas. Los puntos de control principales son la tensión y el centrado de la cinta, el estado de los tornillos de fijación de los cangilones, el desgaste del labio de los cangilones, la holgura de los rodamientos y la temperatura del motorreductor. Los tornillos de fijación se aflojan por vibración y por dilatación diferencial; un cangilón suelto puede dañar la carcasa y el tambor."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Cada turno: inspección visual de fugas de producto, ruidos anómalos y estado del cable.",
+          "Semanal: comprobación de tensión y centrado de la cinta; limpieza de la zona del pie.",
+          "Mensual: par de apriete de la tornillería de cangilones; estado de ruedas y frenos.",
+          "Trimestral: lubricación o revisión de rodamientos; nivel de aceite del reductor.",
+          "Anual: inspección del tambor, del revestimiento y de las soldaduras del chasis; verificación de los dispositivos de seguridad."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Los recambios de mayor rotación son los cangilones, la cinta, la tornillería y los rodamientos. Disponer de un juego de cangilones y de tornillería en planta reduce el tiempo de parada ante cualquier incidencia. Si el producto es abrasivo, la cinta y los cangilones pueden requerir sustitución en intervalos de meses; con productos no abrasivos y servicio intermitente, la vida útil se mide en años."
+      },
+      {
+        "type": "h2",
+        "text": "Criterios de selección y especificación de compra"
+      },
+      {
+        "type": "p",
+        "text": "Una solicitud de oferta completa reduce iteraciones y evita desviaciones de capacidad. Los datos mínimos son los siguientes."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Producto: denominación, densidad aparente, granulometría, humedad, temperatura, abrasividad y comportamiento ante la humedad ambiental.",
+          "Caudal requerido en kg/h o t/h y régimen de servicio (horas por turno, número de arranques).",
+          "Altura de descarga y alcance horizontal necesarios, incluida la altura libre del local.",
+          "Punto de alimentación: manual con sacos, descarga de big bag, volquete o transportador; volumen de tolva.",
+          "Punto de descarga: altura de la boca, dimensiones del receptor y necesidad de conexión con manguitos o aspiración.",
+          "Requisitos higiénicos y normativos: contacto alimentario, farma, ATEX, limpieza húmeda.",
+          "Suministro eléctrico disponible: tensión, frecuencia y necesidad de variador.",
+          "Condiciones del suelo: planitud, pendiente, pasos de puerta y radios de giro."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Con esos datos se puede comprobar la capacidad real con el procedimiento de la sección de dimensionamiento y dejar margen del 15-25 % sobre el caudal nominal requerido. Un equipo ajustado al límite de capacidad tiende a sobrellenarse, derramar producto por la boca de carga y acelerar el desgaste."
+      },
+      {
+        "type": "p",
+        "text": "Toromac fabrica elevadores de cangilones móviles configurables en materiales, altura, capacidad y accesorios. Puede consultar las características del equipo en la ficha del [elevador de cangilones móvil](/productos/elevador-cangilones-movil) o remitir los datos de su aplicación para que el departamento técnico valide la configuración."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "A mobile bucket elevator is a vertical or inclined bucket conveyor mounted on a wheeled frame, which can be moved between loading and discharge points without civil works or anchoring. It is used to lift dry, free-flowing bulk material from a ground-level receiving hopper to a discharge spout located between 1.5 and 6 m high, depending on configuration. Its function is the same as a fixed elevator, but the design priorities differ: compactness, stability during movement, fast cleaning, and the ability to serve several stations with a single machine."
+      },
+      {
+        "type": "p",
+        "text": "This article covers the parameters that determine the selection of a mobile unit: configuration, components, real capacity, product compatibility, hygiene requirements, movement safety and maintenance. Numerical values are indicative and must be validated against the actual product and plant conditions."
+      },
+      {
+        "type": "h2",
+        "text": "When a mobile bucket elevator is justified"
+      },
+      {
+        "type": "p",
+        "text": "The mobile version is suitable when lifting demand is intermittent, changes location or is shared between several lines. Typical cases include feeding dosing hoppers in a blending plant, loading big bags or reactors from a reception point, transferring between low-height silos, feeding packaging or weighing lines on alternating shifts, and batch production in which the machine must be removed for cleaning or product changeover."
+      },
+      {
+        "type": "p",
+        "text": "Compared with a fixed elevator, a mobile unit avoids foundations, reduces commissioning to hours and allows lifting capacity to be relocated when the plant layout changes. In exchange, it has limits: lower maximum height, restricted capacity, the need for a flat surface for stability and, in most cases, a flexible power cable. If service is continuous, discharge height exceeds 6-8 m or throughput requires more than 20-30 t/h, the usual solution is a custom-sized fixed elevator."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Intermittent or batch duty with several loading or discharge points.",
+          "Plants with changing layouts or a need to free floor space between shifts.",
+          "Moderate discharge heights, normally below 6 m.",
+          "Free-flowing bulk product with known bulk density and stable particle size.",
+          "Need for complete cleaning between productions due to cross-contamination or allergen risk."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Operating principle and configurations"
+      },
+      {
+        "type": "p",
+        "text": "The elevator consists of an endless belt or chain running between a drive drum or sprocket at the head and a tensioning drum at the boot. Buckets are fixed to the belt at a constant pitch. In the loading zone, the buckets pick up product from the bottom hopper; as they rise they carry it inside a closed casing; when they pass over the head, the drum curvature and belt speed cause discharge by gravity or centrifugal force through the outlet spout."
+      },
+      {
+        "type": "p",
+        "text": "Mobile units come in two main configurations. The vertical type keeps the elevator axis perpendicular to the floor and minimises footprint, but needs more overall height for a given discharge level and is more sensitive to lateral stability. The inclined type, with usual angles of 60° to 75° to the horizontal, increases horizontal reach, places the feed hopper in a more accessible position and reduces total height, at the cost of a larger footprint and a longer belt path for the same lift."
+      },
+      {
+        "type": "p",
+        "text": "Discharge can be centrifugal, suitable for dry free-flowing products at belt speeds of 1 to 2 m/s, or gravity/continuous, with closely spaced buckets and speeds below 1 m/s, preferable for fragile or powdery products that must not break down. In small mobile units, low-speed gravity discharge predominates because it reduces breakage, dust generation and wear."
+      },
+      {
+        "type": "h2",
+        "text": "Critical components and construction materials"
+      },
+      {
+        "type": "p",
+        "text": "Service life and hygienic suitability depend on a few elements. Each should be reviewed in the specification, not only the casing material."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Buckets: food-grade plastic (polypropylene or high-density polyethylene) for non-abrasive products and hygienic environments; stainless steel for high temperatures, moderately abrasive products or where rigidity is required. Lip profile and angle affect filling and discharge.",
+          "Belt or chain: food-grade PVC or PU belts are common in light units; chain is reserved for high temperatures or heavy loads. The belt joint must be vulcanised or mechanical without product-retaining cavities.",
+          "Casing and hopper: AISI 304 stainless steel for food and animal nutrition; AISI 316L for pharma and for chemical duty with chlorides or corrosive agents; painted carbon steel only for non-sensitive products in dry environments.",
+          "Drive: parallel-shaft or right-angle geared motor with at least IP55 protection; frequency inverter if flow adjustment or soft start is required.",
+          "Tensioning and tracking: screw tensioner at the boot, accessible from outside; belt tracking prevents rubbing and lateral wear.",
+          "Frame and wheels: welded frame with braked swivel wheels, or two fixed and two swivel wheels; chocks or levelling feet for operation."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Surface finish matters in hygienic use. For food products, a roughness Ra below 0.8 µm on accessible contact surfaces, continuous polished welds, no dead corners and generous internal radii are recommended. In pharma, material traceability with 3.1 certificates and finish documentation are also required."
+      },
+      {
+        "type": "h2",
+        "text": "Sizing: capacity, speed and power"
+      },
+      {
+        "type": "p",
+        "text": "Theoretical volumetric capacity is the product of the usable bucket volume, the number of buckets passing per unit time and the fill factor. Buckets per second equal belt speed divided by pitch. A realistic fill factor ranges from 0.6 to 0.85, depending on flowability and bucket shape. To convert to mass, multiply by the bulk density of the product."
+      },
+      {
+        "type": "p",
+        "text": "Indicative example. A pelleted feed with a bulk density of 0.6 t/m³ must be lifted 4 m. A 1.0 L bucket is selected, with a 200 mm pitch, a belt speed of 0.8 m/s and a 75 % fill."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Buckets per second: 0.8 m/s ÷ 0.2 m = 4 buckets/s.",
+          "Volumetric flow: 4 × 1.0 L × 0.75 = 3 L/s = 10.8 m³/h.",
+          "Mass flow: 10.8 m³/h × 0.6 t/m³ = approximately 6.5 t/h.",
+          "Theoretical lifting power: 1.8 kg/s × 9.81 m/s² × 4 m ≈ 70 W.",
+          "Installed motor power: between 0.37 and 0.75 kW, to cover friction, bucket filling losses, belt inertia and starting margins."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The gap between theoretical and installed power is wide in small units because mechanical losses dominate. The motor should therefore not be selected on lifting power alone. It must be verified with the manufacturer based on belt length, bucket mass and starting torque."
+      },
+      {
+        "type": "callout",
+        "text": "Practical rule: calculate throughput with 70-75 % fill, not with the nominal bucket volume. For cohesive or poorly flowing products, reduce to 60 %. Sizing at 100 % fill is the most common cause of units that do not reach the promised throughput."
+      },
+      {
+        "type": "h2",
+        "text": "Mobile versus fixed bucket elevator"
+      },
+      {
+        "type": "p",
+        "text": "The choice between mobile and fixed depends on a limited number of parameters. The table below summarises typical values for each option; these are indicative ranges, not specifications of a particular model."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Parameter",
+          "Mobile elevator",
+          "Fixed elevator"
+        ],
+        "rows": [
+          [
+            "Typical discharge height",
+            "1.5 - 6 m",
+            "3 - 40 m or more"
+          ],
+          [
+            "Typical capacity",
+            "0.5 - 20 t/h",
+            "1 - 200 t/h"
+          ],
+          [
+            "Installation",
+            "No foundation, flexible cable connection",
+            "Foundation, anchors and fixed wiring"
+          ],
+          [
+            "Location flexibility",
+            "High, several service points",
+            "None or very limited"
+          ],
+          [
+            "Cleaning between products",
+            "Easy access, partial or full dismantling",
+            "Design-dependent; usually requires extended downtime"
+          ],
+          [
+            "Recommended duty",
+            "Intermittent or batch",
+            "Continuous and heavy duty"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Compatible products and limitations"
+      },
+      {
+        "type": "p",
+        "text": "Bucket elevators suit granules, pellets, seeds, cereals, coarse flours, sugar, salt, additives, fine minerals, coarse powder chemicals and dry blends. The essential condition is that the product flows and discharges without sticking to the bucket. A low angle of repose and stable moisture content are indicators of good compatibility."
+      },
+      {
+        "type": "p",
+        "text": "Difficult products include hygroscopic materials that cake, those with high free fat content, those prone to bridging and long fibrous materials. With highly abrasive products, such as silica or certain minerals, wear of buckets, belt and casing significantly shortens service life; in these cases harder steel or an alternative conveyor should be considered. Fragile products, such as flakes, extruded cereals or low-hardness pellets, require reduced speed, gravity discharge and a hopper design that avoids high drops."
+      },
+      {
+        "type": "p",
+        "text": "With fine combustible powders, such as flours, starches, icing sugar or certain chemicals, the dust cloud inside the casing can reach explosive concentrations. A standard mobile unit is not valid in classified atmospheres. If the risk assessment requires it, the unit must be designed according to Directive 2014/34/EU (ATEX), with antistatic casing, earthing, misalignment and temperature sensors, and explosion vent panels where applicable."
+      },
+      {
+        "type": "h2",
+        "text": "Mobility: frame, stability and safe use"
+      },
+      {
+        "type": "p",
+        "text": "Movement introduces risks absent in fixed units: tipping, entrapment, cable pulls and accidental starts while the machine is moving. The design must control the centre of gravity. In working position, the vertical projection of the centre of gravity must fall within the support polygon with sufficient margin, including with a full hopper. The base should be widened with stabilisers or levelling feet when discharge height exceeds roughly three times the chassis width."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Wheels with pedal brake or locking chocks; swivel wheels must be lockable.",
+          "Electrical interlock preventing start-up with the inspection door open.",
+          "Emergency stop accessible from the loading area.",
+          "Guarding of moving parts at head and boot, with fixed or interlocked guards.",
+          "Power cable of sufficient length with a storage system, to avoid dragging and trampling.",
+          "Marking of the discharge zone and signage of the maximum hopper load."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The applicable framework is the Machinery Directive 2006/42/EC, progressively replaced by Regulation (EU) 2023/1230, with full application expected in 2027. The manufacturer must provide CE marking, declaration of conformity, instruction manual and risk assessment. Low-voltage and electromagnetic compatibility regulations apply to the control panel."
+      },
+      {
+        "type": "h2",
+        "text": "Hygiene, cleaning and cross-contamination"
+      },
+      {
+        "type": "p",
+        "text": "In food, pharma and animal nutrition, mobile units are often chosen for their cleanability. A hygienic design must allow visual inspection of product-contact surfaces, complete emptying without retention and dismantling without complex tools. Inspection covers should be wide, the belt should be slackened and removable, and the hopper bottom should slope towards a discharge opening."
+      },
+      {
+        "type": "p",
+        "text": "Materials in contact with food must comply with Regulation (EC) 1935/2004 and, for plastics, Regulation (EU) 10/2011. For pharmaceutical products, material documentation is required and, depending on the application, additional GMP requirements. If wet cleaning is used, exposed electrical components should be at least IP65, and the geared motor must tolerate washdown or be protected by a suitable cover."
+      },
+      {
+        "type": "callout",
+        "text": "Practical rule: if the unit will handle more than one allergen, or medicated and non-medicated products, define the cleaning procedure and changeover time in writing before purchase. An elevator that takes more than one hour to dismantle per changeover ends up being cleaned incompletely in practice."
+      },
+      {
+        "type": "h2",
+        "text": "Maintenance and wear points"
+      },
+      {
+        "type": "p",
+        "text": "Maintenance of a mobile elevator is simple if periodic checks are scheduled. The main control points are belt tension and tracking, bucket fixing bolts, bucket lip wear, bearing clearance and geared motor temperature. Fixing bolts loosen through vibration and differential expansion; a loose bucket can damage the casing and drum."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Every shift: visual check for product leaks, abnormal noise and cable condition.",
+          "Weekly: check belt tension and tracking; clean the boot area.",
+          "Monthly: bucket bolt torque; wheel and brake condition.",
+          "Quarterly: bearing lubrication or inspection; gearbox oil level.",
+          "Annually: inspection of drum, lining and chassis welds; verification of safety devices."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The highest-rotation spares are buckets, belt, bolts and bearings. Keeping a set of buckets and bolts on site reduces downtime in any incident. With abrasive products, belt and buckets may need replacement at intervals of months; with non-abrasive products and intermittent duty, service life is measured in years."
+      },
+      {
+        "type": "h2",
+        "text": "Selection criteria and purchase specification"
+      },
+      {
+        "type": "p",
+        "text": "A complete request for quotation reduces iterations and avoids capacity deviations. The minimum data are the following."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Product: name, bulk density, particle size, moisture, temperature, abrasiveness and behaviour under ambient humidity.",
+          "Required throughput in kg/h or t/h and duty regime (hours per shift, number of starts).",
+          "Required discharge height and horizontal reach, including the clear height of the room.",
+          "Feed point: manual sacks, big bag discharge, tipper or conveyor; hopper volume.",
+          "Discharge point: spout height, receiver dimensions and need for sleeve connection or dust extraction.",
+          "Hygiene and regulatory requirements: food contact, pharma, ATEX, wet cleaning.",
+          "Available electrical supply: voltage, frequency and need for an inverter.",
+          "Floor conditions: flatness, slope, door widths and turning radii."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "With these data, real capacity can be checked using the procedure in the sizing section, leaving a 15-25 % margin over the required nominal throughput. A unit sized at its capacity limit tends to overfill, spill product at the loading point and wear faster."
+      },
+      {
+        "type": "p",
+        "text": "Toromac manufactures mobile bucket elevators configurable in materials, height, capacity and accessories. You can review the unit's characteristics on the [mobile bucket elevator](/productos/elevador-cangilones-movil) product page or send your application data so that the technical department can validate the configuration."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": {
+        "es": "¿Qué altura máxima puede alcanzar un elevador de cangilones móvil?",
+        "en": "What maximum height can a mobile bucket elevator reach?"
+      },
+      "answer": {
+        "es": "Los equipos móviles se diseñan habitualmente para alturas de descarga de entre 1,5 y 6 m. Por encima de esa cota, el centro de gravedad se eleva y la estabilidad exige estabilizadores o un chasis más ancho, lo que reduce la movilidad práctica. La altura útil depende también de si la configuración es vertical o inclinada: en la inclinada, la longitud de cinta es mayor para una misma elevación. Si la aplicación requiere más de 6-8 m de forma estable, es preferible un elevador fijo anclado, dimensionado para la carga y el viento si es exterior.",
+        "en": "Mobile units are normally designed for discharge heights between 1.5 and 6 m. Above that level the centre of gravity rises and stability requires stabilisers or a wider chassis, which reduces practical mobility. Usable height also depends on whether the configuration is vertical or inclined: in the inclined type, belt length is greater for the same lift. If the application requires more than 6-8 m on a stable basis, an anchored fixed elevator is preferable, sized for load and wind if installed outdoors."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cómo se calcula la capacidad real de un elevador de cangilones?",
+        "en": "How is the real capacity of a bucket elevator calculated?"
+      },
+      "answer": {
+        "es": "Se multiplica el volumen del cangilón por el número de cangilones por segundo (velocidad de cinta dividida entre el paso), por el coeficiente de llenado y por la densidad aparente. El llenado realista se sitúa entre 0,6 y 0,85. Por ejemplo, un cangilón de 1 L, paso de 200 mm, velocidad de 0,8 m/s y llenado del 75 % da 10,8 m³/h, es decir, unas 6,5 t/h con producto de 0,6 t/m³. Conviene aplicar un margen del 15-25 % sobre el caudal requerido y validar con el fabricante.",
+        "en": "Multiply the bucket volume by the number of buckets per second (belt speed divided by pitch), by the fill factor and by the bulk density. Realistic fill is between 0.6 and 0.85. For example, a 1 L bucket, 200 mm pitch, 0.8 m/s speed and 75 % fill gives 10.8 m³/h, or about 6.5 t/h with a 0.6 t/m³ product. A 15-25 % margin over the required flow should be applied and the result validated with the manufacturer."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Qué materiales son adecuados para uso alimentario o farmacéutico?",
+        "en": "Which materials are suitable for food or pharmaceutical use?"
+      },
+      "answer": {
+        "es": "Para contacto alimentario se emplea acero inoxidable AISI 304 en carcasa y tolva, y cangilones de polipropileno o polietileno de alta densidad aptos para alimentos, conforme a los Reglamentos (CE) 1935/2004 y (UE) 10/2011. En farma y en productos con cloruros o corrosivos se recomienda AISI 316L, con acabado pulido, soldaduras continuas y certificados de material 3.1. La cinta debe ser de grado alimentario y su unión no debe crear cavidades que retengan producto.",
+        "en": "For food contact, AISI 304 stainless steel is used for casing and hopper, with food-grade polypropylene or high-density polyethylene buckets, in line with Regulations (EC) 1935/2004 and (EU) 10/2011. In pharma and for products with chlorides or corrosive agents, AISI 316L is recommended, with polished finish, continuous welds and 3.1 material certificates. The belt must be food grade and its joint must not create cavities that retain product."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Se puede usar un elevador móvil con polvos combustibles?",
+        "en": "Can a mobile elevator be used with combustible powders?"
+      },
+      "answer": {
+        "es": "Solo si se ha realizado un análisis de riesgo de atmósferas explosivas y el equipo se ha diseñado conforme a la Directiva 2014/34/UE. Un modelo estándar no es válido para harinas, almidones, azúcar fino u otros polvos con riesgo de explosión. El diseño ATEX implica carcasa conductora o antiestática, puesta a tierra, control de desalineación y temperatura, motores certificados y, en su caso, venteo de explosión. La movilidad añade complejidad, porque la puesta a tierra debe garantizarse en cada ubicación de trabajo.",
+        "en": "Only if an explosive atmosphere risk assessment has been carried out and the unit has been designed in accordance with Directive 2014/34/EU. A standard model is not valid for flours, starches, fine sugar or other powders with explosion risk. ATEX design involves a conductive or antistatic casing, earthing, misalignment and temperature monitoring, certified motors and, where applicable, explosion venting. Mobility adds complexity, because earthing must be guaranteed at each working location."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cada cuánto deben sustituirse los cangilones y la cinta?",
+        "en": "How often should buckets and belt be replaced?"
+      },
+      "answer": {
+        "es": "No existe un intervalo fijo; depende de la abrasividad del producto, la velocidad y las horas de servicio. Con productos no abrasivos y uso intermitente, cangilones de plástico y cinta pueden durar varios años. Con minerales o productos abrasivos, la sustitución puede ser necesaria en meses. Los criterios de cambio son desgaste visible del labio, grietas, deformación, pérdida de capacidad por holgura en la cinta o desgaste lateral por mal centrado. Se recomienda registrar horas de uso y revisar el par de tornillería mensualmente.",
+        "en": "There is no fixed interval; it depends on product abrasiveness, speed and operating hours. With non-abrasive products and intermittent use, plastic buckets and belt can last several years. With minerals or abrasive products, replacement may be needed within months. Replacement criteria include visible lip wear, cracks, deformation, loss of capacity due to belt slack, or lateral wear from poor tracking. Recording operating hours and checking bolt torque monthly is recommended."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Qué datos hacen falta para pedir una oferta de un elevador móvil?",
+        "en": "What data are needed to request a quotation for a mobile elevator?"
+      },
+      "answer": {
+        "es": "Los mínimos son: producto con densidad aparente, granulometría, humedad y temperatura; caudal requerido; altura de descarga y alcance horizontal; método de alimentación y volumen de tolva; requisitos higiénicos o ATEX; suministro eléctrico; y condiciones del suelo y de paso en planta. Con esa información el fabricante puede comprobar capacidad, potencia y estabilidad, y proponer materiales y accesorios. Indicar el procedimiento de limpieza previsto y la frecuencia de cambios de producto mejora la definición del diseño.",
+        "en": "The minimum data are: product with bulk density, particle size, moisture and temperature; required throughput; discharge height and horizontal reach; feeding method and hopper volume; hygiene or ATEX requirements; electrical supply; and floor and passage conditions in the plant. With this information the manufacturer can verify capacity, power and stability, and propose materials and accessories. Stating the intended cleaning procedure and product changeover frequency improves the design definition."
+      }
+    }
+  ],
+  "tags": {
+    "es": [
+      "elevador de cangilones móvil",
+      "noria móvil",
+      "transporte a granel",
+      "elevación de producto",
+      "maquinaria industrial",
+      "acero inoxidable",
+      "nutrición animal",
+      "industria alimentaria"
+    ],
+    "en": [
+      "mobile bucket elevator",
+      "portable bucket elevator",
+      "bulk handling",
+      "product lifting",
+      "industrial machinery",
+      "stainless steel",
+      "animal nutrition",
+      "food industry"
+    ]
+  }
+}
