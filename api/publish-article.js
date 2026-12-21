@@ -24,6 +24,21 @@ try {
   // sin vercel.json no hay redirects que comprobar
 }
 
+// Catálogo: fuente de verdad de la categoría y la foto de cada producto.
+const PRODUCTS = new Map(
+  JSON.parse(
+    readFileSync(path.join(__dirname, '..', 'src', 'data', 'products', 'products.json'), 'utf8')
+  ).map((p) => [p.id, p])
+);
+
+// La categoría y la imagen se toman de la ficha del producto relacionado, no de
+// lo que envíe el Writer (asigna una categoría por defecto y supone .jpg).
+function withProductData(article) {
+  const product = PRODUCTS.get(article.relatedProduct);
+  if (!product) return article;
+  return { ...article, category: product.category, heroImage: product.image || article.heroImage };
+}
+
 const GITHUB_API = 'https://api.github.com';
 
 function slugSafe(value) {
@@ -128,7 +143,7 @@ export default async function handler(req, res) {
       repo,
       token,
       path: pathEs,
-      contentObj: articleEs,
+      contentObj: withProductData(articleEs),
       message: `Publica artículo ES: ${slugEs}`,
       sha: shaEs || undefined,
     });
@@ -136,7 +151,7 @@ export default async function handler(req, res) {
       repo,
       token,
       path: pathEn,
-      contentObj: articleEn,
+      contentObj: withProductData(articleEn),
       message: `Publica artículo EN: ${slugEn}`,
       sha: shaEn || undefined,
     });

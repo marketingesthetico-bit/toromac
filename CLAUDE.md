@@ -281,6 +281,8 @@ Los artículos se almacenan en `src/data/articles/es/[slug].json` y `src/data/ar
 ### Publicación vía API: protección anti-duplicados
 `api/publish-article.js` responde **409** si el slug ya existe (`already-exists`) o si es el origen de un redirect de `vercel.json` (`slug-redirected`). Para reescribir un artículo existente a propósito, enviar `"overwrite": true`. En el Sheet `keywords-backlog` toda fila necesita `id` numérico: el Writer ignora filas sin `id`, sin `keyword_en` o sin `producto_relacionado` (las filas sin `id` causaron un bucle de republicación jul–nov 2026).
 
+Al publicar, `category` y `heroImage` se toman siempre de la ficha del `relatedProduct` en `products.json`, no de lo que envíe el Writer.
+
 ### Cómo añadir un artículo manualmente (checklist)
 - [ ] Crear archivo `src/data/articles/es/[slug-es].json`
 - [ ] Crear archivo `src/data/articles/en/[slug-en].json`
