@@ -81,7 +81,9 @@ export function productSchema(product, lang = 'es') {
   const productPath = lang === 'en' ? `/en/products/${slug}` : `/productos/${slug}`;
   const name = product.name?.[lang] || product.name?.es;
   const description = product.shortDescription?.[lang] || product.description?.[lang];
-  const image = product.image ? `${SITE_URL}${product.image}` : ORG.logo;
+  const photos = [product.image, ...(product.gallery || []).map((g) => g.src)].filter(Boolean);
+  const image =
+    photos.length > 1 ? photos.map((p) => `${SITE_URL}${p}`) : photos[0] ? `${SITE_URL}${photos[0]}` : ORG.logo;
 
   return {
     '@context': 'https://schema.org',

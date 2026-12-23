@@ -237,6 +237,8 @@ Los datos de cada producto se almacenan en `src/data/products/` como archivos JS
 
 ---
 
+Campos opcionales de imagen: `gallery` (`[{ src, alt: { es, en } }]`) añade miniaturas a la ficha, e `imageWide` (4:3) sustituye en la ficha a la portada cuadrada cuando la máquina llega al borde de la foto. Las tarjetas usan siempre `image` (cuadrada).
+
 ## 8. Sistema de artículos / blog
 
 Los artículos se almacenan en `src/data/articles/es/[slug].json` y `src/data/articles/en/[slug-en].json`.

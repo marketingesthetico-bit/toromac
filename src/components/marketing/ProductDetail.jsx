@@ -5,6 +5,7 @@ import Container from '../ui/Container';
 import Button from '../ui/Button';
 import BrandTag from '../ui/BrandTag';
 import Eyebrow from './Eyebrow';
+import ProductGallery from './ProductGallery';
 import Breadcrumb from '../layout/Breadcrumb';
 import ProductCard from '../ui/ProductCard';
 import PageSeo from '../seo/PageSeo';
@@ -110,18 +111,7 @@ export default function ProductDetail() {
                 <span aria-hidden className="absolute -left-3 -bottom-3 h-6 w-6 border-l-2 border-b-2 border-toro-blue hidden lg:block" />
                 <span aria-hidden className="absolute -right-3 -bottom-3 h-6 w-6 border-r-2 border-b-2 border-toro-blue hidden lg:block" />
                 {product.image ? (
-                  <img
-                    src={product.image}
-                    alt={alt}
-                    width="1200"
-                    height="900"
-                    loading="eager"
-                    fetchpriority="high"
-                    className={`aspect-[4/3] w-full bg-toro-gray-cold ${
-                      // Fotos de estudio propias (.webp, fondo #F4F4F6): se muestran enteras.
-                      product.image.endsWith('.webp') ? 'object-contain' : 'object-cover'
-                    }`}
-                  />
+                  <ProductGallery key={product.id} product={product} alt={alt} lang={lang} />
                 ) : (
                   <div className="aspect-[4/3] w-full bg-toro-gray-cold grid place-items-center text-toro-gray-mid">
                     <span className="font-mono text-xs uppercase tracking-widest">Toromac</span>
