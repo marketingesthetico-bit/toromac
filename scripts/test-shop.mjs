@@ -108,6 +108,14 @@ const tests = {
     assert.equal(h.length, 1);
     assert.equal(h[0].by, 'admin@toromac.test');
   },
+  'dejar de controlar unidades y volver': async () => {
+    const id = 'perfil-guia-uhmw';
+    const one = async () => (await pub()).products.find((x) => x.id === id);
+    ok(await post('product.patch', { id, patch: { availability: 'always' } }));
+    assert.equal((await one()).availability, 'always');
+    ok(await post('product.patch', { id, patch: { availability: 'track' } }));
+    assert.equal((await one()).stock['length=1000'], 10); // las unidades se conservan
+  },
   'pedidos web cerrados por defecto': async () => fails(await call(shop, 'POST', {}, webOrder()), 403, 'orders-disabled'),
   'abrir pedidos exige datos bancarios': async () => {
     const { settings } = ok(await get('catalog'));

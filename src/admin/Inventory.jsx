@@ -7,6 +7,11 @@ import { lowStock } from './Dashboard';
 import { StockPill } from './Products';
 import { Button, Chips, dateTime, Empty, Loading, Modal, NumberInput, PageHeader, Pill, Stepper, Thumb, useAdmin, useUnsavedWarning } from './ui';
 
+const MODES = [
+  { id: 'always', label: 'Siempre disponible', done: 'Ahora está siempre disponible en la tienda.' },
+  { id: 'request', label: 'Bajo pedido', done: 'Ahora se vende bajo pedido.' },
+  { id: 'track', label: 'Controlar unidades', done: 'Control activado. Escribe ahora las unidades que tienes.' },
+];
 const REASONS = ['Recuento', 'Entrada de mercancía', 'Venta fuera de la web', 'Material dañado'];
 
 export default function Inventory() {
@@ -69,7 +74,7 @@ export default function Inventory() {
 }
 
 function Row({ product: p, stock, onHistory }) {
-  const { reload, notify, fail } = useAdmin();
+  const { reload, notify, fail, confirm } = useAdmin();
   const [edits, setEdits] = useState({}); // { variante: { delta, low } }
   const [reason, setReason] = useState(REASONS[0]);
   const [busy, setBusy] = useState(false);
@@ -88,6 +93,25 @@ function Row({ product: p, stock, onHistory }) {
     } finally {
       setBusy(false);
     }
+  };
+  const setMode = async (id) => {
+    const mode = MODES.find((m) => m.id === id);
+    const patch = { availability: id };
+    if (p.availability === 'track') {
+      const yes = await confirm({
+        title: '¿Dejar de controlar unidades?',
+        text: `${p.name.es} pasará a «${mode.label}» y los pedidos dejarán de descontar unidades. Las que hay apuntadas se guardan por si vuelves a activarlo.`,
+        action: 'Dejar de controlar',
+      });
+      if (!yes) return;
+    }
+    const known = Object.keys(stock).length > 0;
+    // Mientras no se escriban las unidades reales, se sigue pudiendo comprar bajo pedido.
+    if (id === 'track' && !known) patch.whenOut = 'request';
+    run(
+      () => post('product.patch', { id: p.id, patch }),
+      id === 'track' && known ? 'Control activado. Revisa que las unidades sean correctas.' : mode.done
+    );
   };
   const save = () => {
     const changes = Object.entries(edits).map(([variant, e]) => ({ variant, ...e }));
@@ -111,26 +135,26 @@ function Row({ product: p, stock, onHistory }) {
             {p.status === 'hidden' && <Pill>Oculto</Pill>}
           </div>
         </div>
-        {p.availability === 'track' ? (
-          <Button variant="ghost" size="sm" icon={History} onClick={onHistory}>
-            Movimientos
-          </Button>
-        ) : (
-          <Button
-            variant="secondary"
-            size="sm"
-            busy={busy}
-            onClick={() =>
-              run(
-                // Mientras no se escriban las unidades reales, se sigue pudiendo comprar bajo pedido.
-                () => post('product.patch', { id: p.id, patch: { availability: 'track', whenOut: 'request' } }),
-                'Control activado. Escribe ahora las unidades que tienes.'
-              )
-            }
+        <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
+          {p.availability === 'track' && (
+            <Button variant="ghost" size="sm" icon={History} onClick={onHistory} className="order-2 sm:order-none">
+              Movimientos
+            </Button>
+          )}
+          <select
+            aria-label={`Disponibilidad de ${p.name.es}`}
+            value={p.availability}
+            disabled={busy}
+            onChange={(e) => setMode(e.target.value)}
+            className="h-11 w-full rounded-lg border border-toro-black/15 bg-white px-3 text-base font-medium disabled:opacity-50 sm:w-52 sm:text-sm"
           >
-            Controlar unidades
-          </Button>
-        )}
+            {MODES.map((m) => (
+              <option key={m.id} value={m.id}>
+                {m.label}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
       {p.availability === 'track' && (
