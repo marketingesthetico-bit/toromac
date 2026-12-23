@@ -96,5 +96,13 @@ writeFileSync(
   page(nf.html, nf.helmet, 'es').replace('<div id="root">', '<div id="root" data-shell="404">')
 );
 
+// app-shell: HTML sin contenido (noindex) para rutas que solo existen en el
+// navegador: /admin y productos creados en el panel tras el último despliegue
+// (rewrites en vercel.json).
+writeFileSync(
+  join(dist, 'app-shell.html'),
+  template.replace('</head>', '    <title data-rh="true">Toromac</title>\n    <meta name="robots" content="noindex, nofollow">\n  </head>')
+);
+
 rmSync(ssrOut, { recursive: true, force: true });
 console.log(`[prerender] ${count} rutas + 404.html`);

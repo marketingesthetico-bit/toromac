@@ -10,7 +10,7 @@ import { shopText } from '../text';
 export default function ShopCart() {
   const { lang } = useLang();
   const t = shopText(lang);
-  const { totals } = useCart();
+  const { totals, ready } = useCart();
 
   return (
     <>
@@ -28,7 +28,9 @@ export default function ShopCart() {
             </Link>
           </div>
 
-          {totals.lines.length === 0 ? (
+          {!ready ? (
+            <div aria-busy="true" className="h-64 animate-pulse rounded-xl bg-toro-gray-cold" />
+          ) : totals.lines.length === 0 ? (
             <div className="flex flex-col items-center gap-5 rounded-xl border border-dashed border-toro-black/15 px-6 py-16 text-center">
               <ShoppingCart className="h-10 w-10 text-toro-black/20" aria-hidden />
               <p className="text-toro-gray-mid">{t.cartEmpty}</p>

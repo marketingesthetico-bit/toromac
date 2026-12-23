@@ -83,6 +83,10 @@ GITHUB_TOKEN=ghp_xxxx        # Personal Access Token con permisos repo (write)
 GITHUB_REPO=usuario/toromac  # Reemplazar con el repo real
 PUBLISH_SECRET=xxxx          # Token Bearer para autenticar peticiones de n8n
 VITE_GA_ID=G-XXXXXXXXXX      # Google Analytics 4 Measurement ID
+DATABASE_URL=postgres://...  # Base de datos de la tienda (Neon desde Vercel Marketplace, región Frankfurt)
+ADMIN_EMAILS=a@x.com,b@x.com # Emails que pueden entrar en /admin (separados por comas)
+STRIPE_SECRET_KEY=sk_...     # Opcional: activa el pago con tarjeta (hacen falta las dos)
+STRIPE_WEBHOOK_SECRET=whsec_... # Webhook de Stripe -> https://toromac.com/api/stripe-webhook
 ```
 
 ---
@@ -616,9 +620,18 @@ toromac/
 ## 13 bis. Tienda de consumibles (VISTA PREVIA interna)
 
 - URL oculta: `/tienda-preview-k7q3m` (ES) y `/en/shop-preview-k7q3m` (EN). Sin enlaces desde la web, `noindex` (meta + cabecera `X-Robots-Tag` en `vercel.json`) y fuera del sitemap. **No** se añade a `robots.txt` (es público y revelaría la ruta).
-- Código en `src/shop/`: `catalog.js` (referencias, **precios de ejemplo** sin IVA, descuentos por volumen, envío, IVA 21 %), `cart.jsx` (carrito en localStorage), `paths.js` (rutas), `text.js` (textos ES/EN), `components.jsx`, `ShopLayout.jsx` y `pages/`.
-- El checkout muestra el formulario completo pero el pago está desactivado: no se envía nada a ningún servidor.
-- Para publicarla: cambiar `SHOP_BASE` en `src/shop/paths.js`, quitar `noindex` en `ShopSeo` y las cabeceras de `vercel.json`, conectar pasarela de pago, sustituir precios y añadir rutas al sitemap y enlaces en la navegación.
+- Los productos, precios, stock y ajustes viven en **PostgreSQL** y se editan en `/admin`. `src/shop/catalog.js` solo es la carga inicial (**precios de ejemplo**) y el catálogo de respaldo si la API no responde: cambiarlo no modifica la tienda en producción.
+- Código público en `src/shop/`: `data.jsx` (catálogo en vivo: consulta `/api/shop?rev=N` cada 10 s y al volver a la pestaña), `model.js` (precios, descuentos, totales y stock, compartido con el servidor), `schema.js` (validación Zod compartida), `cart.jsx`, `paths.js`, `text.js`, `components.jsx`, `ShopLayout.jsx` y `pages/`.
+- El checkout está completo, pero bloqueado mientras el ajuste «La tienda acepta pedidos» esté apagado. El servidor recalcula siempre los importes y rechaza el pedido si no coinciden con lo que vio el cliente.
+- Para publicarla: cambiar `SHOP_BASE` en `src/shop/paths.js` (y las rutas en `vercel.json` y `server/shop/dev.js`), quitar `noindex` en `ShopSeo` y las cabeceras de `vercel.json`, sustituir precios, publicar condiciones de venta y devoluciones, y añadir rutas al sitemap y enlaces en la navegación.
+
+### Panel de administración (`/admin`)
+- Código en `src/admin/`; API en `api/shop-admin.js`; lógica de servidor en `server/shop/` (`db`, `store`, `orders`, `auth`, `mail`, `stripe`). Solo controla los productos de la tienda, **no** las fichas de `/productos` (`products.json`).
+- Acceso con código de 6 dígitos por email, solo para `ADMIN_EMAILS`. Sesión de 14 días en cookie HttpOnly. Página `noindex`, sin analítica.
+- Las tablas se crean solas en el primer uso. Las fotos subidas se guardan en la base de datos (`/api/shop-image?id=`).
+- Pedidos `T26-0001` (contador por año, sin saltos); los de prueba `P26-0001` no descuentan stock, no envían emails y se pueden borrar.
+- En local, `npm run dev` usa una base PGlite en la carpeta temporal del sistema (`toromac-shop-dev`; borrarla la reinicia). Se entra con `admin@toromac.test` y el código sale en la consola; no se envía ningún email.
+- Pruebas: `npm run test:shop`.
 
 ## 14. Fases de desarrollo (orden de ejecución)
 

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import react from '@vitejs/plugin-react';
 import Sitemap from 'vite-plugin-sitemap';
+import shopDevApi from './server/shop/dev.js';
 
 const SITE_URL = 'https://toromac.com';
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -137,6 +138,7 @@ export default defineConfig({
   plugins: [
     react(),
     articlesIndex(),
+    shopDevApi(),
     Sitemap({
       hostname: SITE_URL,
       dynamicRoutes: ALL_ROUTES,
@@ -152,6 +154,8 @@ export default defineConfig({
   server: {
     port: 5173,
     open: false,
+    // Compilar con el servidor abierto lo tumbaba en Windows (EBUSY).
+    watch: { ignored: ['**/dist-ssr/**', '**/fotos por producto/**'] },
   },
   build: {
     target: 'es2020',

@@ -3,7 +3,7 @@ import { detectLang, getAlternatePath, normalizePath } from '../utils/seo';
 import { getProductBySlug } from './useProducts';
 import { getArticleBySlug } from './useArticles';
 import { SHOP_BASE, shopPath } from '../shop/paths';
-import { getShopProduct } from '../shop/catalog';
+import { findShopProduct } from '../shop/data';
 
 // Ruta equivalente en el otro idioma para fichas de producto y articulos,
 // resuelta de forma sincrona a partir de la URL (vale tambien en el
@@ -13,7 +13,7 @@ function dynamicOverrides(pathname) {
   for (const lang of ['es', 'en']) {
     const prefix = shopPath.product(lang, '');
     if (p.startsWith(prefix) && p.startsWith(SHOP_BASE[lang])) {
-      const prod = getShopProduct(decodeURIComponent(p.slice(prefix.length)), lang);
+      const prod = findShopProduct(decodeURIComponent(p.slice(prefix.length)), lang);
       return prod ? { es: shopPath.product('es', prod.slug.es), en: shopPath.product('en', prod.slug.en) } : {};
     }
   }

@@ -1,5 +1,5 @@
 import { Routes, Route, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import Layout from './components/layout/Layout';
@@ -36,6 +36,9 @@ import QuoteEn from './pages/en/Quote';
 import { detectLang } from './utils/seo';
 import { trackPageview } from './utils/analytics';
 
+// Panel de la tienda: en su propio chunk, la web pública no lo descarga.
+const AdminApp = lazy(() => import('./admin/AdminApp'));
+
 function LangSync() {
   const location = useLocation();
   const { i18n } = useTranslation();
@@ -52,7 +55,7 @@ function ScrollToTop() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
     // GA4: pageview por cada cambio de ruta (SPA).
-    trackPageview(location.pathname);
+    if (!location.pathname.startsWith('/admin')) trackPageview(location.pathname);
   }, [location.pathname]);
   return null;
 }
@@ -65,6 +68,14 @@ export default function App() {
       <LangSync />
       <ScrollToTop />
       <Routes>
+        <Route
+          path="/admin/*"
+          element={
+            <Suspense fallback={null}>
+              <AdminApp />
+            </Suspense>
+          }
+        />
         <Route element={<Layout />}>
           {/* ES */}
           <Route path="/" element={<HomeEs />} />

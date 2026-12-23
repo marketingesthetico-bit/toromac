@@ -2,6 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "regions": [
+    "fra1"
+  ],
   "redirects": [
     {
       "source": "/novedades/elevador-cangilones-tipo-z-guia-tecnica",
@@ -47,6 +50,24 @@
       "source": "/en/news/industrial-conveyor-belt-types",
       "destination": "/en/news/industrial-conveyor-belt",
       "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/app-shell"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/app-shell"
+    },
+    {
+      "source": "/tienda-preview-k7q3m/producto/:slug",
+      "destination": "/app-shell"
+    },
+    {
+      "source": "/en/shop-preview-k7q3m/product/:slug",
+      "destination": "/app-shell"
     }
   ],
   "headers": [
@@ -118,6 +139,40 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
+      "source": "/admin/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/admin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
         }
       ]
     }

@@ -1,29 +1,52 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowLeft, Building2, CreditCard, Landmark, Lock, ShieldAlert } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { AlertCircle, ArrowLeft, Building2, CheckCircle2, CreditCard, Landmark, Lock, ShieldAlert } from 'lucide-react';
 import Container from '../../components/ui/Container';
 import { useLang } from '../../hooks/useLang';
 import { useCart } from '../cart';
-import { formatPrice, optionsLabel, tr } from '../catalog';
+import { useShop } from '../data';
+import { formatPrice, optionsLabel, stockState, tr } from '../model';
+import { customerSchema } from '../schema';
 import { ShippingChoice, ShopSeo, SummaryRows } from '../components';
 import { shopPath } from '../paths';
 import { shopText } from '../text';
 
-// Checkout de la VISTA PREVIA: el formulario se muestra completo pero el pago
-// está desactivado. No se envía nada a ningún servidor.
+// Checkout. Mientras los pedidos estén cerrados en /admin > Configuración, el
+// formulario se ve completo pero no se envía nada a ningún servidor.
+const newKey = () => crypto.randomUUID();
+
 export default function ShopCheckout() {
   const { lang } = useLang();
   const t = shopText(lang);
-  const { totals } = useCart();
-  const [pay, setPay] = useState('card');
+  const { settings, live, refresh } = useShop();
+  const { totals, clear } = useCart();
+  const [params] = useSearchParams();
+  const open = live && settings.ordersEnabled;
+  const [choice, setPay] = useState('');
   const [tried, setTried] = useState(false);
+  const [invalid, setInvalid] = useState([]);
+  const [error, setError] = useState(params.get('pago') === 'cancelado' ? t.payCancelled : '');
+  const [sending, setSending] = useState(false);
+  const [done, setDone] = useState(params.get('pago') === 'ok' ? params.get('pedido') || '—' : '');
+  const orderKey = useRef(null); // el mismo intento se reenvía con la misma clave: nunca se duplica
+
+  const paidByCard = params.get('pago') === 'ok';
+  useEffect(() => {
+    if (paidByCard) clear();
+  }, [paidByCard, clear]);
 
   const input =
-    'w-full rounded-md border border-toro-black/15 bg-white px-3.5 py-2.5 text-sm placeholder:text-toro-gray-mid/70 focus:border-toro-blue focus:outline-none focus:ring-2 focus:ring-toro-blue/15';
+    'w-full rounded-md border border-toro-black/15 bg-white px-3.5 py-2.5 text-base sm:text-sm placeholder:text-toro-gray-mid/70 focus:border-toro-blue focus:outline-none focus:ring-2 focus:ring-toro-blue/15';
   const field = (id, label, props = {}, span = '') => (
     <label className={`block ${span}`} htmlFor={`co-${id}`}>
       <span className="mb-1.5 block text-sm font-medium">{label}</span>
-      <input id={`co-${id}`} name={id} className={input} {...props} />
+      <input
+        id={`co-${id}`}
+        name={id}
+        aria-invalid={invalid.includes(id) || undefined}
+        className={`${input} ${invalid.includes(id) ? '!border-red-500 !ring-2 !ring-red-500/15' : ''}`}
+        {...props}
+      />
     </label>
   );
 
@@ -32,7 +55,90 @@ export default function ShopCheckout() {
     { id: 'card', icon: CreditCard, label: t.payCard },
     { id: 'transfer', icon: Landmark, label: t.payTransfer },
     { id: 'terms', icon: Building2, label: t.payTerms },
-  ];
+  ].filter((p) => !open || settings.payments[p.id]);
+  const pay = payments.some((p) => p.id === choice) ? choice : payments[0]?.id;
+  const shortStock = totals.lines.some((l) => {
+    const { max } = stockState(l.product, l.options);
+    return max != null && l.qty > max;
+  });
+
+  const submit = async (e) => {
+    e.preventDefault();
+    if (!open) {
+      setTried(true);
+      return;
+    }
+    if (sending || !totals.lines.length || shortStock) return;
+    const form = new FormData(e.currentTarget);
+    const customer = Object.fromEntries(Object.keys(customerSchema.shape).map((k) => [k, String(form.get(k) || '')]));
+    const check = customerSchema.safeParse(customer);
+    const bad = check.success ? [] : check.error.issues.map((i) => i.path[0]);
+    setInvalid(bad);
+    if (bad.length) {
+      setError(t.required);
+      document.getElementById(`co-${bad[0]}`)?.focus();
+      return;
+    }
+    if (!form.get('accept')) {
+      setError(t.acceptError);
+      return;
+    }
+    setError('');
+    setSending(true);
+    orderKey.current ||= newKey();
+    try {
+      const r = await fetch('/api/shop', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          key: orderKey.current,
+          lang,
+          customer,
+          website: String(form.get('website') || ''),
+          notes: String(form.get('notes') || ''),
+          shippingMethod: totals.method.id,
+          paymentMethod: pay,
+          expectedTotal: totals.total,
+          lines: totals.lines.map(({ id, options, qty }) => ({ id, options, qty })),
+        }),
+      });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok) {
+        orderKey.current = null; // el servidor lo rechazó: el siguiente es un intento nuevo
+        await refresh();
+        setError(r.status === 409 ? t.changedError : t.orderError);
+        return;
+      }
+      if (data.redirect) {
+        window.location.assign(data.redirect);
+        return;
+      }
+      orderKey.current = null;
+      clear();
+      setDone(data.number);
+      window.scrollTo({ top: 0 });
+    } catch {
+      setError(t.orderError); // sin respuesta: se conserva la clave para reintentar
+    } finally {
+      setSending(false);
+    }
+  };
+
+  if (done) {
+    return (
+      <>
+        <ShopSeo title={t.doneTitle} />
+        <Container className="flex min-h-[55vh] flex-col items-center justify-center gap-5 py-20 text-center">
+          <CheckCircle2 className="h-14 w-14 text-emerald-600" aria-hidden />
+          <h1 className="font-display text-3xl font-extrabold tracking-tight lg:text-5xl">{t.doneTitle}</h1>
+          <p className="max-w-lg text-toro-gray-mid">{t.doneText(done)}</p>
+          <Link to={shopPath.home(lang)} className="text-sm font-medium text-toro-blue hover:underline">
+            {t.continueShopping}
+          </Link>
+        </Container>
+      </>
+    );
+  }
 
   return (
     <>
@@ -61,7 +167,7 @@ export default function ShopCheckout() {
                     {i + 1}
                   </span>
                   <span className={i === 2 ? 'text-toro-gray-mid' : ''}>{s}</span>
-                  {i < steps.length - 1 && <span aria-hidden className="mx-1 h-px w-6 bg-toro-black/15" />}
+                  {i < steps.length - 1 && <span aria-hidden className="h-px w-2.5 bg-toro-black/15 sm:mx-1 sm:w-6" />}
                 </li>
               ))}
             </ol>
@@ -69,10 +175,7 @@ export default function ShopCheckout() {
 
           <form
             className="grid gap-10 lg:grid-cols-12 lg:gap-14"
-            onSubmit={(e) => {
-              e.preventDefault();
-              setTried(true);
-            }}
+            onSubmit={submit}
             noValidate
           >
             <div className="space-y-10 lg:col-span-7">
@@ -91,9 +194,10 @@ export default function ShopCheckout() {
                 </div>
                 <label className="block" htmlFor="co-notes">
                   <span className="mb-1.5 block text-sm font-medium">{t.notes}</span>
-                  <textarea id="co-notes" rows={3} className={input} />
+                  <textarea id="co-notes" name="notes" rows={3} maxLength={2000} className={input} />
                 </label>
               </fieldset>
+              <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
 
               <ShippingChoice />
 
@@ -144,13 +248,14 @@ export default function ShopCheckout() {
                             alt=""
                             width="56"
                             height="56"
-                            className={`h-full w-full ${l.product.images[0].endsWith('.webp') ? 'object-contain' : 'object-cover'}`}
+                            className="h-full w-full object-contain"
                           />
                         </span>
                         <span className="min-w-0 flex-1 text-sm leading-snug">
                           <span className="line-clamp-2 font-medium">{tr(l.product.name, lang)}</span>
                           <span className="block text-xs text-toro-gray-mid">
-                            {l.product.brand} · {l.qty} {tr(l.product.unit, lang)}
+                            {l.product.brand && `${l.product.brand} · `}
+                            {l.qty} {tr(l.product.unit, lang)}
                             {optionsLabel(l.product, l.options, lang) && ` · ${optionsLabel(l.product, l.options, lang)}`}
                           </span>
                         </span>
@@ -161,7 +266,7 @@ export default function ShopCheckout() {
                 )}
                 <SummaryRows totals={totals} />
 
-                {tried && (
+                {tried && !open && (
                   <div role="alert" className="flex gap-3 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
                     <ShieldAlert className="h-5 w-5 shrink-0" aria-hidden />
                     <div>
@@ -171,15 +276,50 @@ export default function ShopCheckout() {
                   </div>
                 )}
 
-                <button
-                  type="submit"
-                  aria-disabled="true"
-                  className="inline-flex h-12 w-full cursor-not-allowed items-center justify-center gap-2 rounded-lg bg-toro-black/30 font-heading font-medium text-white"
-                >
-                  <Lock className="h-4 w-4" aria-hidden />
-                  {t.placeOrder} · {formatPrice(totals.total, lang)}
-                </button>
-                <p className="text-center text-xs text-toro-gray-mid">{t.disabledTitle}</p>
+                {error && (
+                  <p role="alert" className="flex gap-2.5 rounded-lg border border-red-200 bg-red-50 p-3.5 text-sm text-red-800">
+                    <AlertCircle className="h-5 w-5 shrink-0" aria-hidden />
+                    {error}
+                  </p>
+                )}
+                {open && (
+                  <label className="flex items-start gap-2.5 text-sm">
+                    <input type="checkbox" name="accept" className="mt-0.5 h-4 w-4 accent-toro-blue" />
+                    <span>
+                      {t.acceptPre}
+                      <Link
+                        to={lang === 'en' ? '/en/privacy' : '/politica-privacidad'}
+                        target="_blank"
+                        className="font-medium text-toro-blue hover:underline"
+                      >
+                        {t.acceptLink}
+                      </Link>
+                      .
+                    </span>
+                  </label>
+                )}
+                {open ? (
+                  <button
+                    type="submit"
+                    disabled={sending || !totals.lines.length || shortStock}
+                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-toro-blue font-heading font-medium text-white transition-colors hover:bg-toro-blue-light disabled:cursor-not-allowed disabled:opacity-50"
+                  >
+                    <Lock className="h-4 w-4" aria-hidden />
+                    {sending ? t.sending : `${pay === 'card' ? t.placeOrder : t.placeOrderTransfer} · ${formatPrice(totals.total, lang)}`}
+                  </button>
+                ) : (
+                  <>
+                    <button
+                      type="submit"
+                      aria-disabled="true"
+                      className="inline-flex h-12 w-full cursor-not-allowed items-center justify-center gap-2 rounded-lg bg-toro-black/30 font-heading font-medium text-white"
+                    >
+                      <Lock className="h-4 w-4" aria-hidden />
+                      {t.placeOrder} · {formatPrice(totals.total, lang)}
+                    </button>
+                    <p className="text-center text-xs text-toro-gray-mid">{t.disabledTitle}</p>
+                  </>
+                )}
               </div>
             </aside>
           </form>

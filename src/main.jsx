@@ -10,7 +10,7 @@ import { AlternatesProvider } from './hooks/useAlternates';
 import { initAnalytics } from './utils/analytics';
 import { preloadForPath } from './hooks/useArticles';
 
-initAnalytics();
+if (!window.location.pathname.startsWith('/admin')) initAnalytics();
 
 // En produccion cada ruta llega prerenderizada (scripts/prerender.mjs): se
 // hidrata ese HTML. En desarrollo el root llega vacio y se monta de cero.

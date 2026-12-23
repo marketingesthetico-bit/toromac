@@ -8,32 +8,51 @@ import { useLang } from '../../hooks/useLang';
 import { useSetAlternates } from '../../hooks/useAlternates';
 import { getProductById } from '../../hooks/useProducts';
 import { useCart } from '../cart';
+import { useShop } from '../data';
 import {
-  SHOP_CATEGORIES,
-  SHOP_PRODUCTS,
   defaultOptions,
   formatPrice,
   getFamily,
-  getShopProduct,
+  hasValidOptions,
   lineTotals,
+  productTiers,
+  stockState,
   tierFor,
   tr,
   unitPrice,
-} from '../catalog';
-import { QuantityStepper, ShopProductCard, ShopSeo, StockDot } from '../components';
+} from '../model';
+import { Price, QuantityStepper, ShopProductCard, ShopSeo, StockDot } from '../components';
 import { shopPath } from '../paths';
 import { shopText } from '../text';
 
 export default function ShopProduct() {
   const { slug } = useParams();
   const { lang } = useLang();
-  const product = getShopProduct(slug, lang);
+  const { products, ready } = useShop();
+  const product = products.find((p) => p.slug[lang] === slug || p.slug.es === slug || p.id === slug) || null;
   useSetAlternates(
     product ? { es: shopPath.product('es', product.slug.es), en: shopPath.product('en', product.slug.en) } : null
   );
+  // Producto creado en el panel después de publicar: aún se están pidiendo los datos.
+  if (!product && !ready) return <ProductSkeleton />;
   if (!product) return <NotFound />;
   // key: al saltar entre variantes (otra URL) se reinicia el estado de la ficha.
   return <ProductView key={product.id} product={product} />;
+}
+
+function ProductSkeleton() {
+  return (
+    <>
+      <ShopSeo />
+      <Container className="grid min-h-[70vh] gap-10 py-16 lg:grid-cols-12 lg:gap-14" aria-busy="true">
+        <div className="aspect-square animate-pulse rounded-xl bg-toro-gray-cold lg:col-span-7" />
+        <div className="space-y-5 lg:col-span-5">
+          <div className="h-10 w-4/5 animate-pulse rounded bg-toro-gray-cold" />
+          <div className="h-24 animate-pulse rounded bg-toro-gray-cold" />
+        </div>
+      </Container>
+    </>
+  );
 }
 
 function ProductView({ product }) {
@@ -41,8 +60,11 @@ function ProductView({ product }) {
   const t = shopText(lang);
   const { add } = useCart();
   const [image, setImage] = useState(0);
-  const [options, setOptions] = useState(() => defaultOptions(product));
-  const [qty, setQty] = useState(product.minQty || 1);
+  const { products, settings, ready } = useShop();
+  const [chosen, setOptions] = useState(() => defaultOptions(product));
+  // Si las opciones cambian en el panel con la ficha abierta, se vuelve a la primera.
+  const options = hasValidOptions(product, chosen) ? chosen : defaultOptions(product);
+  const [wanted, setQty] = useState(product.minQty || 1);
   const [added, setAdded] = useState(false);
 
   useEffect(() => {
@@ -53,19 +75,24 @@ function ProductView({ product }) {
 
   const name = tr(product.name, lang);
   const unit = tr(product.unit, lang);
-  const family = getFamily(product);
+  const family = getFamily(products, product);
+  const stock = stockState(product, options);
+  const soldOut = stock.state === 'out';
+  const shown = Math.min(image, product.images.length - 1);
+  const qty = stock.max == null ? wanted : Math.max(product.minQty || 1, Math.min(wanted, stock.max));
   const totals = lineTotals(product, options, qty);
   const activeTier = tierFor(product, qty);
+  const tiers = productTiers(product);
   const base = unitPrice(product, options);
-  const category = SHOP_CATEGORIES.find((c) => c.id === product.category);
+  const category = settings.categories.find((c) => c.id === product.category);
   // Ficha técnica del catálogo principal, si la referencia existe allí.
   const sheet = product.catalogProduct ? getProductById(product.catalogProduct) : null;
   const related = useMemo(
     () =>
-      SHOP_PRODUCTS.filter((p) => p.id !== product.id && p.family !== product.family)
+      products.filter((p) => p.id !== product.id && (!product.family || p.family !== product.family))
         .sort((a, b) => Number(b.category !== product.category) - Number(a.category !== product.category))
         .slice(0, 4),
-    [product]
+    [product, products]
   );
 
   const onAdd = () => {
@@ -77,12 +104,13 @@ function ProductView({ product }) {
     <button
       type="button"
       onClick={onAdd}
-      className={`inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg px-5 font-heading font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-toro-blue/40 ${
-        added ? 'bg-emerald-600 text-white' : 'bg-toro-blue text-white hover:bg-toro-blue-light active:bg-toro-blue-dark'
+      disabled={!ready || soldOut}
+      className={`inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-lg px-5 font-heading font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-toro-blue/40 disabled:cursor-not-allowed ${
+        soldOut ? 'bg-toro-black/30 text-white' : added ? 'bg-emerald-600 text-white' : 'bg-toro-blue text-white hover:bg-toro-blue-light active:bg-toro-blue-dark'
       } ${extra}`}
     >
       {added ? <Check className="h-5 w-5" aria-hidden /> : <ShoppingCart className="h-5 w-5" aria-hidden />}
-      {added ? t.added : t.addToCart}
+      {soldOut ? tr(settings.stockTexts.out, lang) : added ? t.added : t.addToCart}
     </button>
   );
 
@@ -121,22 +149,22 @@ function ProductView({ product }) {
                     height="1200"
                     loading={i === 0 ? 'eager' : 'lazy'}
                     className={`aspect-square w-full transition-opacity duration-300 ${
-                      src.endsWith('.webp') ? 'object-contain' : 'object-cover'
-                    } ${i === image ? 'relative opacity-100' : 'absolute inset-0 opacity-0'}`}
+                      src.endsWith('.jpg') ? 'object-cover' : 'object-contain'
+                    } ${i === shown ? 'relative opacity-100' : 'absolute inset-0 opacity-0'}`}
                   />
                 ))}
               </div>
               {product.images.length > 1 && (
-                <div className="mt-3 flex gap-3">
+                <div className="mt-3 flex flex-wrap gap-3">
                   {product.images.map((src, i) => (
                     <button
                       key={src}
                       type="button"
                       onClick={() => setImage(i)}
                       aria-label={`${name} · ${i + 1}`}
-                      aria-pressed={i === image}
+                      aria-pressed={i === shown}
                       className={`h-20 w-20 overflow-hidden rounded-lg bg-toro-gray-cold ring-2 transition ${
-                        i === image ? 'ring-toro-blue' : 'ring-transparent hover:ring-toro-black/20'
+                        i === shown ? 'ring-toro-blue' : 'ring-transparent hover:ring-toro-black/20'
                       }`}
                     >
                       <img src={src} alt="" width="80" height="80" loading="lazy" className="h-full w-full object-contain" />
@@ -154,15 +182,17 @@ function ProductView({ product }) {
               <BrandTag brand={product.brand} lang={lang} />
               <h1 className="font-display text-3xl font-extrabold leading-tight tracking-tight text-balance lg:text-4xl">{name}</h1>
               <p className="leading-relaxed text-toro-gray-mid text-pretty">{tr(product.short, lang)}</p>
-              <StockDot product={product} />
+              <StockDot product={product} options={options} />
             </div>
 
             <div className="flex items-baseline gap-2 border-y border-toro-black/10 py-5">
-              <span className="font-display text-4xl font-extrabold tabular-nums">{formatPrice(totals.unitNet, lang)}</span>
+              <span className="font-display text-4xl font-extrabold tabular-nums">
+                <Price value={totals.unitNet} />
+              </span>
               <span className="text-sm text-toro-gray-mid">
                 {t.perUnit(unit)} · {t.exVat}
               </span>
-              {activeTier.discount > 0 && (
+              {ready && activeTier.discount > 0 && (
                 <span className="ml-auto text-sm text-toro-gray-mid line-through tabular-nums">{formatPrice(base, lang)}</span>
               )}
             </div>
@@ -215,7 +245,7 @@ function ProductView({ product }) {
                         {tr(v.label, lang)}
                         {v.price != null && (
                           <span className={`ml-2 tabular-nums ${active ? 'text-toro-blue/70' : 'text-toro-gray-mid'}`}>
-                            {formatPrice(v.price, lang)}
+                            <Price value={v.price} />
                           </span>
                         )}
                       </button>
@@ -226,11 +256,12 @@ function ProductView({ product }) {
             ))}
 
             {/* Precio por volumen */}
+            {tiers.length > 1 && (
             <div className="rounded-xl border border-toro-black/10 p-4">
               <p className="mb-3 text-sm font-medium">{t.volumePricing}</p>
-              <div className="grid grid-cols-3 gap-2">
-                {product.tiers.map((tier) => {
-                  const active = tier === activeTier;
+              <div className={`grid gap-2 ${tiers.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+                {tiers.map((tier) => {
+                  const active = tier.min === activeTier.min;
                   return (
                     <button
                       key={tier.min}
@@ -244,7 +275,7 @@ function ProductView({ product }) {
                         {t.tierFrom(tier.min, unit)}
                       </span>
                       <span className="block text-sm font-semibold tabular-nums">
-                        {formatPrice(base * (1 - tier.discount), lang)}
+                        <Price value={base * (1 - tier.discount)} />
                       </span>
                       {tier.discount > 0 && (
                         <span className={`block text-[11px] font-medium ${active ? 'text-emerald-300' : 'text-emerald-700'}`}>
@@ -256,17 +287,20 @@ function ProductView({ product }) {
                 })}
               </div>
             </div>
+            )}
 
             {/* Cantidad + total + añadir (escritorio y tablet) */}
             <div className="space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-4">
-                <QuantityStepper value={qty} onChange={setQty} min={product.minQty || 1} step={product.step || 1} unit={unit} />
+                <QuantityStepper value={qty} onChange={setQty} min={product.minQty || 1} max={stock.max} step={product.step || 1} unit={unit} />
                 <div className="text-right">
                   <p className="text-xs text-toro-gray-mid">
                     {t.lineTotal} · {t.exVat}
                   </p>
-                  <p className="font-display text-2xl font-extrabold tabular-nums">{formatPrice(totals.net, lang)}</p>
-                  {totals.discount > 0 && (
+                  <p className="font-display text-2xl font-extrabold tabular-nums">
+                    <Price value={totals.net} />
+                  </p>
+                  {ready && totals.discount > 0 && (
                     <p className="text-xs font-medium text-emerald-700">{t.youSave(formatPrice(totals.discount, lang))}</p>
                   )}
                 </div>
@@ -277,13 +311,13 @@ function ProductView({ product }) {
             {/* Descripción y especificaciones */}
             <div className="space-y-3 border-t border-toro-black/10 pt-7">
               <h2 className="font-display text-lg font-bold">{t.description}</h2>
-              <p className="text-sm leading-relaxed text-toro-black/80 text-pretty">{tr(product.description, lang)}</p>
+              <p className="text-sm leading-relaxed text-toro-black/80 whitespace-pre-line text-pretty">{tr(product.description, lang)}</p>
             </div>
             <div className="space-y-3">
               <h2 className="font-display text-lg font-bold">{t.specs}</h2>
               <dl className="divide-y divide-toro-black/10 rounded-xl border border-toro-black/10 text-sm">
-                {product.specs.map((s) => (
-                  <div key={tr(s.label, 'es')} className="grid grid-cols-2 gap-4 px-4 py-2.5">
+                {product.specs.map((s, i) => (
+                  <div key={i} className="grid grid-cols-2 gap-4 px-4 py-2.5">
                     <dt className="text-toro-gray-mid">{tr(s.label, lang)}</dt>
                     <dd className="font-medium">{tr(s.value, lang)}</dd>
                   </div>
@@ -312,7 +346,7 @@ function ProductView({ product }) {
               <ShopProductCard
                 key={p.id}
                 product={p}
-                categoryLabel={tr(SHOP_CATEGORIES.find((c) => c.id === p.category)?.label, lang)}
+                categoryLabel={tr(settings.categories.find((c) => c.id === p.category)?.label, lang)}
               />
             ))}
           </div>
@@ -326,7 +360,9 @@ function ProductView({ product }) {
             <p className="truncate text-xs text-toro-gray-mid">
               {qty} {unit} · {t.exVat}
             </p>
-            <p className="font-display text-xl font-extrabold tabular-nums">{formatPrice(totals.net, lang)}</p>
+            <p className="font-display text-xl font-extrabold tabular-nums">
+              <Price value={totals.net} />
+            </p>
           </div>
           {addBtn('flex-[1.3]')}
         </div>

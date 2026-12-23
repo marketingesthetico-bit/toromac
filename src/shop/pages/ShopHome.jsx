@@ -3,26 +3,28 @@ import { BadgeEuro, FileText, Headset, Search, Truck, X } from 'lucide-react';
 import Container from '../../components/ui/Container';
 import Eyebrow from '../../components/marketing/Eyebrow';
 import { useLang } from '../../hooks/useLang';
-import { SHOP_CATEGORIES, SHOP_PRODUCTS, fromPrice, tr } from '../catalog';
+import { useShop } from '../data';
+import { formatPrice, fromPrice, tr } from '../model';
 import { ShopProductCard, ShopSeo } from '../components';
 import { shopText } from '../text';
 
 export default function ShopHome() {
   const { lang } = useLang();
   const t = shopText(lang);
+  const { products, settings } = useShop();
   const [cat, setCat] = useState('');
   const [q, setQ] = useState('');
   const [sort, setSort] = useState('featured');
 
   const counts = useMemo(() => {
     const c = {};
-    for (const p of SHOP_PRODUCTS) c[p.category] = (c[p.category] || 0) + 1;
+    for (const p of products) c[p.category] = (c[p.category] || 0) + 1;
     return c;
-  }, []);
+  }, [products]);
 
   const list = useMemo(() => {
     const needle = q.trim().toLowerCase();
-    let items = SHOP_PRODUCTS.filter((p) => !cat || p.category === cat);
+    let items = products.filter((p) => !cat || p.category === cat);
     if (needle) {
       items = items.filter((p) =>
         `${tr(p.name, lang)} ${tr(p.short, lang)}`.toLowerCase().includes(needle)
@@ -34,10 +36,14 @@ export default function ShopHome() {
     if (sort === 'name') sorted.sort((a, b) => tr(a.name, lang).localeCompare(tr(b.name, lang), lang));
     if (sort === 'featured') sorted.sort((a, b) => Number(b.featured || 0) - Number(a.featured || 0));
     return sorted;
-  }, [cat, q, sort, lang]);
+  }, [products, cat, q, sort, lang]);
 
   const benefits = [
-    { icon: Truck, title: t.benefitShip, text: t.benefitShipText },
+    {
+      icon: Truck,
+      title: t.benefitShip,
+      text: settings.shipping.freeFrom == null ? '' : t.benefitShipText(formatPrice(settings.shipping.freeFrom, lang)),
+    },
     { icon: BadgeEuro, title: t.benefitVolume, text: t.benefitVolumeText },
     { icon: FileText, title: t.benefitInvoice, text: t.benefitInvoiceText },
     { icon: Headset, title: t.benefitSupport, text: t.benefitSupportText },
@@ -114,9 +120,9 @@ export default function ShopHome() {
             >
               <button type="button" role="tab" aria-selected={!cat} onClick={() => setCat('')} className={chip(!cat)}>
                 {t.all}
-                <span className={`text-xs tabular-nums ${!cat ? 'text-white/60' : 'text-toro-gray-mid'}`}>{SHOP_PRODUCTS.length}</span>
+                <span className={`text-xs tabular-nums ${!cat ? 'text-white/60' : 'text-toro-gray-mid'}`}>{products.length}</span>
               </button>
-              {SHOP_CATEGORIES.map((c) => (
+              {settings.categories.filter((c) => counts[c.id]).map((c) => (
                 <button
                   key={c.id}
                   type="button"
@@ -194,7 +200,7 @@ export default function ShopHome() {
                 <ShopProductCard
                   key={p.id}
                   product={p}
-                  categoryLabel={tr(SHOP_CATEGORIES.find((c) => c.id === p.category)?.label, lang)}
+                  categoryLabel={tr(settings.categories.find((c) => c.id === p.category)?.label, lang)}
                 />
               ))}
             </div>

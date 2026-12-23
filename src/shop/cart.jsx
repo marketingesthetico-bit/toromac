@@ -1,7 +1,9 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { getShopProductById, hasValidOptions, lineTotals, SHIPPING, VAT } from './catalog';
+import { useShop } from './data';
+import { calcTotals, hasValidOptions } from './model';
 
-// Carrito de la tienda (VISTA PREVIA): vive en el navegador, sin backend.
+// Carrito de la tienda (VISTA PREVIA): vive en el navegador; los
+// precios y el stock salen siempre de los datos vivos (data.jsx).
 // Se guarda en localStorage para sobrevivir a recargas. El estado inicial es
 // siempre vacío y se rellena tras montar, para que el primer render del cliente
 // coincida con el HTML prerenderizado (que se genera sin carrito).
@@ -16,6 +18,7 @@ const lineKey = (id, options) =>
     .join('&')}`;
 
 export function CartProvider({ children }) {
+  const { products, settings, ready, live } = useShop();
   const [lines, setLines] = useState([]);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [lastAdded, setLastAdded] = useState(null);
@@ -27,13 +30,7 @@ export function CartProvider({ children }) {
     try {
       const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || 'null');
       if (saved?.lines) {
-        // Descarta líneas de productos u opciones que ya no existen.
-        setLines(
-          saved.lines.filter((l) => {
-            const p = getShopProductById(l.id);
-            return p && hasValidOptions(p, l.options);
-          })
-        );
+        setLines(saved.lines);
         if (saved.shippingMethod) setShippingMethod(saved.shippingMethod);
       }
     } catch {
@@ -50,6 +47,18 @@ export function CartProvider({ children }) {
       // ignorar
     }
   }, [loaded, lines, shippingMethod]);
+
+  // Descarta líneas de productos u opciones que ya no existen en la tienda.
+  useEffect(() => {
+    if (!loaded || !live) return;
+    setLines((prev) => {
+      const valid = prev.filter((l) => {
+        const p = products.find((x) => x.id === l.id);
+        return p && hasValidOptions(p, l.options);
+      });
+      return valid.length === prev.length ? prev : valid;
+    });
+  }, [loaded, live, products]);
 
   const add = useCallback((id, options, qty) => {
     const key = lineKey(id, options);
@@ -70,39 +79,17 @@ export function CartProvider({ children }) {
   const clear = useCallback(() => setLines([]), []);
 
   const totals = useMemo(() => {
-    const detailed = lines
-      .map((l) => {
-        const product = getShopProductById(l.id);
-        return product ? { ...l, product, ...lineTotals(product, l.options, l.qty) } : null;
-      })
-      .filter(Boolean);
-    const gross = detailed.reduce((s, l) => s + l.gross, 0);
-    const discount = detailed.reduce((s, l) => s + l.discount, 0);
-    const subtotal = gross - discount;
-    const method = SHIPPING.methods.find((m) => m.id === shippingMethod) || SHIPPING.methods[0];
-    const freeStandard = subtotal >= SHIPPING.freeFrom;
-    const shipping = detailed.length === 0 ? 0 : method.id === 'standard' && freeStandard ? 0 : method.price;
-    const taxBase = subtotal + shipping;
-    const vat = taxBase * VAT;
-    return {
-      lines: detailed,
-      count: detailed.reduce((s, l) => s + (l.product.unit.es === 'm' ? 1 : l.qty), 0),
-      gross,
-      discount,
-      subtotal,
-      shipping,
-      method,
-      freeStandard,
-      toFree: Math.max(0, SHIPPING.freeFrom - subtotal),
-      vat,
-      total: taxBase + vat,
-    };
-  }, [lines, shippingMethod]);
+    const items = lines
+      .map((l) => ({ ...l, product: products.find((p) => p.id === l.id) }))
+      .filter((l) => l.product && hasValidOptions(l.product, l.options));
+    return calcTotals(items, settings, shippingMethod);
+  }, [lines, products, settings, shippingMethod]);
 
   const value = useMemo(
     () => ({
       lines,
       totals,
+      ready: loaded && ready,
       add,
       setQty,
       remove,
@@ -114,7 +101,7 @@ export function CartProvider({ children }) {
       shippingMethod,
       setShippingMethod,
     }),
-    [lines, totals, add, setQty, remove, clear, drawerOpen, lastAdded, shippingMethod]
+    [lines, totals, loaded, ready, add, setQty, remove, clear, drawerOpen, lastAdded, shippingMethod]
   );
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;

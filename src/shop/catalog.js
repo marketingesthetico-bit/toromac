@@ -1,5 +1,8 @@
-// Catálogo de la tienda de consumibles (VISTA PREVIA).
+// Catálogo INICIAL de la tienda de consumibles (VISTA PREVIA).
 // PRECIOS DE EJEMPLO, sin IVA. No son precios reales de Toromac.
+//
+// Solo se usa para rellenar la base de datos la primera vez y como respaldo si
+// la API no responde. Los datos vivos se editan en /admin (server/shop/).
 //
 // Modelo:
 // - Cada entrada es una referencia vendible (SKU) con su ficha.
@@ -38,8 +41,10 @@ const BRAND = 'Marobera';
 const UNIT = { es: 'ud.', en: 'pc' };
 const METRE = { es: 'm', en: 'm' };
 
-const IN_STOCK = { es: 'En stock · envío en 24/48 h', en: 'In stock · ships in 24/48 h' };
-const ON_REQUEST = { es: 'Bajo pedido · envío en 5-7 días', en: 'Made to order · ships in 5-7 days' };
+// Disponibilidad: 'always' (siempre disponible), 'request' (bajo pedido) o
+// 'track' (se controlan unidades desde el panel).
+const IN_STOCK = 'always';
+const ON_REQUEST = 'request';
 
 function bucket({ line, cap, price, image, gallery, stock = IN_STOCK, featured = false }) {
   const natural = line === 'natural';
@@ -82,7 +87,7 @@ function bucket({ line, cap, price, image, gallery, stock = IN_STOCK, featured =
     tiers: BUCKET_TIERS,
     minQty: 1,
     step: 1,
-    stock,
+    availability: stock,
     specs: [
       { label: { es: 'Marca', en: 'Brand' }, value: BRAND },
       { label: { es: 'Capacidad', en: 'Capacity' }, value: `${cap} L` },
@@ -181,10 +186,10 @@ export const SHOP_PRODUCTS = [
       tiers: CHAIN_TIERS,
       minQty: 1,
       step: 1,
-      stock: IN_STOCK,
+      availability: IN_STOCK,
       options: [
         {
-          id: 'bucketSize',
+          id: 'bucket-size',
           label: { es: 'Tipo de cangilón', en: 'Bucket type' },
           values: [
             { id: '2l', label: { es: 'Para cangilón de 2L', en: 'For 2L bucket' } },
@@ -236,7 +241,7 @@ export const SHOP_PRODUCTS = [
     tiers: GUIDE_TIERS,
     minQty: 1,
     step: 1,
-    stock: IN_STOCK,
+    availability: IN_STOCK,
     options: [
       {
         id: 'length',
@@ -264,89 +269,24 @@ export const SHOP_PRODUCTS = [
   },
 ];
 
-export const SHIPPING = {
-  freeFrom: 250, // base imponible a partir de la que el envío estándar es gratis
-  methods: [
-    { id: 'standard', label: { es: 'Estándar 24/48 h', en: 'Standard 24/48 h' }, price: 14.9 },
-    { id: 'express', label: { es: 'Urgente 24 h', en: 'Express 24 h' }, price: 29.9 },
-  ],
+// Configuración inicial de la tienda. Después se edita en /admin.
+export const DEFAULT_SETTINGS = {
+  ordersEnabled: false, // interruptor general: con false el checkout está bloqueado
+  payments: { card: false, transfer: true, terms: false },
+  transferInfo: { es: '', en: '' }, // datos bancarios que recibe el cliente
+  vat: 0.21,
+  shipping: {
+    freeFrom: 250, // base imponible a partir de la que el envío estándar es gratis
+    methods: [
+      { id: 'standard', label: { es: 'Estándar 24/48 h', en: 'Standard 24/48 h' }, price: 14.9, freeEligible: true },
+      { id: 'express', label: { es: 'Urgente 24 h', en: 'Express 24 h' }, price: 29.9, freeEligible: false },
+    ],
+  },
+  stockTexts: {
+    in: { es: 'En stock · envío en 24/48 h', en: 'In stock · ships in 24/48 h' },
+    request: { es: 'Bajo pedido · envío en 5-7 días', en: 'Made to order · ships in 5-7 days' },
+    out: { es: 'Agotado', en: 'Out of stock' },
+  },
+  categories: SHOP_CATEGORIES,
+  notifyEmail: '', // vacío: se usa CONTACT_EMAIL
 };
-
-export const VAT = 0.21;
-
-// ── Helpers ──────────────────────────────────────────────────────────────
-
-export function tr(value, lang) {
-  if (value == null) return '';
-  if (typeof value === 'string' || typeof value === 'number') return String(value);
-  return value[lang] ?? value.es ?? '';
-}
-
-export function getShopProduct(slug, lang) {
-  return SHOP_PRODUCTS.find((p) => p.slug[lang] === slug || p.slug.es === slug || p.id === slug) || null;
-}
-
-export function getShopProductById(id) {
-  return SHOP_PRODUCTS.find((p) => p.id === id) || null;
-}
-
-export function getFamily(product) {
-  if (!product?.family) return [];
-  return SHOP_PRODUCTS.filter((p) => p.family === product.family);
-}
-
-export function defaultOptions(product) {
-  const out = {};
-  for (const o of product.options || []) out[o.id] = o.values[0].id;
-  return out;
-}
-
-// ¿Las opciones guardadas siguen existiendo en la ficha? (carritos antiguos)
-export function hasValidOptions(product, options = {}) {
-  return (product.options || []).every((o) => o.values.some((v) => v.id === options[o.id]));
-}
-
-// Precio unitario antes de descuento, según opciones elegidas.
-export function unitPrice(product, options = {}) {
-  let price = product.price;
-  for (const o of product.options || []) {
-    const v = o.values.find((x) => x.id === options[o.id]);
-    if (v?.price != null) price = v.price;
-  }
-  return price;
-}
-
-export function tierFor(product, qty) {
-  const tiers = product.tiers || [{ min: 1, discount: 0 }];
-  return [...tiers].reverse().find((t) => qty >= t.min) || tiers[0];
-}
-
-export function fromPrice(product) {
-  const prices = (product.options || []).flatMap((o) => o.values.map((v) => v.price).filter((p) => p != null));
-  return prices.length ? Math.min(...prices) : product.price;
-}
-
-export function lineTotals(product, options, qty) {
-  const unit = unitPrice(product, options);
-  const tier = tierFor(product, qty);
-  const gross = unit * qty;
-  const discount = gross * tier.discount;
-  return { unit, tier, gross, discount, net: gross - discount, unitNet: unit * (1 - tier.discount) };
-}
-
-export function formatPrice(value, lang) {
-  return new Intl.NumberFormat(lang === 'en' ? 'en-IE' : 'es-ES', {
-    style: 'currency',
-    currency: 'EUR',
-  }).format(value);
-}
-
-export function optionsLabel(product, options, lang) {
-  return (product.options || [])
-    .map((o) => {
-      const v = o.values.find((x) => x.id === options?.[o.id]);
-      return v ? `${tr(o.label, lang)}: ${tr(v.label, lang)}` : null;
-    })
-    .filter(Boolean)
-    .join(' · ');
-}

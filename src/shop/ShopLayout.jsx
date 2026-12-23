@@ -4,6 +4,7 @@ import Container from '../components/ui/Container';
 import { useLang } from '../hooks/useLang';
 import { CartProvider, useCart } from './cart';
 import { CartDrawer } from './components';
+import { ShopDataProvider, useShop } from './data';
 import { shopPath } from './paths';
 import { shopText } from './text';
 
@@ -11,17 +12,20 @@ import { shopText } from './text';
 // propia de la tienda (sticky bajo el header de la web) y cajón del carrito.
 export default function ShopLayout() {
   return (
-    <CartProvider>
-      <PreviewBanner />
-      <ShopBar />
-      <Outlet />
-      <CartDrawer />
-    </CartProvider>
+    <ShopDataProvider>
+      <CartProvider>
+        <PreviewBanner />
+        <ShopBar />
+        <Outlet />
+        <CartDrawer />
+      </CartProvider>
+    </ShopDataProvider>
   );
 }
 
 function PreviewBanner() {
   const { lang } = useLang();
+  const { settings } = useShop();
   const t = shopText(lang);
   return (
     <div className="bg-amber-50 border-b border-amber-200 text-amber-900">
@@ -29,8 +33,12 @@ function PreviewBanner() {
         <Eye className="h-3.5 w-3.5 shrink-0" aria-hidden />
         <span>
           <strong className="font-semibold">{t.previewTag}</strong>
-          <span className="mx-1.5 opacity-50">·</span>
-          {t.previewNote}
+          {!settings.ordersEnabled && (
+            <>
+              <span className="mx-1.5 opacity-50">·</span>
+              {t.previewNote}
+            </>
+          )}
         </span>
       </Container>
     </div>

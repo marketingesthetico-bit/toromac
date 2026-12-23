@@ -5,9 +5,13 @@ import PageSeo from '../components/seo/PageSeo';
 import BrandTag from '../components/ui/BrandTag';
 import { useLang } from '../hooks/useLang';
 import { useCart } from './cart';
-import { fromPrice, formatPrice, optionsLabel, defaultOptions, SHIPPING, tr } from './catalog';
+import { useShop } from './data';
+import { defaultOptions, formatPrice, fromPrice, optionsLabel, stockState, tr } from './model';
 import { shopPath } from './paths';
 import { shopText } from './text';
+
+// Las fotos .jpg antiguas llenan el marco; el resto se ve completa.
+const imageFit = (src = '') => (src.endsWith('.jpg') ? 'object-cover' : 'object-contain');
 
 // SEO de todas las páginas de la tienda: SIEMPRE noindex mientras sea vista previa.
 export function ShopSeo({ title, description }) {
@@ -22,12 +26,30 @@ export function ShopSeo({ title, description }) {
   );
 }
 
-export function QuantityStepper({ value, onChange, min = 1, step = 1, unit, size = 'md', label }) {
+// Precio que espera a los datos vivos: nunca se enseña uno que pueda haber cambiado.
+export function Price({ value, className = '' }) {
+  const { lang } = useLang();
+  const { ready } = useShop();
+  if (ready) return <span className={className}>{formatPrice(value, lang)}</span>;
+  return (
+    <span className={className} aria-hidden>
+      <span className="inline-block h-[0.8em] w-[3.6em] animate-pulse rounded bg-toro-black/10 align-baseline" />
+    </span>
+  );
+}
+
+export function QuantityStepper({ value, onChange, min = 1, max = null, step = 1, unit, size = 'md', label }) {
   const { lang } = useLang();
   const t = shopText(lang);
   const h = size === 'sm' ? 'h-9' : 'h-11';
   const w = size === 'sm' ? 'w-9' : 'w-11';
-  const set = (n) => onChange(Math.max(min, Number.isFinite(n) ? n : min));
+  // Siempre min, min + step, min + 2·step… sin pasar del stock disponible.
+  const set = (n) => {
+    const top = max == null ? Infinity : max;
+    const wanted = Math.min(top, Math.max(min, Number.isFinite(n) ? n : min));
+    const up = min + Math.ceil((wanted - min) / step) * step;
+    onChange(Math.max(min, up <= top ? up : up - step));
+  };
   return (
     <div className={`inline-flex items-stretch rounded-lg border border-toro-black/15 bg-white ${h}`}>
       <button
@@ -45,6 +67,7 @@ export function QuantityStepper({ value, onChange, min = 1, step = 1, unit, size
           type="number"
           inputMode="numeric"
           min={min}
+          max={max ?? undefined}
           step={step}
           value={value}
           onChange={(e) => set(parseInt(e.target.value, 10))}
@@ -55,8 +78,9 @@ export function QuantityStepper({ value, onChange, min = 1, step = 1, unit, size
       <button
         type="button"
         onClick={() => set(value + step)}
+        disabled={max != null && value + step > max}
         aria-label={t.increase}
-        className={`${w} grid place-items-center text-toro-black/70 hover:text-toro-black transition-colors`}
+        className={`${w} grid place-items-center text-toro-black/70 hover:text-toro-black disabled:opacity-30 transition-colors`}
       >
         <Plus className="h-4 w-4" aria-hidden />
       </button>
@@ -64,13 +88,16 @@ export function QuantityStepper({ value, onChange, min = 1, step = 1, unit, size
   );
 }
 
-export function StockDot({ product }) {
+export function StockDot({ product, options }) {
   const { lang } = useLang();
-  const inStock = product.stock.es.startsWith('En stock');
+  const { settings, ready } = useShop();
+  const { state } = stockState(product, options);
+  const dot = { in: 'bg-emerald-500', request: 'bg-amber-500', out: 'bg-red-500' }[state];
+  if (!ready) return <span aria-hidden className="block h-4 w-40 animate-pulse rounded bg-toro-black/[0.06]" />;
   return (
     <span className="inline-flex items-center gap-1.5 text-xs text-toro-gray-mid">
-      <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${inStock ? 'bg-emerald-500' : 'bg-amber-500'}`} />
-      {tr(product.stock, lang)}
+      <span aria-hidden className={`h-1.5 w-1.5 rounded-full ${dot}`} />
+      {tr(settings.stockTexts[state], lang)}
     </span>
   );
 }
@@ -79,11 +106,15 @@ export function ShopProductCard({ product, categoryLabel }) {
   const { lang } = useLang();
   const t = shopText(lang);
   const { add } = useCart();
+  const { ready } = useShop();
   const [justAdded, setJustAdded] = useState(false);
   const href = shopPath.product(lang, product.slug[lang]);
   const name = tr(product.name, lang);
   // Opciones sin precio propio (tipo de cangilón en cadenas): hay que elegir en la ficha.
-  const mustChoose = (product.options || []).some((o) => o.values.every((v) => v.price == null));
+  // Agotado o con stock por variante: también se resuelve en la ficha.
+  const single = stockState(product, defaultOptions(product));
+  const mustChoose =
+    (product.options || []).some((o) => o.values.length > 1 && o.values.every((v) => v.price == null)) || single.state === 'out';
   const hasOptions = (product.options || []).some((o) => o.values.some((v) => v.price != null));
 
   useEffect(() => {
@@ -101,12 +132,10 @@ export function ShopProductCard({ product, categoryLabel }) {
           loading="lazy"
           width="600"
           height="600"
-          className={`h-full w-full transition-transform duration-500 ease-out-soft group-hover:scale-[1.04] ${
-            product.images[0].endsWith('.webp') ? 'object-contain' : 'object-cover'
-          }`}
+          className={`h-full w-full transition-transform duration-500 ease-out-soft group-hover:scale-[1.04] ${imageFit(product.images[0])}`}
         />
         <span aria-hidden className="absolute inset-y-0 left-0 w-[3px] bg-toro-blue scale-y-0 origin-bottom transition-transform duration-300 ease-out-soft group-hover:scale-y-100" />
-        {product.variantLabel && (
+        {tr(product.variantLabel, lang) && (
           <span className="absolute left-3 top-3 rounded-full bg-white/90 px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-wider text-toro-black backdrop-blur">
             {tr(product.variantLabel, lang)}
           </span>
@@ -128,7 +157,7 @@ export function ShopProductCard({ product, categoryLabel }) {
           <div className="leading-tight">
             {hasOptions && <span className="block text-[11px] text-toro-gray-mid">{t.from}</span>}
             <span className="font-display text-xl font-extrabold tabular-nums text-toro-black">
-              {formatPrice(fromPrice(product), lang)}
+              <Price value={fromPrice(product)} />
             </span>
             <span className="ml-1 text-xs text-toro-gray-mid">
               {t.perUnit(tr(product.unit, lang))} · {t.exVat}
@@ -145,6 +174,7 @@ export function ShopProductCard({ product, categoryLabel }) {
           ) : (
             <button
               type="button"
+              disabled={!ready}
               onClick={() => {
                 add(product.id, defaultOptions(product), product.minQty || 1);
                 setJustAdded(true);
@@ -167,7 +197,10 @@ export function ShopProductCard({ product, categoryLabel }) {
 export function FreeShippingBar({ totals }) {
   const { lang } = useLang();
   const t = shopText(lang);
-  const pct = Math.min(100, (totals.subtotal / SHIPPING.freeFrom) * 100);
+  const { settings } = useShop();
+  const { freeFrom, methods } = settings.shipping;
+  if (freeFrom == null || !methods.some((m) => m.freeEligible)) return null;
+  const pct = freeFrom === 0 ? 100 : Math.min(100, (totals.subtotal / freeFrom) * 100);
   return (
     <div className="space-y-2">
       <p className="flex items-center gap-2 text-xs text-toro-black/80">
@@ -190,6 +223,8 @@ export function CartLine({ line, compact = false }) {
   const { setQty, remove } = useCart();
   const p = line.product;
   const opts = optionsLabel(p, line.options, lang);
+  const stock = stockState(p, line.options);
+  const short = stock.max != null && line.qty > stock.max;
   return (
     <li className="flex gap-3 sm:gap-4 py-4">
       <Link
@@ -202,7 +237,7 @@ export function CartLine({ line, compact = false }) {
           width="96"
           height="96"
           loading="lazy"
-          className={`h-full w-full ${p.images[0].endsWith('.webp') ? 'object-contain' : 'object-cover'}`}
+          className={`h-full w-full ${imageFit(p.images[0])}`}
         />
       </Link>
       <div className="flex min-w-0 flex-1 flex-col gap-1">
@@ -222,11 +257,13 @@ export function CartLine({ line, compact = false }) {
             </span>
           )}
         </p>
+        {short && <p className="text-xs font-medium text-red-600">{t.onlyLeft(stock.max, tr(p.unit, lang))}</p>}
         <div className="mt-1 flex items-center justify-between gap-3">
           <QuantityStepper
             size="sm"
             value={line.qty}
             min={p.minQty || 1}
+            max={stock.max}
             step={p.step || 1}
             unit={compact ? undefined : tr(p.unit, lang)}
             onChange={(q) => setQty(line.key, q)}
@@ -264,7 +301,7 @@ export function SummaryRows({ totals }) {
         totals.shipping === 0 && totals.lines.length ? t.shippingFree : formatPrice(totals.shipping, lang),
         'text-toro-black/80'
       )}
-      {row(t.vat, formatPrice(totals.vat, lang), 'text-toro-black/80')}
+      {row(t.vat(totals.vatRate), formatPrice(totals.vat, lang), 'text-toro-black/80')}
       <div className="flex items-baseline justify-between gap-4 border-t border-toro-black/10 pt-3">
         <dt className="font-semibold">{t.total}</dt>
         <dd className="font-display text-2xl font-extrabold tabular-nums">{formatPrice(totals.total, lang)}</dd>
@@ -308,8 +345,8 @@ export function CartDrawer() {
         role="dialog"
         aria-modal="true"
         aria-label={t.cartTitle}
-        className={`absolute right-0 top-0 flex h-full w-full max-w-md flex-col bg-white shadow-2xl outline-none transition-transform duration-300 ease-out-soft ${
-          drawerOpen ? 'translate-x-0' : 'translate-x-full'
+        className={`absolute right-0 top-0 flex h-full w-full max-w-md flex-col bg-white outline-none transition-transform duration-300 ease-out-soft ${
+          drawerOpen ? 'translate-x-0 shadow-2xl' : 'translate-x-full'
         }`}
       >
         <div className="flex items-center justify-between border-b border-toro-black/10 px-5 py-4">
@@ -374,13 +411,14 @@ export function CartDrawer() {
 export function ShippingChoice() {
   const { lang } = useLang();
   const t = shopText(lang);
-  const { shippingMethod, setShippingMethod, totals } = useCart();
+  const { settings } = useShop();
+  const { setShippingMethod, totals } = useCart();
   return (
     <fieldset className="space-y-2">
       <legend className="mb-2 text-sm font-medium">{t.shippingMethod}</legend>
-      {SHIPPING.methods.map((m) => {
-        const free = m.id === 'standard' && totals.freeStandard;
-        const active = shippingMethod === m.id;
+      {settings.shipping.methods.map((m) => {
+        const free = m.freeEligible && totals.freeStandard;
+        const active = totals.method.id === m.id;
         return (
           <label
             key={m.id}
