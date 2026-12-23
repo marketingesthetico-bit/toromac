@@ -237,7 +237,7 @@ Los datos de cada producto se almacenan en `src/data/products/` como archivos JS
 
 ---
 
-Campos opcionales de imagen: `gallery` (`[{ src, alt: { es, en } }]`) añade miniaturas a la ficha, e `imageWide` (4:3) sustituye en la ficha a la portada cuadrada cuando la máquina llega al borde de la foto. Las tarjetas usan siempre `image` (cuadrada).
+Campos opcionales de imagen: `gallery` (`[{ src, thumb, alt: { es, en } }]`, foto 1600×1200 y miniatura 224×168 `-mini.webp`) añade miniaturas a la ficha, e `imageWide` (4:3) sustituye en la ficha a la portada cuadrada cuando la máquina llega al borde de la foto. Las tarjetas usan siempre `image` (cuadrada).
 
 ## 8. Sistema de artículos / blog
 

@@ -6,7 +6,8 @@ const fit = (photo) => (photo.studio ? 'object-contain' : 'object-cover');
 
 /**
  * Imagen principal de la ficha. Si el producto tiene `gallery`
- * ([{ src, alt: { es, en } }]) añade miniaturas para cambiar de foto.
+ * ([{ src, thumb, alt: { es, en } }]) añade miniaturas para cambiar de foto;
+ * `thumb` (224x168) evita descargar las fotos grandes hasta que se abren.
  * `imageWide` (4:3) sustituye aquí a la portada cuadrada cuando la máquina
  * llega al borde de la foto y al encajarla se vería cortada.
  */
@@ -16,7 +17,7 @@ export default function ProductGallery({ product, alt, lang }) {
     product.imageWide
       ? { src: product.imageWide, alt }
       : { src: product.image, alt, studio: product.image.endsWith('.webp') },
-    ...(product.gallery || []).map((g) => ({ src: g.src, alt: g.alt?.[lang] || g.alt?.es || alt })),
+    ...(product.gallery || []).map((g) => ({ src: g.src, thumb: g.thumb, alt: g.alt?.[lang] || g.alt?.es || alt })),
   ];
   const current = photos[active] || photos[0];
 
@@ -45,7 +46,7 @@ export default function ProductGallery({ product, alt, lang }) {
                 }`}
               >
                 <img
-                  src={photo.src}
+                  src={photo.thumb || photo.src}
                   alt=""
                   width="112"
                   height="84"

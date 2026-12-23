@@ -1426,7 +1426,10 @@
     "image": "/images/products/tamizadora-centrifuga-tc400.webp",
     "imageAlt": { "es": "Tamizadora centrífuga TC400 de acero inoxidable con motor, tolva de descarga y puerta de inspección", "en": "TC400 stainless steel centrifugal sifter with motor, discharge hopper and inspection door" },
     "gallery": [
-      { "src": "/images/products/tamizadora-centrifuga-tc400-planta.webp", "alt": { "es": "Tamizadora centrífuga TC400 instalada sobre bancada en una planta de ingredientes alimentarios", "en": "TC400 centrifugal sifter installed on a support frame in a food ingredients plant" } }
+      { "src": "/images/products/tamizadora-centrifuga-tc400-superior.webp", "thumb": "/images/products/tamizadora-centrifuga-tc400-superior-mini.webp", "alt": { "es": "Vista superior de la tamizadora centrífuga TC400: puerta de inspección cerrada, boca de entrada cuadrada y motor", "en": "Top view of the TC400 centrifugal sifter: closed inspection door, square inlet and motor" } },
+      { "src": "/images/products/tamizadora-centrifuga-tc400-frontal.webp", "thumb": "/images/products/tamizadora-centrifuga-tc400-frontal-mini.webp", "alt": { "es": "Tamizadora centrífuga TC400 con la puerta de inspección abierta, tapa frontal con pomos y las dos salidas inferiores", "en": "TC400 centrifugal sifter with the inspection door open, front cover with hand knobs and the two bottom outlets" } },
+      { "src": "/images/products/tamizadora-centrifuga-tc400-interior.webp", "thumb": "/images/products/tamizadora-centrifuga-tc400-interior-mini.webp", "alt": { "es": "Interior de la tamizadora centrífuga TC400 con el cilindro de malla de acero inoxidable", "en": "Inside the TC400 centrifugal sifter with the stainless steel mesh cylinder" } },
+      { "src": "/images/products/tamizadora-centrifuga-tc400-planta.webp", "thumb": "/images/products/tamizadora-centrifuga-tc400-planta-mini.webp", "alt": { "es": "Tamizadora centrífuga TC400 instalada sobre bancada en una planta de ingredientes alimentarios", "en": "TC400 centrifugal sifter installed on a support frame in a food ingredients plant" } }
     ],
     "seo": {
       "es": { "title": "Tamizadora Centrífuga TC400 Industrial | Toromac", "description": "Tamiz centrífugo TC400 compacto para tamizado de seguridad de polvos y granulados. Hasta 2 t/h, diámetro 400 mm, AISI 304L." },
@@ -1602,7 +1605,10 @@
     "imageWide": "/images/products/tamizadora-centrifuga-tc1000-ficha.webp",
     "imageAlt": { "es": "Tamizadora centrífuga industrial TC1000 con la puerta de inspección abierta y el tamiz de malla a la vista", "en": "TC1000 industrial centrifugal sifter with the inspection door open and the mesh screen visible" },
     "gallery": [
-      { "src": "/images/products/tamizadora-centrifuga-tc1000-planta.webp", "alt": { "es": "Tamizadora centrífuga TC1000 instalada sobre bancada en una planta de procesado de harinas", "en": "TC1000 centrifugal sifter installed on a support frame in a flour processing plant" } }
+      { "src": "/images/products/tamizadora-centrifuga-tc1000-interior.webp", "thumb": "/images/products/tamizadora-centrifuga-tc1000-interior-mini.webp", "alt": { "es": "Interior de la tamizadora centrífuga TC1000 visto desde el lateral, con la puerta de inspección abierta", "en": "Inside the TC1000 centrifugal sifter seen from the side, with the inspection door open" } },
+      { "src": "/images/products/tamizadora-centrifuga-tc1000-malla.webp", "thumb": "/images/products/tamizadora-centrifuga-tc1000-malla-mini.webp", "alt": { "es": "Detalle de la malla tamizadora de la TC1000 y su anillo central de refuerzo", "en": "Detail of the TC1000 sieve mesh and its central reinforcing ring" } },
+      { "src": "/images/products/tamizadora-centrifuga-tc1000-entrada.webp", "thumb": "/images/products/tamizadora-centrifuga-tc1000-entrada-mini.webp", "alt": { "es": "Boca de entrada de producto de la tamizadora centrífuga TC1000 con brida atornillable", "en": "Product inlet of the TC1000 centrifugal sifter with bolt-on flange" } },
+      { "src": "/images/products/tamizadora-centrifuga-tc1000-planta.webp", "thumb": "/images/products/tamizadora-centrifuga-tc1000-planta-mini.webp", "alt": { "es": "Tamizadora centrífuga TC1000 instalada sobre bancada en una planta de procesado de harinas", "en": "TC1000 centrifugal sifter installed on a support frame in a flour processing plant" } }
     ],
     "seo": {
       "es": { "title": "Tamizadora industrial centrífuga TC1000 – 12 t/h | Toromac", "description": "Tamiz centrífugo industrial TC1000 hasta 12 t/h, diámetro 1.000 mm. Acero inoxidable. Para alimentación, farma y química con opciones ATEX." },
