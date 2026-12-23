@@ -150,7 +150,7 @@ export default function ShopCheckout() {
                         <span className="min-w-0 flex-1 text-sm leading-snug">
                           <span className="line-clamp-2 font-medium">{tr(l.product.name, lang)}</span>
                           <span className="block text-xs text-toro-gray-mid">
-                            {l.qty} {tr(l.product.unit, lang)}
+                            {l.product.brand} · {l.qty} {tr(l.product.unit, lang)}
                             {optionsLabel(l.product, l.options, lang) && ` · ${optionsLabel(l.product, l.options, lang)}`}
                           </span>
                         </span>

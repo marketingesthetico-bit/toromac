@@ -61,7 +61,7 @@
     "stats": {
       "items": [
         { "value": "40+", "label": "years building equipment" },
-        { "value": "26", "label": "products in catalog" },
+        { "value": "29", "label": "products in catalog" },
         { "value": "4", "label": "specialised industries" },
         { "value": "304L / 316L", "label": "sanitary finishes" }
       ]
@@ -92,7 +92,7 @@
     "products": {
       "eyebrow": "03 / Equipment",
       "headline": "Selected catalog.",
-      "lead": "Six products that represent our three lines: elevation & transport, CALYON spare buckets, and process equipment.",
+      "lead": "Six products that represent our three lines: elevation & transport, Marobera spare parts, and process equipment.",
       "viewAll": "See full catalog"
     },
     "clients": {
@@ -116,10 +116,10 @@
   "catalog": {
     "seo": {
       "title": "Product catalog · Toromac · Industrial machinery",
-      "description": "Toromac catalog: bucket elevators, belt conveyors, centrifugal sifters, process equipment and CALYON buckets for food, pharma and chemical plants."
+      "description": "Toromac catalog: bucket elevators, belt conveyors, centrifugal sifters and Marobera spare parts (buckets, chains and guides) for elevators."
     },
     "eyebrow": "Toromac · Catalog",
-    "headline": "26 units for industries that don't tolerate errors.",
+    "headline": "29 machines and spare parts for industries that don't tolerate errors.",
     "lead": "Filter by category to find the right unit. Each product page includes technical specs, materials and hygienic options. For custom configuration, request a technical proposal.",
     "filterLabel": "Filter by category",
     "allCategories": "All",

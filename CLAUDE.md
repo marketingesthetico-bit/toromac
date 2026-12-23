@@ -113,7 +113,7 @@ Igual al de https://marobera.com/en/ — al cambiar idioma, navega a la URL equi
 | Página | Ruta | Descripción |
 |---|---|---|
 | Inicio | `/` | Hero, stats, productos destacados, sectores, logos clientes, CTA, preview blog |
-| Productos | `/productos/` | Catálogo filtrable por categoría + 26 fichas individuales |
+| Productos | `/productos/` | Catálogo filtrable por categoría + 29 fichas individuales |
 | Compañía | `/compania/` | Historia, equipo, sectores, clientes, filosofía |
 | Novedades | `/novedades/` | Blog SEO — listado + artículo individual |
 | Contacto | `/contacto/` | Formulario simple + datos de contacto |
@@ -160,6 +160,10 @@ Los datos de cada producto se almacenan en `src/data/products/` como archivos JS
 13. Cangilón CALYON X Metal-Detectable 5L
 14. Cangilón CALYON X Metal-Detectable 7L
 15. Cangilón CALYON X Metal-Detectable 10L
+
+> **Marca Marobera:** todos los recambios (8 cangilones + 2 cadenas + 1 perfil guía) llevan `"brand": "Marobera"` en `products.json`. Ese campo muestra la etiqueta "Marca Marobera" (`BrandTag.jsx`) y fija la marca en el schema `Product`. Su SEO se orienta a búsquedas de recambio: cangilones Marobera, cadena para elevador Marobera, recambios Marobera. No escribir la errata "marovera" en la web: Google ya la corrige. `related` (ids) controla los productos relacionados de la ficha.
+>
+> Fichas añadidas en dic-2026: `cadena-elevador-marobera-10b-inox`, `cadena-elevador-marobera-10b-acero-carbono`, `perfil-guia-cadena-elevador-marobera`.
 
 #### Equipos de procesado (6 productos)
 16. Tamizadora Centrífuga TC400
@@ -401,6 +405,8 @@ Estas keywords deben aparecer en title, H1, meta description y de forma natural 
 | tornillo sin fin elevador | `/productos/elevador-sinfin/` |
 | elevador tipo z / elevador z | `/productos/elevador-cangilones-tipo-z/` |
 | tamizadora industrial / tamiz centrífugo | `/productos/tamizadora-centrifuga-tc1000/` |
+| cangilones marobera / recambios marobera | fichas `/productos/cangilon-calyon-*` |
+| cadena para elevador marobera | `/productos/cadena-elevador-marobera-10b-inox/` y `-acero-carbono/` |
 | soporte big bag | `/productos/soporte-big-bags/` |
 | banda elevadora de cangilones | `/productos/elevador-banda-tipo-z/` |
 

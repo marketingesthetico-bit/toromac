@@ -61,7 +61,7 @@
     "stats": {
       "items": [
         { "value": "40+", "label": "años fabricando equipos" },
-        { "value": "26", "label": "referencias en catálogo" },
+        { "value": "29", "label": "referencias en catálogo" },
         { "value": "4", "label": "sectores especializados" },
         { "value": "304L / 316L", "label": "acabados sanitarios" }
       ]
@@ -92,7 +92,7 @@
     "products": {
       "eyebrow": "03 / Equipos",
       "headline": "Catálogo seleccionado.",
-      "lead": "Seis equipos representativos de nuestras tres líneas de producto: elevación y transporte, recambios CALYON y procesado.",
+      "lead": "Seis equipos representativos de nuestras tres líneas de producto: elevación y transporte, recambios Marobera y procesado.",
       "viewAll": "Ver catálogo completo"
     },
     "clients": {
@@ -116,10 +116,10 @@
   "catalog": {
     "seo": {
       "title": "Catálogo de productos · Toromac · Maquinaria industrial",
-      "description": "Catálogo Toromac: elevadores de cangilones, cintas transportadoras, tamizadoras, equipos de procesado y cangilones CALYON para alimentación, farma y química."
+      "description": "Catálogo Toromac: elevadores de cangilones, cintas transportadoras, tamizadoras y recambios Marobera (cangilones, cadenas y guías) para elevadores."
     },
     "eyebrow": "Toromac · Catálogo",
-    "headline": "26 equipos para industrias que no toleran errores.",
+    "headline": "29 equipos y recambios para industrias que no toleran errores.",
     "lead": "Filtre por categoría para encontrar el equipo. Cada ficha incluye especificaciones técnicas, materiales y opciones higiénicas. Para configuración a medida, solicite presupuesto técnico.",
     "filterLabel": "Filtrar por categoría",
     "allCategories": "Todos",

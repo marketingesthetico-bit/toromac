@@ -7,7 +7,8 @@
 //   materiales de una cadena); la ficha muestra un selector para saltar entre ellas.
 // - `options` son elecciones dentro de la misma referencia. Un valor con
 //   `price` sustituye al precio base (p. ej. longitud del perfil guía); sin
-//   `price` es solo una especificación del pedido (p. ej. paso entre bulones).
+//   `price` es solo una especificación del pedido (p. ej. para qué cangilón es la cadena).
+// - `brand`: marca que se muestra en la etiqueta destacada.
 // - `tiers`: descuento por cantidad, aplicado a toda la línea.
 
 const BUCKET_TIERS = [
@@ -32,6 +33,8 @@ export const SHOP_CATEGORIES = [
   { id: 'guias', label: { es: 'Perfiles guía', en: 'Guide profiles' } },
 ];
 
+const BRAND = 'Marobera';
+
 const UNIT = { es: 'ud.', en: 'pc' };
 const METRE = { es: 'm', en: 'm' };
 
@@ -47,30 +50,31 @@ function bucket({ line, cap, price, image, gallery, stock = IN_STOCK, featured =
       es: natural ? `cangilon-calyon-natural-${cap}l` : `cangilon-calyon-x-metal-detectable-${cap}l`,
       en: natural ? `calyon-natural-bucket-${cap}l` : `calyon-x-metal-detectable-bucket-${cap}l`,
     },
+    brand: BRAND,
     category: 'cangilones',
     family: natural ? 'calyon-natural' : 'calyon-x',
     familyLabel: { es: 'Capacidad', en: 'Capacity' },
     variantLabel: `${cap} L`,
     featured,
     name: {
-      es: natural ? `Cangilón CALYON Natural ${cap} L` : `Cangilón CALYON X Metal-Detectable ${cap} L`,
-      en: natural ? `CALYON Natural bucket ${cap} L` : `CALYON X Metal-Detectable bucket ${cap} L`,
+      es: natural ? `Cangilón Marobera CALYON Natural ${cap} L` : `Cangilón Marobera CALYON X Metal-Detectable ${cap} L`,
+      en: natural ? `Marobera CALYON Natural bucket ${cap} L` : `Marobera CALYON X Metal-Detectable bucket ${cap} L`,
     },
     short: {
       es: natural
-        ? `Poliamida PA6 apta para contacto alimentario. ${cap} litros, geometría sin retención.`
-        : `Poliamida con aditivo detectable por detectores de metales. ${cap} litros.`,
+        ? `Recambio para elevadores Marobera. Poliamida PA6 apta para contacto alimentario, ${cap} litros.`
+        : `Recambio para elevadores Marobera. Poliamida detectable por metales, ${cap} litros.`,
       en: natural
-        ? `Food-contact PA6 polyamide. ${cap} litres, no-retention geometry.`
-        : `Polyamide with metal-detectable additive. ${cap} litres.`,
+        ? `Spare part for Marobera elevators. Food-contact PA6 polyamide, ${cap} litres.`
+        : `Spare part for Marobera elevators. Metal-detectable polyamide, ${cap} litres.`,
     },
     description: {
       es: natural
-        ? 'Cangilón de recambio inyectado en poliamida PA6 virgen, apto para contacto alimentario. Pared interior nervada y geometría sin ángulos de retención para un vaciado completo y una limpieza rápida. Bulones laterales integrados para el montaje sobre cadena. Compatible con los elevadores de cangilones Toromac tipo Z, C, O y móvil.'
-        : 'Cangilón de recambio en poliamida con aditivo metálico: si se desprende un fragmento, el detector de metales de la línea lo identifica y lo rechaza. Requisito habitual en farma, nutracéutica y líneas alimentarias certificadas. Misma geometría y montaje que la gama Natural, compatible con los elevadores Toromac tipo Z, C, O y móvil.',
+        ? 'Cangilón de recambio marca Marobera, inyectado en poliamida PA6 virgen y apto para contacto alimentario. Pared interior nervada y geometría sin ángulos de retención para un vaciado completo y una limpieza rápida. Bulones laterales integrados para el montaje sobre cadena. Para elevadores de cangilones Marobera y Toromac tipo Z, C, O y móvil.'
+        : 'Cangilón de recambio marca Marobera en poliamida con aditivo metálico: si se desprende un fragmento, el detector de metales de la línea lo identifica y lo rechaza. Requisito habitual en farma, nutracéutica y líneas alimentarias certificadas. Misma geometría y montaje que la gama Natural, para elevadores Marobera y Toromac tipo Z, C, O y móvil.',
       en: natural
-        ? 'Replacement bucket injection-moulded in virgin food-contact PA6 polyamide. Ribbed inner wall and no-retention geometry for complete emptying and quick cleaning. Integrated side pins for chain mounting. Compatible with Toromac Z, C, O and mobile bucket elevators.'
-        : 'Replacement bucket in polyamide with a metallic additive: if a fragment breaks off, the line metal detector identifies and rejects it. A common requirement in pharma, nutraceutical and certified food lines. Same geometry and mounting as the Natural range, compatible with Toromac Z, C, O and mobile elevators.',
+        ? 'Marobera replacement bucket, injection-moulded in virgin food-contact PA6 polyamide. Ribbed inner wall and no-retention geometry for complete emptying and quick cleaning. Integrated side pins for chain mounting. For Marobera and Toromac Z, C, O and mobile bucket elevators.'
+        : 'Marobera replacement bucket in polyamide with a metallic additive: if a fragment breaks off, the line metal detector identifies and rejects it. A common requirement in pharma, nutraceutical and certified food lines. Same geometry and mounting as the Natural range, for Marobera and Toromac Z, C, O and mobile elevators.',
     },
     images: [image, ...(gallery || [])],
     unit: UNIT,
@@ -80,6 +84,7 @@ function bucket({ line, cap, price, image, gallery, stock = IN_STOCK, featured =
     step: 1,
     stock,
     specs: [
+      { label: { es: 'Marca', en: 'Brand' }, value: BRAND },
       { label: { es: 'Capacidad', en: 'Capacity' }, value: `${cap} L` },
       {
         label: { es: 'Material', en: 'Material' },
@@ -98,7 +103,7 @@ function bucket({ line, cap, price, image, gallery, stock = IN_STOCK, featured =
       },
       {
         label: { es: 'Compatibilidad', en: 'Compatibility' },
-        value: { es: 'Elevadores tipo Z, C, O y móvil', en: 'Z, C, O and mobile elevators' },
+        value: { es: 'Elevadores Marobera y Toromac tipo Z, C, O y móvil', en: 'Marobera and Toromac Z, C, O and mobile elevators' },
       },
     ],
     catalogProduct: natural ? `cangilon-calyon-natural-${cap}l` : `cangilon-calyon-x-metal-detectable-${cap}l`,
@@ -139,30 +144,31 @@ export const SHOP_PRODUCTS = [
         es: `cadena-10b-bulones-prolongados-${inox ? 'inox' : 'acero-carbono'}`,
         en: `10b-chain-extended-pins-${inox ? 'stainless-steel' : 'carbon-steel'}`,
       },
+      brand: BRAND,
       category: 'cadenas',
       family: 'cadena-10b',
       familyLabel: { es: 'Material', en: 'Material' },
       variantLabel: inox ? { es: 'Inox', en: 'Stainless' } : { es: 'Acero al carbono', en: 'Carbon steel' },
       featured: true,
       name: {
-        es: `Cadena 10B con bulones prolongados · ${inox ? 'inox' : 'acero al carbono'}`,
-        en: `10B chain with extended pins · ${inox ? 'stainless steel' : 'carbon steel'}`,
+        es: `Cadena 10B para elevador Marobera · ${inox ? 'inox' : 'acero al carbono'}`,
+        en: `10B chain for Marobera elevators · ${inox ? 'stainless steel' : 'carbon steel'}`,
       },
       short: {
         es: inox
-          ? 'Cadena de rodillos 10B en acero inoxidable para líneas higiénicas. Venta por metros.'
-          : 'Cadena de rodillos 10B en acero al carbono con bulones para cangilones. Venta por metros.',
+          ? 'Con bulones prolongados para cangilones Marobera, en acero inoxidable. Venta por metros.'
+          : 'Con bulones prolongados para cangilones Marobera, en acero al carbono. Venta por metros.',
         en: inox
-          ? '10B stainless steel roller chain for hygienic lines. Sold by the metre.'
-          : '10B carbon steel roller chain with bucket pins. Sold by the metre.',
+          ? 'Extended pins for Marobera buckets, in stainless steel. Sold by the metre.'
+          : 'Extended pins for Marobera buckets, in carbon steel. Sold by the metre.',
       },
       description: {
         es: inox
-          ? 'Cadena de rodillos simple ISO 606 10B-1 en acero inoxidable, con bulones prolongados para el montaje directo de los cangilones. Indicada para alimentación, farma y entornos de lavado frecuente donde el acero al carbono se corroe. Se suministra cortada a medida con eslabón de unión.'
-          : 'Cadena de rodillos simple ISO 606 10B-1 en acero al carbono, con bulones prolongados para el montaje directo de los cangilones. La opción más económica para elevadores en entornos secos. Se suministra cortada a medida con eslabón de unión.',
+          ? 'Cadena de rodillos simple ISO 606 10B-1 en acero inoxidable, adaptada a elevadores de cangilones Marobera: los bulones prolongados permiten el montaje directo de los cangilones de 2L, 5L, 7L y 10L. Indicada para alimentación, farma y entornos de lavado frecuente donde el acero al carbono se corroe. Se suministra cortada a medida con eslabón de unión.'
+          : 'Cadena de rodillos simple ISO 606 10B-1 en acero al carbono, adaptada a elevadores de cangilones Marobera: los bulones prolongados permiten el montaje directo de los cangilones de 2L, 5L, 7L y 10L. La opción más económica para elevadores en entornos secos. Se suministra cortada a medida con eslabón de unión.',
         en: inox
-          ? 'ISO 606 10B-1 single-strand stainless steel roller chain with extended pins for direct bucket mounting. Suited to food, pharma and frequent wash-down environments where carbon steel corrodes. Supplied cut to length with a connecting link.'
-          : 'ISO 606 10B-1 single-strand carbon steel roller chain with extended pins for direct bucket mounting. The most economical option for elevators in dry environments. Supplied cut to length with a connecting link.',
+          ? 'ISO 606 10B-1 single-strand stainless steel roller chain adapted to Marobera bucket elevators: its extended pins take the 2L, 5L, 7L and 10L buckets directly. Suited to food, pharma and frequent wash-down environments where carbon steel corrodes. Supplied cut to length with a connecting link.'
+          : 'ISO 606 10B-1 single-strand carbon steel roller chain adapted to Marobera bucket elevators: its extended pins take the 2L, 5L, 7L and 10L buckets directly. The most economical option for elevators in dry environments. Supplied cut to length with a connecting link.',
       },
       images: inox
         ? [`${IMG}cadena-10b-bulones-prolongados-inox.webp`, `${IMG}cadena-10b-bulones-prolongados-inox-detalle.webp`]
@@ -178,16 +184,20 @@ export const SHOP_PRODUCTS = [
       stock: IN_STOCK,
       options: [
         {
-          id: 'pinPitch',
-          label: { es: 'Paso entre bulones', en: 'Pin spacing' },
+          id: 'bucketSize',
+          label: { es: 'Tipo de cangilón', en: 'Bucket type' },
           values: [
-            { id: '4', label: { es: 'Cada 4 eslabones', en: 'Every 4 links' } },
-            { id: '6', label: { es: 'Cada 6 eslabones', en: 'Every 6 links' } },
-            { id: '8', label: { es: 'Cada 8 eslabones', en: 'Every 8 links' } },
+            { id: '2l', label: { es: 'Para cangilón de 2L', en: 'For 2L bucket' } },
+            { id: '5-10l', label: { es: 'Para cangilón de 5L, 7L y 10L', en: 'For 5L, 7L and 10L buckets' } },
           ],
         },
       ],
       specs: [
+        { label: { es: 'Marca', en: 'Brand' }, value: BRAND },
+        {
+          label: { es: 'Compatibilidad', en: 'Compatibility' },
+          value: { es: 'Elevadores de cangilones Marobera', en: 'Marobera bucket elevators' },
+        },
         { label: { es: 'Norma', en: 'Standard' }, value: 'ISO 606 10B-1' },
         { label: { es: 'Paso', en: 'Pitch' }, value: '15,875 mm (5/8")' },
         { label: { es: 'Diámetro de rodillo', en: 'Roller diameter' }, value: '10,16 mm' },
@@ -201,22 +211,24 @@ export const SHOP_PRODUCTS = [
           value: { es: 'Prolongados, a un lado', en: 'Extended, one side' },
         },
       ],
+      catalogProduct: `cadena-elevador-marobera-10b-${inox ? 'inox' : 'acero-carbono'}`,
     };
   }),
 
   {
     id: 'perfil-guia-uhmw',
     slug: { es: 'perfil-guia-cadena-uhmw-pe', en: 'uhmw-pe-chain-guide-profile' },
+    brand: BRAND,
     category: 'guias',
     featured: true,
-    name: { es: 'Perfil guía de cadena UHMW-PE', en: 'UHMW-PE chain guide profile' },
+    name: { es: 'Perfil guía de cadena para elevador Marobera', en: 'Chain guide profile for Marobera elevators' },
     short: {
-      es: 'Polietileno de ultra alto peso molecular para guiar cadenas 10B con baja fricción.',
-      en: 'Ultra-high molecular weight polyethylene to guide 10B chains with low friction.',
+      es: 'Polietileno UHMW-PE de baja fricción para guiar la cadena 10B del elevador.',
+      en: 'Low-friction UHMW-PE polyethylene to guide the 10B elevator chain.',
     },
     description: {
-      es: 'Perfil guía mecanizado en UHMW-PE con canal escalonado para el guiado de cadenas de rodillos 10B. Bajo coeficiente de fricción, alta resistencia al desgaste y autolubricante: reduce el ruido y alarga la vida de la cadena. Se suministra con taladros avellanados para tornillería inox.',
-      en: 'Machined UHMW-PE guide profile with a stepped channel for guiding 10B roller chains. Low friction, high wear resistance and self-lubricating: reduces noise and extends chain life. Supplied with countersunk holes for stainless fasteners.',
+      es: 'Perfil guía mecanizado en UHMW-PE con canal escalonado para el guiado de la cadena de rodillos 10B en elevadores de cangilones Marobera. Bajo coeficiente de fricción, alta resistencia al desgaste y autolubricante: reduce el ruido y alarga la vida de la cadena. Se suministra con taladros avellanados para tornillería inox.',
+      en: 'Machined UHMW-PE guide profile with a stepped channel for guiding the 10B roller chain in Marobera bucket elevators. Low friction, high wear resistance and self-lubricating: reduces noise and extends chain life. Supplied with countersunk holes for stainless fasteners.',
     },
     images: [`${IMG}perfil-guia-cadena-uhmw-pe.webp`, `${IMG}perfil-guia-cadena-uhmw-pe-detalle.webp`],
     unit: UNIT,
@@ -237,12 +249,18 @@ export const SHOP_PRODUCTS = [
       },
     ],
     specs: [
+      { label: { es: 'Marca', en: 'Brand' }, value: BRAND },
+      {
+        label: { es: 'Compatibilidad', en: 'Compatibility' },
+        value: { es: 'Elevadores de cangilones Marobera', en: 'Marobera bucket elevators' },
+      },
       { label: { es: 'Material', en: 'Material' }, value: 'UHMW-PE 1000' },
       { label: { es: 'Color', en: 'Colour' }, value: { es: 'Verde', en: 'Green' } },
       { label: { es: 'Cadena compatible', en: 'Compatible chain' }, value: '10B-1' },
       { label: { es: 'Temperatura de uso', en: 'Service temperature' }, value: '-100 / +80 °C' },
       { label: { es: 'Fijación', en: 'Fastening' }, value: { es: 'Taladros avellanados', en: 'Countersunk holes' } },
     ],
+    catalogProduct: 'perfil-guia-cadena-elevador-marobera',
   },
 ];
 
@@ -281,6 +299,11 @@ export function defaultOptions(product) {
   const out = {};
   for (const o of product.options || []) out[o.id] = o.values[0].id;
   return out;
+}
+
+// ¿Las opciones guardadas siguen existiendo en la ficha? (carritos antiguos)
+export function hasValidOptions(product, options = {}) {
+  return (product.options || []).every((o) => o.values.some((v) => v.id === options[o.id]));
 }
 
 // Precio unitario antes de descuento, según opciones elegidas.

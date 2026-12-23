@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import Badge from './Badge';
+import BrandTag from './BrandTag';
 
 /**
  * Tarjeta de producto. Recibe `product` con la estructura de CLAUDE.md §7
@@ -37,6 +38,7 @@ export default function ProductCard({ product, lang = 'es', categoryLabel }) {
           aria-hidden
           className="absolute inset-y-0 left-0 w-[3px] bg-toro-blue scale-y-0 origin-bottom transition-transform duration-300 ease-out-soft group-hover:scale-y-100"
         />
+        <BrandTag brand={product.brand} lang={lang} className="absolute bottom-3 left-3" />
       </div>
       <div className="flex flex-1 flex-col gap-3 p-5">
         {categoryLabel && <Badge variant="outline">{categoryLabel}</Badge>}

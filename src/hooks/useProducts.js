@@ -42,9 +42,12 @@ export function getProductById(id) {
 
 export function getRelatedProducts(product, _lang = 'es', limit = 3) {
   if (!product) return [];
-  return productsData
-    .filter((p) => p.id !== product.id && p.category === product.category)
-    .slice(0, limit);
+  // `related` (ids elegidos a mano) tiene prioridad; se completa con la categoría.
+  const picked = (product.related || []).map(getProductById).filter(Boolean);
+  const rest = productsData.filter(
+    (p) => p.id !== product.id && p.category === product.category && !picked.includes(p)
+  );
+  return [...picked, ...rest].slice(0, limit);
 }
 
 // Resuelve cualquier valor de spec que pueda venir como string o como

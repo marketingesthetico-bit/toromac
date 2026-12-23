@@ -8,10 +8,10 @@ const T = {
     catalog: 'Catálogo',
     cart: 'Carrito',
     openCart: 'Abrir carrito',
-    heroEyebrow: 'Toromac · Recambios y consumibles',
-    heroTitle: 'Consumibles para elevadores y transportadores, listos para enviar.',
+    heroEyebrow: 'Toromac · Recambios marca Marobera',
+    heroTitle: 'Recambios Marobera para elevadores de cangilones, listos para enviar.',
     heroLead:
-      'Cangilones, cadenas y perfiles guía compatibles con los equipos Toromac. Precios por volumen, factura a empresa y soporte técnico de ingeniería.',
+      'Cangilones, cadenas y perfiles guía marca Marobera, para elevadores Marobera y Toromac. Precios por volumen, factura a empresa y soporte técnico de ingeniería.',
     benefitShip: 'Envío 24/48 h',
     benefitShipText: 'Gratis desde 250 € (base imponible)',
     benefitVolume: 'Precio por volumen',
@@ -34,6 +34,7 @@ const T = {
     perUnit: (u) => `/ ${u}`,
     exVat: 'sin IVA',
     add: 'Añadir',
+    choose: 'Elegir',
     addToCart: 'Añadir al carrito',
     added: 'Añadido',
     viewProduct: 'Ver ficha',
@@ -97,7 +98,9 @@ const T = {
     edit: 'Editar',
     items: (n) => `${n} ${n === 1 ? 'artículo' : 'artículos'}`,
     unitPriceLabel: 'Precio unitario',
-    seoTitle: 'Tienda de consumibles | Toromac',
+    seoTitle: 'Tienda de recambios Marobera para elevadores | Toromac',
+    seoDescription:
+      'Recambios Marobera para elevadores de cangilones: cangilones CALYON de 2 a 10 litros, cadenas 10B y perfiles guía. Precio por volumen y envío en 24/48 h.',
   },
   en: {
     shopName: 'Consumables shop',
@@ -106,10 +109,10 @@ const T = {
     catalog: 'Catalogue',
     cart: 'Cart',
     openCart: 'Open cart',
-    heroEyebrow: 'Toromac · Spare parts and consumables',
-    heroTitle: 'Consumables for elevators and conveyors, ready to ship.',
+    heroEyebrow: 'Toromac · Marobera brand spare parts',
+    heroTitle: 'Marobera spare parts for bucket elevators, ready to ship.',
     heroLead:
-      'Buckets, chains and guide profiles compatible with Toromac equipment. Volume pricing, business invoicing and engineering support.',
+      'Marobera brand buckets, chains and guide profiles for Marobera and Toromac elevators. Volume pricing, business invoicing and engineering support.',
     benefitShip: '24/48 h shipping',
     benefitShipText: 'Free from €250 (excl. VAT)',
     benefitVolume: 'Volume pricing',
@@ -132,6 +135,7 @@ const T = {
     perUnit: (u) => `/ ${u}`,
     exVat: 'excl. VAT',
     add: 'Add',
+    choose: 'Choose',
     addToCart: 'Add to cart',
     added: 'Added',
     viewProduct: 'View details',
@@ -195,7 +199,9 @@ const T = {
     edit: 'Edit',
     items: (n) => `${n} ${n === 1 ? 'item' : 'items'}`,
     unitPriceLabel: 'Unit price',
-    seoTitle: 'Consumables shop | Toromac',
+    seoTitle: 'Marobera elevator spare parts shop | Toromac',
+    seoDescription:
+      'Marobera spare parts for bucket elevators: CALYON buckets from 2 to 10 litres, 10B chains and guide profiles. Volume pricing and 24/48 h shipping.',
   },
 };
 

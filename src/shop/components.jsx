@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Check, Minus, Plus, ShoppingCart, Trash2, Truck, X } from 'lucide-react';
 import PageSeo from '../components/seo/PageSeo';
+import BrandTag from '../components/ui/BrandTag';
 import { useLang } from '../hooks/useLang';
 import { useCart } from './cart';
 import { fromPrice, formatPrice, optionsLabel, defaultOptions, SHIPPING, tr } from './catalog';
@@ -9,10 +10,16 @@ import { shopPath } from './paths';
 import { shopText } from './text';
 
 // SEO de todas las páginas de la tienda: SIEMPRE noindex mientras sea vista previa.
-export function ShopSeo({ title }) {
+export function ShopSeo({ title, description }) {
   const { lang } = useLang();
   const t = shopText(lang);
-  return <PageSeo title={title ? `${title} | ${t.shopName} · Toromac` : t.seoTitle} noindex />;
+  return (
+    <PageSeo
+      title={title ? `${title} | Toromac` : t.seoTitle}
+      description={description || t.seoDescription}
+      noindex
+    />
+  );
 }
 
 export function QuantityStepper({ value, onChange, min = 1, step = 1, unit, size = 'md', label }) {
@@ -75,6 +82,8 @@ export function ShopProductCard({ product, categoryLabel }) {
   const [justAdded, setJustAdded] = useState(false);
   const href = shopPath.product(lang, product.slug[lang]);
   const name = tr(product.name, lang);
+  // Opciones sin precio propio (tipo de cangilón en cadenas): hay que elegir en la ficha.
+  const mustChoose = (product.options || []).some((o) => o.values.every((v) => v.price == null));
   const hasOptions = (product.options || []).some((o) => o.values.some((v) => v.price != null));
 
   useEffect(() => {
@@ -102,6 +111,7 @@ export function ShopProductCard({ product, categoryLabel }) {
             {tr(product.variantLabel, lang)}
           </span>
         )}
+        <BrandTag brand={product.brand} lang={lang} size="sm" className="absolute bottom-3 left-3" />
       </Link>
       <div className="flex flex-1 flex-col gap-2 p-4 sm:p-5">
         {categoryLabel && (
@@ -124,20 +134,30 @@ export function ShopProductCard({ product, categoryLabel }) {
               {t.perUnit(tr(product.unit, lang))} · {t.exVat}
             </span>
           </div>
-          <button
-            type="button"
-            onClick={() => {
-              add(product.id, defaultOptions(product), product.minQty || 1);
-              setJustAdded(true);
-            }}
-            aria-label={`${t.addToCart}: ${name}`}
-            className={`inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg px-3.5 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-toro-blue/40 ${
-              justAdded ? 'bg-emerald-600 text-white' : 'bg-toro-blue text-white hover:bg-toro-blue-light'
-            }`}
-          >
-            {justAdded ? <Check className="h-4 w-4" aria-hidden /> : <ShoppingCart className="h-4 w-4" aria-hidden />}
-            <span className="hidden sm:inline">{justAdded ? t.added : t.add}</span>
-          </button>
+          {mustChoose ? (
+            <Link
+              to={href}
+              aria-label={`${t.choose}: ${name}`}
+              className="inline-flex h-10 shrink-0 items-center rounded-lg bg-toro-blue px-3.5 text-sm font-medium text-white transition-colors hover:bg-toro-blue-light focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-toro-blue/40"
+            >
+              {t.choose}
+            </Link>
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                add(product.id, defaultOptions(product), product.minQty || 1);
+                setJustAdded(true);
+              }}
+              aria-label={`${t.addToCart}: ${name}`}
+              className={`inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg px-3.5 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-toro-blue/40 ${
+                justAdded ? 'bg-emerald-600 text-white' : 'bg-toro-blue text-white hover:bg-toro-blue-light'
+              }`}
+            >
+              {justAdded ? <Check className="h-4 w-4" aria-hidden /> : <ShoppingCart className="h-4 w-4" aria-hidden />}
+              <span className="hidden sm:inline">{justAdded ? t.added : t.add}</span>
+            </button>
+          )}
         </div>
       </div>
     </article>
@@ -192,6 +212,7 @@ export function CartLine({ line, compact = false }) {
           </Link>
           <span className="shrink-0 text-sm font-semibold tabular-nums">{formatPrice(line.net, lang)}</span>
         </div>
+        <BrandTag brand={p.brand} lang={lang} size="sm" />
         {opts && <p className="text-xs text-toro-gray-mid">{opts}</p>}
         <p className="text-xs text-toro-gray-mid tabular-nums">
           {formatPrice(line.unitNet, lang)} {t.perUnit(tr(p.unit, lang))}

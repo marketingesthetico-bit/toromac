@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { Check, ArrowRight, ArrowLeft } from 'lucide-react';
 import Container from '../ui/Container';
 import Button from '../ui/Button';
+import BrandTag from '../ui/BrandTag';
 import Eyebrow from './Eyebrow';
 import Breadcrumb from '../layout/Breadcrumb';
 import ProductCard from '../ui/ProductCard';
@@ -137,6 +138,7 @@ export default function ProductDetail() {
                 <span aria-hidden className="h-px flex-1 bg-toro-black/10" />
                 <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-toro-gray-mid">{product.id}</span>
               </div>
+              <BrandTag brand={product.brand} lang={lang} />
               <h1 className="font-display text-3xl lg:text-5xl font-extrabold leading-[1.05] text-balance">
                 {name}
               </h1>

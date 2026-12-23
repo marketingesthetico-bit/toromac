@@ -90,8 +90,10 @@ export function productSchema(product, lang = 'es') {
     description,
     image,
     url: `${SITE_URL}${productPath}`,
-    brand: { '@type': 'Brand', name: ORG.name },
-    manufacturer: { '@type': 'Organization', name: ORG.name },
+    // Recambios con marca propia (`brand`, p. ej. Marobera): no se declara a
+    // Toromac como fabricante. El resto de equipos son marca Toromac.
+    brand: { '@type': 'Brand', name: product.brand || ORG.name },
+    ...(product.brand ? {} : { manufacturer: { '@type': 'Organization', name: ORG.name } }),
     category: categoriesData[product.category]?.label?.[lang] || product.category,
   };
 }

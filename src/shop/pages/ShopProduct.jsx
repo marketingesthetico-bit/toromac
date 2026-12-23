@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowUpRight, Check, ChevronRight, ShoppingCart } from 'lucide-react';
+import BrandTag from '../../components/ui/BrandTag';
 import Container from '../../components/ui/Container';
 import NotFound from '../../pages/NotFound';
 import { useLang } from '../../hooks/useLang';
@@ -87,7 +88,7 @@ function ProductView({ product }) {
 
   return (
     <>
-      <ShopSeo title={name} />
+      <ShopSeo title={name} description={tr(sheet?.seo?.[lang]?.description || product.short, lang)} />
 
       <div className="border-b border-toro-black/[0.06] bg-toro-gray-cold/40">
         <Container className="py-4">
@@ -150,6 +151,7 @@ function ProductView({ product }) {
           <div className="space-y-7 lg:col-span-5">
             <div className="space-y-3">
               <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-toro-blue">{tr(category?.label, lang)}</p>
+              <BrandTag brand={product.brand} lang={lang} />
               <h1 className="font-display text-3xl font-extrabold leading-tight tracking-tight text-balance lg:text-4xl">{name}</h1>
               <p className="leading-relaxed text-toro-gray-mid text-pretty">{tr(product.short, lang)}</p>
               <StockDot product={product} />

@@ -608,202 +608,329 @@
     "id": "cangilon-calyon-natural-2l",
     "slug": { "es": "cangilon-calyon-natural-2l", "en": "calyon-natural-bucket-2l" },
     "category": "recambios-cangilones",
-    "name": { "es": "Cangilón CALYON Natural 2L", "en": "CALYON Natural Bucket 2L" },
+    "brand": "Marobera",
+    "name": { "es": "Cangilón Marobera CALYON Natural 2L", "en": "Marobera CALYON Natural Bucket 2L" },
     "shortDescription": {
-      "es": "Cangilón CALYON Natural en poliamida PA6 alimentaria de 2 litros. Recambio para elevadores tipo Z, C, O y móvil — capacidad pequeña para producto delicado.",
-      "en": "CALYON Natural bucket in PA6 food-grade polyamide, 2 litres. Spare for Z, C, O and mobile elevators — small capacity for delicate product."
+      "es": "Cangilón de recambio marca Marobera de 2 litros, gama CALYON Natural, en poliamida PA6 alimentaria. Para elevadores Marobera tipo Z, C, O y móvil que trabajan con producto delicado.",
+      "en": "Marobera brand 2-litre replacement bucket, CALYON Natural range, in food-grade PA6 polyamide. For Marobera Z, C, O and mobile elevators handling delicate product."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 2 litros de capacidad nominal. Geometría sin retención y radios interiores optimizados para vaciado total y limpieza efectiva en elevadores de cangilones.",
-        "Compatible con la gama completa de elevadores Toromac (tipo Z, C, O, móvil) y con la mayoría de elevadores estándar del mercado mediante adaptadores de fijación.",
+        "Cangilón Marobera CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 2 litros de capacidad nominal. Geometría sin retención y radios interiores optimizados para vaciado total y limpieza efectiva en elevadores de cangilones.",
+        "Recambio original para elevadores de cangilones Marobera que montan cangilón de 2 litros, en sus configuraciones tipo Z, C, O y móvil. También es compatible con la gama de elevadores Toromac y, mediante adaptadores de fijación, con la mayoría de elevadores estándar del mercado.",
         "La capacidad de 2 litros está pensada para producto delicado, granulometría fina o líneas de bajo caudal donde se requiere un control preciso del avance del producto."
       ],
       "en": [
-        "CALYON Natural bucket built in virgin PA6 food-grade polyamide, with 2 litres nominal capacity. No-retention geometry and optimised inner radii for total emptying and effective cleaning in bucket elevators.",
-        "Compatible with the full Toromac elevator range (Z, C, O, mobile) and most standard market elevators via fixing adapters.",
+        "Marobera CALYON Natural bucket built in virgin PA6 food-grade polyamide, with 2 litres nominal capacity. No-retention geometry and optimised inner radii for total emptying and effective cleaning in bucket elevators.",
+        "Original spare part for Marobera bucket elevators running 2-litre buckets, in Z, C, O and mobile configurations. It is also compatible with the Toromac elevator range and, via fixing adapters, with most standard market elevators.",
         "The 2-litre capacity is designed for delicate product, fine particle size or low-throughput lines requiring precise control of product flow."
       ]
     },
     "applications": {
-      "es": ["Recambio para elevadores de cangilones", "Producto delicado en alimentación", "Líneas de bajo caudal", "Granulometría fina"],
-      "en": ["Spare for bucket elevators", "Delicate food product", "Low-throughput lines", "Fine particle size"]
+      "es": ["Recambio para elevadores Marobera de 2L", "Producto delicado en alimentación", "Líneas de bajo caudal", "Granulometría fina"],
+      "en": ["Spare part for 2L Marobera elevators", "Delicate food product", "Low-throughput lines", "Fine particle size"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "2 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 alimentaria virgen", "en": "Virgin PA6 food-grade polyamide" } },
       { "label": { "es": "Tipo", "en": "Type" }, "value": "CALYON Natural" },
-      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Z / C / O / Móvil", "en": "Z / C / O / Mobile elevators" } }
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Apto contacto alimentario", "Geometría sin retención", "Vaciado total y limpieza efectiva", "Compatible con elevadores Toromac y estándar de mercado"],
-      "en": ["Food-contact compliant", "No-retention geometry", "Total emptying and effective cleaning", "Compatible with Toromac and market-standard elevators"]
+      "es": ["Recambio original marca Marobera", "Apto contacto alimentario", "Geometría sin retención", "Vaciado total y limpieza efectiva"],
+      "en": ["Original Marobera brand spare part", "Food-contact compliant", "No-retention geometry", "Total emptying and effective cleaning"]
     },
-    "faq": [],
+    "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 2L sirve para un elevador Marobera?", "en": "Does this 2L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON Natural, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 2 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON Natural range, for Marobera Z, C, O and mobile bucket elevators running 2-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 2L?", "en": "Which chain does the Marobera 2L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilón de 2L, distinta de la que montan los cangilones de 5L, 7L y 10L. Está disponible en acero al carbono y en acero inoxidable.",
+          "en": "The 10B chain with extended pins in its 2L bucket version, which differs from the one used by 5L, 7L and 10L buckets. It is available in carbon steel and stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Cómo saber qué capacidad de cangilón usa mi elevador Marobera?", "en": "How do I know which bucket capacity my Marobera elevator uses?" },
+        "answer": {
+          "es": "La capacidad consta en la documentación técnica del equipo. Si no está disponible, envíe una foto del cangilón montado y sus medidas (ancho, alto y fondo) con la solicitud de presupuesto y se identifica la referencia.",
+          "en": "The capacity is stated in the machine technical documentation. If it is not available, send a photo of the fitted bucket and its dimensions (width, height and depth) with your quote request and we will identify the reference."
+        }
+      }
+    ],
+    "related": ["cangilon-calyon-x-metal-detectable-2l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-natural-2l.webp",
-    "imageAlt": { "es": "Cangilón CALYON Natural 2L poliamida alimentaria", "en": "CALYON Natural 2L food-grade polyamide bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 2L CALYON Natural para elevador de cangilones", "en": "Marobera 2L CALYON Natural bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón CALYON Natural 2L Recambio Elevador | Toromac", "description": "Cangilón de elevador 2 litros en PA6 alimentaria natural. Recambio universal para elevadores tipo Z, C, O y móvil." },
-      "en": { "title": "CALYON Natural Bucket 2L Elevator Spare | Toromac", "description": "2-litre elevator bucket in natural food-grade PA6. Universal spare for Z, C, O and mobile bucket elevators." }
+      "es": { "title": "Cangilón Marobera 2L CALYON | Recambio | Toromac", "description": "Cangilón Marobera de 2 litros en poliamida PA6 alimentaria. Recambio original para elevadores Marobera tipo Z, C, O y móvil. Solicite precio." },
+      "en": { "title": "Marobera Bucket 2L CALYON | Spare Part | Toromac", "description": "Marobera 2-litre bucket in food-grade PA6 polyamide. Original spare part for Marobera Z, C, O and mobile bucket elevators. Request a price." }
     }
   },
   {
     "id": "cangilon-calyon-natural-5l",
     "slug": { "es": "cangilon-calyon-natural-5l", "en": "calyon-natural-bucket-5l" },
     "category": "recambios-cangilones",
-    "name": { "es": "Cangilón CALYON Natural 5L", "en": "CALYON Natural Bucket 5L" },
+    "brand": "Marobera",
+    "name": { "es": "Cangilón Marobera CALYON Natural 5L", "en": "Marobera CALYON Natural Bucket 5L" },
     "shortDescription": {
-      "es": "Cangilón CALYON Natural en PA6 alimentaria de 5 litros. Capacidad media — el formato más versátil para producción estándar.",
-      "en": "CALYON Natural bucket in food-grade PA6, 5 litres. Mid-capacity — the most versatile format for standard production."
+      "es": "Cangilón de recambio marca Marobera de 5 litros, gama CALYON Natural, en poliamida PA6 alimentaria. Capacidad media para elevadores Marobera en producción estándar de snacks, cereales y frutos secos.",
+      "en": "Marobera brand 5-litre replacement bucket, CALYON Natural range, in food-grade PA6 polyamide. Mid capacity for Marobera elevators in standard snack, cereal and nut production."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 5 litros de capacidad nominal. Es el formato más versátil de la gama y el habitual para producciones estándar de snacks, cereales, frutos secos y granulados de densidad media.",
-        "Geometría sin retención y radios interiores optimizados para vaciado total y limpieza efectiva. Compatible con la gama completa de elevadores Toromac y con la mayoría de elevadores estándar del mercado."
+        "Cangilón Marobera CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 5 litros de capacidad nominal. Es el formato más versátil de la gama y el habitual para producciones estándar de snacks, cereales, frutos secos y granulados de densidad media.",
+        "Es el cangilón de recambio para los elevadores Marobera de 5 litros, tipo Z, C, O y móvil. Los cangilones van montados sobre la cadena y se sustituyen unidad a unidad. También es válido para elevadores Toromac y para la mayoría de elevadores estándar del mercado.",
+        "Geometría sin retención y radios interiores optimizados para vaciado total y limpieza efectiva."
       ],
       "en": [
-        "CALYON Natural bucket built in virgin PA6 food-grade polyamide, 5 litres nominal capacity. The most versatile format in the range and the usual choice for standard production of snacks, cereals, nuts and medium-density granulates.",
-        "No-retention geometry and optimised inner radii for total emptying and effective cleaning. Compatible with the full Toromac elevator range and most standard market elevators."
+        "Marobera CALYON Natural bucket built in virgin PA6 food-grade polyamide, 5 litres nominal capacity. The most versatile format in the range and the usual choice for standard production of snacks, cereals, nuts and medium-density granulates.",
+        "It is the replacement bucket for 5-litre Marobera elevators, Z, C, O and mobile types. Buckets are mounted on the chain and replaced one by one. It is also valid for Toromac elevators and most standard market elevators.",
+        "No-retention geometry and optimised inner radii for total emptying and effective cleaning."
       ]
     },
     "applications": {
-      "es": ["Recambio para elevadores de cangilones", "Producción estándar de snacks y cereales", "Frutos secos y granulados de densidad media"],
-      "en": ["Spare for bucket elevators", "Standard production of snacks and cereals", "Nuts and medium-density granulates"]
+      "es": ["Recambio para elevadores Marobera de 5L", "Producción estándar de snacks y cereales", "Frutos secos y granulados de densidad media"],
+      "en": ["Spare part for 5L Marobera elevators", "Standard production of snacks and cereals", "Nuts and medium-density granulates"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "5 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 alimentaria virgen", "en": "Virgin PA6 food-grade polyamide" } },
       { "label": { "es": "Tipo", "en": "Type" }, "value": "CALYON Natural" },
-      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Z / C / O / Móvil", "en": "Z / C / O / Mobile elevators" } }
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Apto contacto alimentario", "Capacidad media — formato más versátil", "Geometría sin retención", "Compatible con elevadores Toromac y estándar de mercado"],
-      "en": ["Food-contact compliant", "Mid capacity — most versatile format", "No-retention geometry", "Compatible with Toromac and market-standard elevators"]
+      "es": ["Recambio original marca Marobera", "Apto contacto alimentario", "Capacidad media — formato más versátil", "Geometría sin retención"],
+      "en": ["Original Marobera brand spare part", "Food-contact compliant", "Mid capacity — most versatile format", "No-retention geometry"]
     },
-    "faq": [],
+    "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 5L sirve para un elevador Marobera?", "en": "Does this 5L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON Natural, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 5 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON Natural range, for Marobera Z, C, O and mobile bucket elevators running 5-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 5L?", "en": "Which chain does the Marobera 5L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilones de 5L, 7L y 10L. La versión para cangilón de 2L no es válida para el de 5L. Se suministra en acero al carbono o inoxidable.",
+          "en": "The 10B chain with extended pins in its version for 5L, 7L and 10L buckets. The 2L bucket version is not valid for the 5L one. It is supplied in carbon steel or stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Se puede sustituir un cangilón de 5L por uno de 7L o de 10L?", "en": "Can a 5L bucket be replaced with a 7L or 10L one?" },
+        "answer": {
+          "es": "No sin revisar antes el equipo. Una capacidad mayor aumenta la carga sobre la cadena, el accionamiento y la estructura. Para subir el caudal de un elevador Marobera existente, conviene solicitar una comprobación técnica previa.",
+          "en": "Not without checking the machine first. A larger capacity increases the load on the chain, drive and structure. To raise the throughput of an existing Marobera elevator, request a technical check beforehand."
+        }
+      }
+    ],
+    "related": ["cangilon-calyon-x-metal-detectable-5l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-natural-5l.webp",
-    "imageAlt": { "es": "Cangilón CALYON Natural 5L poliamida alimentaria", "en": "CALYON Natural 5L food-grade polyamide bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 5L CALYON Natural para elevador de cangilones", "en": "Marobera 5L CALYON Natural bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón CALYON Natural 5L Recambio Elevador | Toromac", "description": "Cangilón de elevador 5 litros en PA6 alimentaria natural. El formato más versátil para producción estándar de snacks, cereales y frutos secos." },
-      "en": { "title": "CALYON Natural Bucket 5L Elevator Spare | Toromac", "description": "5-litre elevator bucket in natural food-grade PA6. The most versatile format for standard snack, cereal and nut production." }
+      "es": { "title": "Cangilón Marobera 5L CALYON | Recambio | Toromac", "description": "Cangilón Marobera de 5 litros en PA6 alimentaria para elevadores de cangilones Marobera. Snacks, cereales y frutos secos. Solicite precio por cantidad." },
+      "en": { "title": "Marobera Bucket 5L CALYON | Spare Part | Toromac", "description": "Marobera 5-litre bucket in food-grade PA6 for Marobera bucket elevators. Snacks, cereals and nuts. Request volume pricing." }
     }
   },
   {
     "id": "cangilon-calyon-natural-7l",
     "slug": { "es": "cangilon-calyon-natural-7l", "en": "calyon-natural-bucket-7l" },
     "category": "recambios-cangilones",
-    "name": { "es": "Cangilón CALYON Natural 7L", "en": "CALYON Natural Bucket 7L" },
+    "brand": "Marobera",
+    "name": { "es": "Cangilón Marobera CALYON Natural 7L", "en": "Marobera CALYON Natural Bucket 7L" },
     "shortDescription": {
-      "es": "Cangilón CALYON Natural en PA6 alimentaria de 7 litros. Alta capacidad para producto granulado de densidad media-alta.",
-      "en": "CALYON Natural bucket in food-grade PA6, 7 litres. High capacity for medium-high density granulated product."
+      "es": "Cangilón de recambio marca Marobera de 7 litros, gama CALYON Natural, en poliamida PA6 alimentaria. Alta capacidad para elevadores Marobera con granulado de densidad media-alta.",
+      "en": "Marobera brand 7-litre replacement bucket, CALYON Natural range, in food-grade PA6 polyamide. High capacity for Marobera elevators handling medium-high density granulates."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 7 litros de capacidad nominal. Alta capacidad indicada para producciones que combinan densidad media-alta del producto y un caudal por encima del estándar.",
-        "Geometría sin retención y radios interiores optimizados para vaciado total. Compatible con la gama completa de elevadores Toromac (tipo Z, C, O, móvil) y con la mayoría de elevadores estándar del mercado."
+        "Cangilón Marobera CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 7 litros de capacidad nominal. Alta capacidad indicada para producciones que combinan densidad media-alta del producto y un caudal por encima del estándar.",
+        "Recambio para elevadores de cangilones Marobera dimensionados para 7 litros (tipo Z, C, O y móvil). Comparte la cadena 10B con los cangilones Marobera de 5L y 10L. También se monta en elevadores Toromac y en la mayoría de elevadores estándar del mercado de esa capacidad.",
+        "Geometría sin retención y radios interiores optimizados para vaciado total."
       ],
       "en": [
-        "CALYON Natural bucket in virgin PA6 food-grade polyamide, 7 litres nominal capacity. High capacity indicated for production combining medium-high product density with above-standard throughput.",
-        "No-retention geometry and optimised inner radii for total emptying. Compatible with the full Toromac elevator range (Z, C, O, mobile) and most standard market elevators."
+        "Marobera CALYON Natural bucket in virgin PA6 food-grade polyamide, 7 litres nominal capacity. High capacity indicated for production combining medium-high product density with above-standard throughput.",
+        "Spare part for Marobera bucket elevators sized for 7 litres (Z, C, O and mobile). It shares the 10B chain with the Marobera 5L and 10L buckets. It also fits Toromac elevators and most standard market elevators of that capacity.",
+        "No-retention geometry and optimised inner radii for total emptying."
       ]
     },
     "applications": {
-      "es": ["Recambio para elevadores de cangilones", "Producción de alta capacidad", "Producto granulado denso", "Industria cerealista y agroalimentaria"],
-      "en": ["Spare for bucket elevators", "High-capacity production", "Dense granulated product", "Grain and agro-food industry"]
+      "es": ["Recambio para elevadores Marobera de 7L", "Producción de alta capacidad", "Producto granulado denso", "Industria cerealista y agroalimentaria"],
+      "en": ["Spare part for 7L Marobera elevators", "High-capacity production", "Dense granulated product", "Grain and agro-food industry"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "7 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 alimentaria virgen", "en": "Virgin PA6 food-grade polyamide" } },
-      { "label": { "es": "Tipo", "en": "Type" }, "value": "CALYON Natural" }
+      { "label": { "es": "Tipo", "en": "Type" }, "value": "CALYON Natural" },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Apto contacto alimentario", "Alta capacidad", "Geometría sin retención", "Compatible con elevadores Toromac y estándar de mercado"],
-      "en": ["Food-contact compliant", "High capacity", "No-retention geometry", "Compatible with Toromac and market-standard elevators"]
+      "es": ["Recambio original marca Marobera", "Apto contacto alimentario", "Alta capacidad", "Geometría sin retención"],
+      "en": ["Original Marobera brand spare part", "Food-contact compliant", "High capacity", "No-retention geometry"]
     },
-    "faq": [],
+    "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 7L sirve para un elevador Marobera?", "en": "Does this 7L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON Natural, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 7 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON Natural range, for Marobera Z, C, O and mobile bucket elevators running 7-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 7L?", "en": "Which chain does the Marobera 7L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilones de 5L, 7L y 10L. La versión para cangilón de 2L no es válida para el de 7L. Se suministra en acero al carbono o inoxidable.",
+          "en": "The 10B chain with extended pins in its version for 5L, 7L and 10L buckets. The 2L bucket version is not valid for the 7L one. It is supplied in carbon steel or stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Hay que cambiar todos los cangilones del elevador a la vez?", "en": "Do all elevator buckets have to be replaced at once?" },
+        "answer": {
+          "es": "No. Se pueden reponer unidades sueltas siempre que sean de la misma capacidad. Si el desgaste es general, la sustitución completa permite revisar en la misma parada la cadena y los perfiles guía.",
+          "en": "No. Individual units can be replaced as long as they have the same capacity. If wear is widespread, a full replacement allows the chain and guide profiles to be inspected in the same stop."
+        }
+      }
+    ],
+    "related": ["cangilon-calyon-x-metal-detectable-7l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-natural-7l.jpg",
-    "imageAlt": { "es": "Cangilón CALYON Natural 7L poliamida alimentaria", "en": "CALYON Natural 7L food-grade polyamide bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 7L CALYON Natural para elevador de cangilones", "en": "Marobera 7L CALYON Natural bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón CALYON Natural 7L Recambio Elevador | Toromac", "description": "Cangilón de elevador 7 litros en PA6 alimentaria natural. Alta capacidad para producción de granulados densos." },
-      "en": { "title": "CALYON Natural Bucket 7L Elevator Spare | Toromac", "description": "7-litre elevator bucket in natural food-grade PA6. High capacity for dense granulated production." }
+      "es": { "title": "Cangilón Marobera 7L CALYON | Recambio | Toromac", "description": "Cangilón Marobera de 7 litros en PA6 alimentaria. Recambio de alta capacidad para elevadores Marobera con granulados densos. Solicite precio." },
+      "en": { "title": "Marobera Bucket 7L CALYON | Spare Part | Toromac", "description": "Marobera 7-litre bucket in food-grade PA6. High-capacity spare part for Marobera elevators handling dense granulates. Request a price." }
     }
   },
   {
     "id": "cangilon-calyon-natural-10l",
     "slug": { "es": "cangilon-calyon-natural-10l", "en": "calyon-natural-bucket-10l" },
     "category": "recambios-cangilones",
-    "name": { "es": "Cangilón CALYON Natural 10L", "en": "CALYON Natural Bucket 10L" },
+    "brand": "Marobera",
+    "name": { "es": "Cangilón Marobera CALYON Natural 10L", "en": "Marobera CALYON Natural Bucket 10L" },
     "shortDescription": {
-      "es": "Cangilón CALYON Natural en PA6 alimentaria de 10 litros. Máxima capacidad de la gama — producciones de alto caudal y producto denso.",
-      "en": "CALYON Natural bucket in food-grade PA6, 10 litres. Maximum capacity in the range — high-throughput production with dense product."
+      "es": "Cangilón de recambio marca Marobera de 10 litros, gama CALYON Natural, en poliamida PA6 alimentaria. Máxima capacidad de la gama para elevadores Marobera de alto caudal.",
+      "en": "Marobera brand 10-litre replacement bucket, CALYON Natural range, in food-grade PA6 polyamide. Maximum capacity in the range for high-throughput Marobera elevators."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 10 litros de capacidad nominal. Es el formato de máxima capacidad de la gama, indicado para producciones con caudal por encima del estándar industrial y producto de alta densidad.",
-        "Geometría sin retención y refuerzos estructurales adicionales para soportar el peso de la carga máxima. Compatible con la gama completa de elevadores Toromac y con la mayoría de elevadores estándar del mercado dimensionados para 10L."
+        "Cangilón Marobera CALYON Natural fabricado en poliamida PA6 alimentaria virgen, con 10 litros de capacidad nominal. Es el formato de máxima capacidad de la gama, indicado para producciones con caudal por encima del estándar industrial y producto de alta densidad.",
+        "Recambio para elevadores de cangilones Marobera de 10 litros, la configuración de mayor caudal. Es válido para equipos tipo Z, C, O y móvil de esa capacidad, para elevadores Toromac y para la mayoría de elevadores estándar del mercado dimensionados para 10L.",
+        "Geometría sin retención y refuerzos estructurales adicionales para soportar el peso de la carga máxima."
       ],
       "en": [
-        "CALYON Natural bucket in virgin PA6 food-grade polyamide, 10 litres nominal capacity. The maximum-capacity format in the range, indicated for production with above-standard industrial throughput and high product density.",
-        "No-retention geometry and additional structural reinforcements to support maximum load weight. Compatible with the full Toromac elevator range and most market-standard elevators sized for 10L."
+        "Marobera CALYON Natural bucket in virgin PA6 food-grade polyamide, 10 litres nominal capacity. The maximum-capacity format in the range, indicated for production with above-standard industrial throughput and high product density.",
+        "Spare part for 10-litre Marobera bucket elevators, the highest-throughput configuration. Valid for Z, C, O and mobile machines of that capacity, for Toromac elevators and for most market-standard elevators sized for 10L.",
+        "No-retention geometry and additional structural reinforcements to support maximum load weight."
       ]
     },
     "applications": {
-      "es": ["Producción de máximo caudal", "Producto a granel de alta densidad", "Industria harinera y cerealista a gran escala"],
-      "en": ["Maximum-throughput production", "High-density bulk product", "Large-scale milling and grain industry"]
+      "es": ["Recambio para elevadores Marobera de 10L", "Producción de máximo caudal", "Producto a granel de alta densidad", "Industria harinera y cerealista a gran escala"],
+      "en": ["Spare part for 10L Marobera elevators", "Maximum-throughput production", "High-density bulk product", "Large-scale milling and grain industry"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "10 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 alimentaria virgen", "en": "Virgin PA6 food-grade polyamide" } },
-      { "label": { "es": "Tipo", "en": "Type" }, "value": "CALYON Natural" }
+      { "label": { "es": "Tipo", "en": "Type" }, "value": "CALYON Natural" },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Máxima capacidad de la gama CALYON Natural", "Apto contacto alimentario", "Refuerzos estructurales para carga máxima", "Compatible con elevadores Toromac y estándar de mercado"],
-      "en": ["Maximum capacity in the CALYON Natural range", "Food-contact compliant", "Structural reinforcements for max load", "Compatible with Toromac and market-standard elevators"]
+      "es": ["Recambio original marca Marobera", "Máxima capacidad de la gama CALYON Natural", "Apto contacto alimentario", "Refuerzos estructurales para carga máxima"],
+      "en": ["Original Marobera brand spare part", "Maximum capacity in the CALYON Natural range", "Food-contact compliant", "Structural reinforcements for max load"]
     },
-    "faq": [],
+    "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 10L sirve para un elevador Marobera?", "en": "Does this 10L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON Natural, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 10 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON Natural range, for Marobera Z, C, O and mobile bucket elevators running 10-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 10L?", "en": "Which chain does the Marobera 10L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilones de 5L, 7L y 10L. La versión para cangilón de 2L no es válida para el de 10L. Se suministra en acero al carbono o inoxidable.",
+          "en": "The 10B chain with extended pins in its version for 5L, 7L and 10L buckets. The 2L bucket version is not valid for the 10L one. It is supplied in carbon steel or stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Qué datos hacen falta para pedir cangilones Marobera de 10L?", "en": "What information is needed to order Marobera 10L buckets?" },
+        "answer": {
+          "es": "El modelo del elevador Marobera, el número de cangilones y el producto transportado. Con esos datos se confirma la referencia, la gama (Natural o X Metal-Detectable) y el plazo de entrega.",
+          "en": "The Marobera elevator model, the number of buckets and the product conveyed. With that information we confirm the reference, the range (Natural or X Metal-Detectable) and the delivery time."
+        }
+      }
+    ],
+    "related": ["cangilon-calyon-x-metal-detectable-10l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-natural-10l.jpg",
-    "imageAlt": { "es": "Cangilón CALYON Natural 10L poliamida alimentaria", "en": "CALYON Natural 10L food-grade polyamide bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 10L CALYON Natural para elevador de cangilones", "en": "Marobera 10L CALYON Natural bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón CALYON Natural 10L Recambio Elevador | Toromac", "description": "Cangilón de elevador 10 litros en PA6 alimentaria natural. Máxima capacidad de la gama — producción de alto caudal y producto denso." },
-      "en": { "title": "CALYON Natural Bucket 10L Elevator Spare | Toromac", "description": "10-litre elevator bucket in food-grade PA6. Maximum range capacity — high-throughput production with dense product." }
+      "es": { "title": "Cangilón Marobera 10L CALYON | Recambio | Toromac", "description": "Cangilón Marobera de 10 litros en PA6 alimentaria. Recambio para elevadores Marobera de alto caudal, con refuerzos estructurales. Solicite precio." },
+      "en": { "title": "Marobera Bucket 10L CALYON | Spare Part | Toromac", "description": "Marobera 10-litre bucket in food-grade PA6. Spare part for high-throughput Marobera elevators, structurally reinforced. Request a price." }
     }
   },
   {
     "id": "cangilon-calyon-x-metal-detectable-2l",
     "slug": { "es": "cangilon-calyon-x-metal-detectable-2l", "en": "calyon-x-metal-detectable-bucket-2l" },
     "category": "recambios-cangilones",
-    "name": { "es": "Cangilón CALYON X Metal-Detectable 2L", "en": "CALYON X Metal-Detectable Bucket 2L" },
+    "brand": "Marobera",
+    "name": { "es": "Cangilón Marobera CALYON X Metal-Detectable 2L", "en": "Marobera CALYON X Metal-Detectable Bucket 2L" },
     "shortDescription": {
-      "es": "Cangilón CALYON X de 2L en poliamida con aditivo metálico detectable. Para entornos críticos en farma y alimentación certificada.",
-      "en": "CALYON X 2L bucket in metal-detectable polyamide with metallic additive. For critical pharma and certified food environments."
+      "es": "Cangilón de recambio marca Marobera de 2 litros, gama CALYON X, en poliamida metal-detectable. Para elevadores Marobera en farma, nutracéutica y alimentación certificada.",
+      "en": "Marobera brand 2-litre replacement bucket, CALYON X range, in metal-detectable polyamide. For Marobera elevators in pharma, nutraceutical and certified food lines."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON X – PA6 Azul de 2 litros de capacidad con seguridad Metal-Detectable. Fabricado en poliamida natural con aditivo de metal en polvo distribuido homogéneamente en la masa del cangilón.",
+        "Cangilón Marobera CALYON X – PA6 Azul de 2 litros de capacidad con seguridad Metal-Detectable. Fabricado en poliamida natural con aditivo de metal en polvo distribuido homogéneamente en la masa del cangilón.",
+        "Recambio original para elevadores de cangilones Marobera de 2 litros tipo Z, C, O y móvil. La geometría sin retención y el montaje sobre cadena son los mismos que en la gama Natural, y también es compatible con los elevadores Toromac.",
         "Sus propiedades permiten que los detectores de metales en línea identifiquen y rechacen cualquier viruta o fragmento de cangilón que pudiera caer al producto durante la operación, requisito habitual en industria farmacéutica y nutracéutica y en líneas alimentarias certificadas (IFS, BRC).",
-        "El color azul intenso facilita la detección visual durante operaciones de control de calidad. Geometría sin retención compatible con la gama completa de elevadores Toromac (Z, C, O, móvil)."
+        "El color azul intenso facilita la detección visual durante operaciones de control de calidad."
       ],
       "en": [
-        "CALYON X bucket – PA6 Blue with 2 litres capacity and Metal-Detectable safety. Built in natural polyamide with metal-powder additive distributed homogeneously through the bucket mass.",
+        "Marobera CALYON X bucket – PA6 Blue with 2 litres capacity and Metal-Detectable safety. Built in natural polyamide with metal-powder additive distributed homogeneously through the bucket mass.",
+        "Original spare part for 2-litre Marobera bucket elevators, Z, C, O and mobile types. The no-retention geometry and chain mounting are the same as in the Natural range, and it is also compatible with Toromac elevators.",
         "Its properties allow inline metal detectors to identify and reject any chip or bucket fragment that may fall into product during operation — a common requirement in pharma and nutraceutical industries and in certified food lines (IFS, BRC).",
-        "The intense blue colour enables visual detection during QC operations. No-retention geometry compatible with the full Toromac elevator range (Z, C, O, mobile)."
+        "The intense blue colour enables visual detection during QC operations."
       ]
     },
     "applications": {
-      "es": ["Industria farmacéutica y nutracéutica", "Líneas alimentarias certificadas IFS / BRC", "Producto delicado en sectores críticos", "Líneas con detector de metales obligatorio"],
-      "en": ["Pharma and nutraceutical industry", "IFS / BRC certified food lines", "Delicate product in critical sectors", "Lines with mandatory metal detector"]
+      "es": ["Recambio para elevadores Marobera de 2L", "Industria farmacéutica y nutracéutica", "Líneas alimentarias certificadas IFS / BRC", "Producto delicado en sectores críticos", "Líneas con detector de metales obligatorio"],
+      "en": ["Spare part for 2L Marobera elevators", "Pharma and nutraceutical industry", "IFS / BRC certified food lines", "Delicate product in critical sectors", "Lines with mandatory metal detector"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "2 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 azul con aditivo metálico", "en": "PA6 blue polyamide with metallic additive" } },
       { "label": { "es": "Detección", "en": "Detection" }, "value": { "es": "Por sensores de metales en línea", "en": "By inline metal detectors" } },
-      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } }
+      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Detectable por sensores de metales", "Color azul para detección visual", "Apto líneas IFS / BRC y farma", "Geometría sin retención"],
-      "en": ["Detectable by metal sensors", "Blue colour for visual detection", "Suitable for IFS / BRC and pharma lines", "No-retention geometry"]
+      "es": ["Recambio original marca Marobera", "Detectable por sensores de metales", "Color azul para detección visual", "Apto líneas IFS / BRC y farma", "Geometría sin retención"],
+      "en": ["Original Marobera brand spare part", "Detectable by metal sensors", "Blue colour for visual detection", "Suitable for IFS / BRC and pharma lines", "No-retention geometry"]
     },
     "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 2L sirve para un elevador Marobera?", "en": "Does this 2L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON X Metal-Detectable, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 2 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON X Metal-Detectable range, for Marobera Z, C, O and mobile bucket elevators running 2-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 2L?", "en": "Which chain does the Marobera 2L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilón de 2L, distinta de la que montan los cangilones de 5L, 7L y 10L. Está disponible en acero al carbono y en acero inoxidable.",
+          "en": "The 10B chain with extended pins in its 2L bucket version, which differs from the one used by 5L, 7L and 10L buckets. It is available in carbon steel and stainless steel."
+        }
+      },
       {
         "question": { "es": "¿Por qué usar cangilón metal-detectable?", "en": "Why use a metal-detectable bucket?" },
         "answer": {
@@ -812,137 +939,434 @@
         }
       }
     ],
+    "related": ["cangilon-calyon-natural-2l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-x-metal-detectable-2l.webp",
-    "imageAlt": { "es": "Cangilón CALYON X Metal-Detectable 2L azul", "en": "CALYON X Metal-Detectable 2L blue bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 2L metal-detectable CALYON X para elevador de cangilones", "en": "Marobera 2L CALYON X metal-detectable bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón Metal-Detectable 2L CALYON X | Toromac", "description": "Cangilón 2L detectable por metales para entornos críticos en alimentación certificada y farma. Color azul, PA6 con aditivo metálico." },
-      "en": { "title": "Metal-Detectable Bucket 2L CALYON X | Toromac", "description": "2L metal-detectable bucket for critical certified food and pharma environments. Blue, PA6 with metallic additive." }
+      "es": { "title": "Cangilón Marobera Metal-Detectable 2L CALYON X | Toromac", "description": "Cangilón Marobera de 2 litros detectable por metales para elevadores Marobera en farma y alimentación certificada IFS / BRC. Solicite precio." },
+      "en": { "title": "Marobera Metal-Detectable Bucket 2L CALYON X | Toromac", "description": "Marobera 2-litre metal-detectable bucket for Marobera elevators in pharma and IFS / BRC certified food lines. Request a price." }
     }
   },
   {
     "id": "cangilon-calyon-x-metal-detectable-5l",
     "slug": { "es": "cangilon-calyon-x-metal-detectable-5l", "en": "calyon-x-metal-detectable-bucket-5l" },
     "category": "recambios-cangilones",
+    "brand": "Marobera",
     "featured": true,
-    "name": { "es": "Cangilón CALYON X Metal-Detectable 5L", "en": "CALYON X Metal-Detectable Bucket 5L" },
+    "name": { "es": "Cangilón Marobera CALYON X Metal-Detectable 5L", "en": "Marobera CALYON X Metal-Detectable Bucket 5L" },
     "shortDescription": {
-      "es": "Cangilón CALYON X de 5L en poliamida metal-detectable. Capacidad media — el formato estándar para alimentación certificada y farma.",
-      "en": "CALYON X 5L bucket in metal-detectable polyamide. Mid-capacity — the standard format for certified food and pharma."
+      "es": "Cangilón de recambio marca Marobera de 5 litros, gama CALYON X, en poliamida metal-detectable. Formato estándar para elevadores Marobera en líneas certificadas.",
+      "en": "Marobera brand 5-litre replacement bucket, CALYON X range, in metal-detectable polyamide. Standard format for Marobera elevators in certified lines."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON X – PA6 Azul de 5 litros de capacidad con seguridad Metal-Detectable. Es el formato estándar de la gama X y el más demandado en líneas certificadas.",
-        "Fabricado en poliamida con aditivo de metal en polvo, permite a los detectores de metales identificar y rechazar fragmentos accidentales del cangilón. Color azul intenso para detección visual durante el control de calidad.",
-        "Compatible con la gama completa de elevadores Toromac (Z, C, O, móvil) y con la mayoría de elevadores del mercado dimensionados para cangilones de 5L."
+        "Cangilón Marobera CALYON X – PA6 Azul de 5 litros de capacidad con seguridad Metal-Detectable. Es el formato estándar de la gama X y el más demandado en líneas certificadas.",
+        "Recambio para elevadores de cangilones Marobera tipo Z, C, O y móvil que montan cangilón de 5 litros. También es compatible con la gama Toromac y con la mayoría de elevadores del mercado dimensionados para esa capacidad.",
+        "Fabricado en poliamida con aditivo de metal en polvo, permite a los detectores de metales identificar y rechazar fragmentos accidentales del cangilón. Color azul intenso para detección visual durante el control de calidad."
       ],
       "en": [
-        "CALYON X bucket – PA6 Blue with 5 litres capacity and Metal-Detectable safety. The standard format in the X range and the most requested for certified lines.",
-        "Built in polyamide with metal-powder additive, allowing metal detectors to identify and reject accidental bucket fragments. Intense blue colour for visual detection during QC.",
-        "Compatible with the full Toromac elevator range (Z, C, O, mobile) and most market elevators sized for 5L buckets."
+        "Marobera CALYON X bucket – PA6 Blue with 5 litres capacity and Metal-Detectable safety. The standard format in the X range and the most requested for certified lines.",
+        "Spare part for Marobera Z, C, O and mobile bucket elevators running 5-litre buckets. It is also compatible with the Toromac range and most market elevators sized for that capacity.",
+        "Built in polyamide with metal-powder additive, allowing metal detectors to identify and reject accidental bucket fragments. Intense blue colour for visual detection during QC."
       ]
     },
     "applications": {
-      "es": ["Producción estándar en líneas certificadas", "Industria alimentaria con IFS / BRC", "Industria farmacéutica y nutracéutica"],
-      "en": ["Standard production in certified lines", "Food industry with IFS / BRC", "Pharma and nutraceutical industry"]
+      "es": ["Recambio para elevadores Marobera de 5L", "Producción estándar en líneas certificadas", "Industria alimentaria con IFS / BRC", "Industria farmacéutica y nutracéutica"],
+      "en": ["Spare part for 5L Marobera elevators", "Standard production in certified lines", "Food industry with IFS / BRC", "Pharma and nutraceutical industry"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "5 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 azul con aditivo metálico", "en": "PA6 blue polyamide with metallic additive" } },
       { "label": { "es": "Detección", "en": "Detection" }, "value": { "es": "Por sensores de metales en línea", "en": "By inline metal detectors" } },
-      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } }
+      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Capacidad media — formato estándar de la gama X", "Detectable por sensores de metales", "Color azul para detección visual", "Apto líneas IFS / BRC y farma"],
-      "en": ["Mid capacity — standard format in the X range", "Detectable by metal sensors", "Blue colour for visual detection", "Suitable for IFS / BRC and pharma lines"]
+      "es": ["Recambio original marca Marobera", "Capacidad media — formato estándar de la gama X", "Detectable por sensores de metales", "Color azul para detección visual", "Apto líneas IFS / BRC y farma"],
+      "en": ["Original Marobera brand spare part", "Mid capacity — standard format in the X range", "Detectable by metal sensors", "Blue colour for visual detection", "Suitable for IFS / BRC and pharma lines"]
     },
-    "faq": [],
+    "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 5L sirve para un elevador Marobera?", "en": "Does this 5L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON X Metal-Detectable, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 5 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON X Metal-Detectable range, for Marobera Z, C, O and mobile bucket elevators running 5-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 5L?", "en": "Which chain does the Marobera 5L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilones de 5L, 7L y 10L. La versión para cangilón de 2L no es válida para el de 5L. Se suministra en acero al carbono o inoxidable.",
+          "en": "The 10B chain with extended pins in its version for 5L, 7L and 10L buckets. The 2L bucket version is not valid for the 5L one. It is supplied in carbon steel or stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Puedo sustituir los cangilones CALYON Natural por CALYON X en mi elevador Marobera?", "en": "Can I replace CALYON Natural buckets with CALYON X in my Marobera elevator?" },
+        "answer": {
+          "es": "Sí, dentro de la misma capacidad. Ambas gamas comparten geometría y montaje sobre la cadena, de modo que el cambio no exige modificar el elevador.",
+          "en": "Yes, within the same capacity. Both ranges share geometry and chain mounting, so the change does not require modifying the elevator."
+        }
+      }
+    ],
+    "related": ["cangilon-calyon-natural-5l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-x-metal-detectable-5l.webp",
-    "imageAlt": { "es": "Cangilón CALYON X Metal-Detectable 5L azul", "en": "CALYON X Metal-Detectable 5L blue bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 5L metal-detectable CALYON X para elevador de cangilones", "en": "Marobera 5L CALYON X metal-detectable bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón Metal-Detectable 5L CALYON X | Toromac", "description": "Cangilón 5L detectable por metales. El formato estándar de la gama X — alimentación certificada IFS/BRC y farma." },
-      "en": { "title": "Metal-Detectable Bucket 5L CALYON X | Toromac", "description": "5L metal-detectable bucket. The standard format in the X range — certified IFS/BRC food and pharma." }
+      "es": { "title": "Cangilón Marobera Metal-Detectable 5L CALYON X | Toromac", "description": "Cangilón Marobera de 5 litros detectable por metales. Recambio para elevadores Marobera en líneas alimentarias IFS / BRC y farma. Solicite precio." },
+      "en": { "title": "Marobera Metal-Detectable Bucket 5L CALYON X | Toromac", "description": "Marobera 5-litre metal-detectable bucket. Spare part for Marobera elevators in IFS / BRC food and pharma lines. Request a price." }
     }
   },
   {
     "id": "cangilon-calyon-x-metal-detectable-7l",
     "slug": { "es": "cangilon-calyon-x-metal-detectable-7l", "en": "calyon-x-metal-detectable-bucket-7l" },
     "category": "recambios-cangilones",
-    "name": { "es": "Cangilón CALYON X Metal-Detectable 7L", "en": "CALYON X Metal-Detectable Bucket 7L" },
+    "brand": "Marobera",
+    "name": { "es": "Cangilón Marobera CALYON X Metal-Detectable 7L", "en": "Marobera CALYON X Metal-Detectable Bucket 7L" },
     "shortDescription": {
-      "es": "Cangilón CALYON X de 7L metal-detectable. Alta capacidad para alimentación certificada y farma con caudales superiores al estándar.",
-      "en": "CALYON X 7L metal-detectable bucket. High capacity for certified food and pharma with above-standard throughput."
+      "es": "Cangilón de recambio marca Marobera de 7 litros, gama CALYON X, en poliamida metal-detectable. Para elevadores Marobera en líneas certificadas con caudal superior al estándar.",
+      "en": "Marobera brand 7-litre replacement bucket, CALYON X range, in metal-detectable polyamide. For Marobera elevators in certified lines with above-standard throughput."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON X – PA6 Azul de 7 litros con seguridad Metal-Detectable. Alta capacidad indicada cuando la línea certificada requiere caudales por encima del estándar habitual de 5L.",
-        "Fabricado en poliamida con aditivo metálico, permite la detección y rechazo de fragmentos por sensores de metales en línea. Geometría sin retención compatible con elevadores Toromac y estándar de mercado dimensionados para 7L."
+        "Cangilón Marobera CALYON X – PA6 Azul de 7 litros con seguridad Metal-Detectable. Alta capacidad indicada cuando la línea certificada requiere caudales por encima del estándar habitual de 5L.",
+        "Recambio para elevadores de cangilones Marobera de 7 litros tipo Z, C, O y móvil. También se monta en elevadores Toromac y en equipos estándar del mercado dimensionados para 7L.",
+        "Fabricado en poliamida con aditivo metálico, permite la detección y rechazo de fragmentos por sensores de metales en línea."
       ],
       "en": [
-        "CALYON X bucket – PA6 Blue with 7 litres capacity and Metal-Detectable safety. High capacity indicated when the certified line requires throughput above the usual 5L standard.",
-        "Built in polyamide with metallic additive, enabling fragment detection and rejection by inline metal detectors. No-retention geometry compatible with Toromac and market-standard elevators sized for 7L."
+        "Marobera CALYON X bucket – PA6 Blue with 7 litres capacity and Metal-Detectable safety. High capacity indicated when the certified line requires throughput above the usual 5L standard.",
+        "Spare part for 7-litre Marobera bucket elevators, Z, C, O and mobile types. It also fits Toromac elevators and market-standard machines sized for 7L.",
+        "Built in polyamide with metallic additive, enabling fragment detection and rejection by inline metal detectors."
       ]
     },
     "applications": {
-      "es": ["Líneas certificadas de alta capacidad", "Industria alimentaria IFS / BRC con producción intensiva", "Industria farmacéutica con caudales elevados"],
-      "en": ["High-capacity certified lines", "IFS / BRC food industry with intensive production", "Pharma industry with high throughput"]
+      "es": ["Recambio para elevadores Marobera de 7L", "Líneas certificadas de alta capacidad", "Industria alimentaria IFS / BRC con producción intensiva", "Industria farmacéutica con caudales elevados"],
+      "en": ["Spare part for 7L Marobera elevators", "High-capacity certified lines", "IFS / BRC food industry with intensive production", "Pharma industry with high throughput"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "7 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 azul con aditivo metálico", "en": "PA6 blue polyamide with metallic additive" } },
       { "label": { "es": "Detección", "en": "Detection" }, "value": { "es": "Por sensores de metales en línea", "en": "By inline metal detectors" } },
-      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } }
+      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Alta capacidad", "Detectable por sensores de metales", "Color azul para detección visual", "Apto líneas IFS / BRC y farma"],
-      "en": ["High capacity", "Detectable by metal sensors", "Blue colour for visual detection", "Suitable for IFS / BRC and pharma lines"]
+      "es": ["Recambio original marca Marobera", "Alta capacidad", "Detectable por sensores de metales", "Color azul para detección visual", "Apto líneas IFS / BRC y farma"],
+      "en": ["Original Marobera brand spare part", "High capacity", "Detectable by metal sensors", "Blue colour for visual detection", "Suitable for IFS / BRC and pharma lines"]
     },
-    "faq": [],
+    "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 7L sirve para un elevador Marobera?", "en": "Does this 7L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON X Metal-Detectable, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 7 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON X Metal-Detectable range, for Marobera Z, C, O and mobile bucket elevators running 7-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 7L?", "en": "Which chain does the Marobera 7L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilones de 5L, 7L y 10L. La versión para cangilón de 2L no es válida para el de 7L. Se suministra en acero al carbono o inoxidable.",
+          "en": "The 10B chain with extended pins in its version for 5L, 7L and 10L buckets. The 2L bucket version is not valid for the 7L one. It is supplied in carbon steel or stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Qué ocurre si se rompe un cangilón metal-detectable?", "en": "What happens if a metal-detectable bucket breaks?" },
+        "answer": {
+          "es": "El aditivo metálico permite que el detector de la línea identifique el fragmento y rechace el lote afectado. El cangilón dañado se retira de la cadena y se repone por otro de la misma referencia.",
+          "en": "The metallic additive allows the line detector to identify the fragment and reject the affected batch. The damaged bucket is removed from the chain and replaced with one of the same reference."
+        }
+      }
+    ],
+    "related": ["cangilon-calyon-natural-7l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-x-metal-detectable-7l.jpg",
-    "imageAlt": { "es": "Cangilón CALYON X Metal-Detectable 7L azul", "en": "CALYON X Metal-Detectable 7L blue bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 7L metal-detectable CALYON X para elevador de cangilones", "en": "Marobera 7L CALYON X metal-detectable bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón Metal-Detectable 7L CALYON X | Toromac", "description": "Cangilón 7L detectable por metales para líneas certificadas de alta capacidad. PA6 azul con aditivo metálico." },
-      "en": { "title": "Metal-Detectable Bucket 7L CALYON X | Toromac", "description": "7L metal-detectable bucket for high-capacity certified lines. PA6 blue with metallic additive." }
+      "es": { "title": "Cangilón Marobera Metal-Detectable 7L CALYON X | Toromac", "description": "Cangilón Marobera de 7 litros detectable por metales, para elevadores Marobera de alta capacidad en líneas certificadas. Solicite precio." },
+      "en": { "title": "Marobera Metal-Detectable Bucket 7L CALYON X | Toromac", "description": "Marobera 7-litre metal-detectable bucket for high-capacity Marobera elevators in certified lines. Request a price." }
     }
   },
   {
     "id": "cangilon-calyon-x-metal-detectable-10l",
     "slug": { "es": "cangilon-calyon-x-metal-detectable-10l", "en": "calyon-x-metal-detectable-bucket-10l" },
     "category": "recambios-cangilones",
-    "name": { "es": "Cangilón CALYON X Metal-Detectable 10L", "en": "CALYON X Metal-Detectable Bucket 10L" },
+    "brand": "Marobera",
+    "name": { "es": "Cangilón Marobera CALYON X Metal-Detectable 10L", "en": "Marobera CALYON X Metal-Detectable Bucket 10L" },
     "shortDescription": {
-      "es": "Cangilón CALYON X de 10L metal-detectable. Máxima capacidad de la gama X — alimentación certificada con caudales industriales muy altos.",
-      "en": "CALYON X 10L metal-detectable bucket. Maximum capacity in the X range — certified food with very high industrial throughput."
+      "es": "Cangilón de recambio marca Marobera de 10 litros, gama CALYON X, en poliamida metal-detectable. Máxima capacidad para elevadores Marobera en alimentación certificada.",
+      "en": "Marobera brand 10-litre replacement bucket, CALYON X range, in metal-detectable polyamide. Maximum capacity for Marobera elevators in certified food production."
     },
     "longDescription": {
       "es": [
-        "Cangilón CALYON X – PA6 Azul de 10 litros con seguridad Metal-Detectable. Es la máxima capacidad de la gama X, indicado para industrias certificadas que combinan alta densidad de producto y caudales muy elevados.",
-        "Fabricado en poliamida con aditivo metálico distribuido homogéneamente. Refuerzos estructurales para soportar el peso de la carga máxima. Compatible con elevadores Toromac y estándar de mercado dimensionados para 10L."
+        "Cangilón Marobera CALYON X – PA6 Azul de 10 litros con seguridad Metal-Detectable. Es la máxima capacidad de la gama X, indicado para industrias certificadas que combinan alta densidad de producto y caudales muy elevados.",
+        "Recambio para elevadores de cangilones Marobera de 10 litros tipo Z, C, O y móvil. Es compatible además con los elevadores Toromac y con equipos estándar del mercado dimensionados para 10L.",
+        "Fabricado en poliamida con aditivo metálico distribuido homogéneamente. Refuerzos estructurales para soportar el peso de la carga máxima."
       ],
       "en": [
-        "CALYON X bucket – PA6 Blue with 10 litres capacity and Metal-Detectable safety. Maximum capacity in the X range, indicated for certified industries combining high product density and very high throughput.",
-        "Built in polyamide with homogeneously distributed metallic additive. Structural reinforcements to support max-load weight. Compatible with Toromac and market-standard elevators sized for 10L."
+        "Marobera CALYON X bucket – PA6 Blue with 10 litres capacity and Metal-Detectable safety. Maximum capacity in the X range, indicated for certified industries combining high product density and very high throughput.",
+        "Spare part for 10-litre Marobera bucket elevators, Z, C, O and mobile types. It is also compatible with Toromac elevators and market-standard machines sized for 10L.",
+        "Built in polyamide with homogeneously distributed metallic additive. Structural reinforcements to support max-load weight."
       ]
     },
     "applications": {
-      "es": ["Producción certificada de máximo caudal", "Industria harinera y cerealista con IFS / BRC", "Líneas de pet food con detección de metales obligatoria"],
-      "en": ["Maximum-throughput certified production", "Milling and grain industry with IFS / BRC", "Pet food lines with mandatory metal detection"]
+      "es": ["Recambio para elevadores Marobera de 10L", "Producción certificada de máximo caudal", "Industria harinera y cerealista con IFS / BRC", "Líneas de pet food con detección de metales obligatoria"],
+      "en": ["Spare part for 10L Marobera elevators", "Maximum-throughput certified production", "Milling and grain industry with IFS / BRC", "Pet food lines with mandatory metal detection"]
     },
     "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
       { "label": { "es": "Capacidad", "en": "Capacity" }, "value": "10 L" },
       { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Poliamida PA6 azul con aditivo metálico", "en": "PA6 blue polyamide with metallic additive" } },
       { "label": { "es": "Detección", "en": "Detection" }, "value": { "es": "Por sensores de metales en línea", "en": "By inline metal detectors" } },
-      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } }
+      { "label": { "es": "Grado", "en": "Grade" }, "value": { "es": "Alimentario", "en": "Food-grade" } },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores Marobera y Toromac tipo Z, C, O y móvil", "en": "Marobera and Toromac Z, C, O and mobile elevators" } }
     ],
     "highlights": {
-      "es": ["Máxima capacidad de la gama X", "Refuerzos estructurales para carga máxima", "Detectable por sensores de metales", "Apto líneas IFS / BRC y farma"],
-      "en": ["Maximum capacity in the X range", "Structural reinforcements for max load", "Detectable by metal sensors", "Suitable for IFS / BRC and pharma lines"]
+      "es": ["Recambio original marca Marobera", "Máxima capacidad de la gama X", "Refuerzos estructurales para carga máxima", "Detectable por sensores de metales", "Apto líneas IFS / BRC y farma"],
+      "en": ["Original Marobera brand spare part", "Maximum capacity in the X range", "Structural reinforcements for max load", "Detectable by metal sensors", "Suitable for IFS / BRC and pharma lines"]
     },
-    "faq": [],
+    "faq": [
+      {
+        "question": { "es": "¿Este cangilón de 10L sirve para un elevador Marobera?", "en": "Does this 10L bucket fit a Marobera elevator?" },
+        "answer": {
+          "es": "Sí. Es un cangilón marca Marobera, de la gama CALYON X Metal-Detectable, para elevadores de cangilones Marobera tipo Z, C, O y móvil que trabajan con cangilón de 10 litros. También se monta en los elevadores Toromac de la misma capacidad.",
+          "en": "Yes. It is a Marobera brand bucket from the CALYON X Metal-Detectable range, for Marobera Z, C, O and mobile bucket elevators running 10-litre buckets. It also fits Toromac elevators of the same capacity."
+        }
+      },
+      {
+        "question": { "es": "¿Qué cadena lleva el cangilón Marobera de 10L?", "en": "Which chain does the Marobera 10L bucket use?" },
+        "answer": {
+          "es": "La cadena 10B con bulones prolongados en su versión para cangilones de 5L, 7L y 10L. La versión para cangilón de 2L no es válida para el de 10L. Se suministra en acero al carbono o inoxidable.",
+          "en": "The 10B chain with extended pins in its version for 5L, 7L and 10L buckets. The 2L bucket version is not valid for the 10L one. It is supplied in carbon steel or stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Tiene sentido montar CALYON X si la línea no tiene detector de metales?", "en": "Does CALYON X make sense if the line has no metal detector?" },
+        "answer": {
+          "es": "La función de detección solo es útil con un detector instalado aguas abajo del elevador. Sin detector, la gama CALYON Natural cubre la misma aplicación.",
+          "en": "The detection function is only useful with a detector installed downstream of the elevator. Without one, the CALYON Natural range covers the same application."
+        }
+      }
+    ],
+    "related": ["cangilon-calyon-natural-10l", "cadena-elevador-marobera-10b-inox", "perfil-guia-cadena-elevador-marobera"],
     "image": "/images/products/cangilon-calyon-x-metal-detectable-10l.jpg",
-    "imageAlt": { "es": "Cangilón CALYON X Metal-Detectable 10L azul", "en": "CALYON X Metal-Detectable 10L blue bucket" },
+    "imageAlt": { "es": "Cangilón Marobera de 10L metal-detectable CALYON X para elevador de cangilones", "en": "Marobera 10L CALYON X metal-detectable bucket for bucket elevators" },
     "seo": {
-      "es": { "title": "Cangilón Metal-Detectable 10L CALYON X | Toromac", "description": "Cangilón 10L detectable por metales — máxima capacidad para alimentación certificada y producción industrial intensiva." },
-      "en": { "title": "Metal-Detectable Bucket 10L CALYON X | Toromac", "description": "10L metal-detectable bucket — maximum capacity for certified food and intensive industrial production." }
+      "es": { "title": "Cangilón Marobera Metal-Detectable 10L CALYON X | Toromac", "description": "Cangilón Marobera de 10 litros detectable por metales. Recambio para elevadores Marobera de alto caudal con control de metales. Solicite precio." },
+      "en": { "title": "Marobera Metal-Detectable Bucket 10L CALYON X | Toromac", "description": "Marobera 10-litre metal-detectable bucket. Spare part for high-throughput Marobera elevators with metal control. Request a price." }
+    }
+  },
+  {
+    "id": "cadena-elevador-marobera-10b-inox",
+    "slug": { "es": "cadena-elevador-marobera-10b-inox", "en": "marobera-elevator-chain-10b-stainless-steel" },
+    "category": "recambios-cangilones",
+    "brand": "Marobera",
+    "name": { "es": "Cadena para Elevador Marobera 10B Inox", "en": "Marobera Elevator Chain 10B Stainless Steel" },
+    "shortDescription": {
+      "es": "Cadena de recambio 10B en acero inoxidable con bulones prolongados, adaptada a elevadores de cangilones Marobera. Para líneas alimentarias, farma y lavado frecuente.",
+      "en": "10B stainless steel replacement chain with extended pins, adapted to Marobera bucket elevators. For food, pharma and frequent wash-down lines."
+    },
+    "longDescription": {
+      "es": [
+        "Cadena de rodillos simple ISO 606 10B-1 en acero inoxidable para elevadores de cangilones Marobera. Los bulones prolongados, situados a un lado de la cadena, reciben directamente el cangilón sin herrajes intermedios.",
+        "Hay dos versiones según el cangilón del elevador: una para cangilón de 2L y otra para cangilones de 5L, 7L y 10L. Es el dato imprescindible para pedir la cadena correcta.",
+        "El acero inoxidable es la opción indicada cuando el elevador se lava con frecuencia o trabaja en alimentación y farma, donde el acero al carbono se corroe. Se suministra cortada a medida con eslabón de unión."
+      ],
+      "en": [
+        "ISO 606 10B-1 single-strand stainless steel roller chain for Marobera bucket elevators. The extended pins, on one side of the chain, take the bucket directly with no intermediate fittings.",
+        "There are two versions depending on the elevator bucket: one for the 2L bucket and another for 5L, 7L and 10L buckets. This is the key detail for ordering the right chain.",
+        "Stainless steel is the right choice when the elevator is washed frequently or works in food and pharma, where carbon steel corrodes. Supplied cut to length with a connecting link."
+      ]
+    },
+    "applications": {
+      "es": ["Recambio de cadena en elevadores Marobera", "Líneas alimentarias y farmacéuticas", "Elevadores con lavado frecuente", "Ambientes húmedos"],
+      "en": ["Chain replacement in Marobera elevators", "Food and pharmaceutical lines", "Elevators with frequent wash-down", "Humid environments"]
+    },
+    "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores de cangilones Marobera", "en": "Marobera bucket elevators" } },
+      { "label": { "es": "Versiones", "en": "Versions" }, "value": { "es": "Para cangilón de 2L / Para cangilón de 5L, 7L y 10L", "en": "For 2L bucket / For 5L, 7L and 10L buckets" } },
+      { "label": { "es": "Norma", "en": "Standard" }, "value": "ISO 606 10B-1" },
+      { "label": { "es": "Paso", "en": "Pitch" }, "value": { "es": "15,875 mm (5/8\")", "en": "15.875 mm (5/8\")" } },
+      { "label": { "es": "Diámetro de rodillo", "en": "Roller diameter" }, "value": { "es": "10,16 mm", "en": "10.16 mm" } },
+      { "label": { "es": "Ancho interior", "en": "Inner width" }, "value": { "es": "9,65 mm", "en": "9.65 mm" } },
+      { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Acero inoxidable", "en": "Stainless steel" } },
+      { "label": { "es": "Bulones", "en": "Pins" }, "value": { "es": "Prolongados, a un lado", "en": "Extended, one side" } }
+    ],
+    "highlights": {
+      "es": ["Adaptada a elevadores de cangilones Marobera", "Versiones para cangilón de 2L o de 5L, 7L y 10L", "Resistente a la corrosión y al lavado", "Cortada a medida con eslabón de unión"],
+      "en": ["Adapted to Marobera bucket elevators", "Versions for 2L or for 5L, 7L and 10L buckets", "Resistant to corrosion and wash-down", "Cut to length with connecting link"]
+    },
+    "faq": [
+      {
+        "question": { "es": "¿Qué cadena inoxidable necesita mi elevador Marobera?", "en": "Which stainless chain does my Marobera elevator need?" },
+        "answer": {
+          "es": "Depende del cangilón. Si el elevador monta cangilón de 2L se pide la versión para 2L; si monta cangilón de 5L, 7L o 10L, la versión común para esas tres capacidades. Además se indica la longitud total en metros.",
+          "en": "It depends on the bucket. If the elevator runs 2L buckets, order the 2L version; if it runs 5L, 7L or 10L buckets, order the version shared by those three capacities. Also state the total length in metres."
+        }
+      },
+      {
+        "question": { "es": "¿Cuándo elegir cadena inoxidable en lugar de acero al carbono?", "en": "When should I choose stainless instead of carbon steel chain?" },
+        "answer": {
+          "es": "Cuando hay lavado con agua, humedad o requisitos higiénicos de alimentación o farma. En entornos secos, la cadena de acero al carbono realiza la misma función con menor coste.",
+          "en": "When there is water wash-down, humidity or food or pharma hygiene requirements. In dry environments, the carbon steel chain performs the same function at a lower cost."
+        }
+      },
+      {
+        "question": { "es": "¿Conviene cambiar los perfiles guía al sustituir la cadena?", "en": "Should the guide profiles be replaced along with the chain?" },
+        "answer": {
+          "es": "Conviene revisarlos en la misma parada. Un perfil guía con el canal desgastado desalinea la cadena nueva y acelera su desgaste.",
+          "en": "They should be inspected in the same stop. A guide profile with a worn channel misaligns the new chain and accelerates its wear."
+        }
+      }
+    ],
+    "related": ["cadena-elevador-marobera-10b-acero-carbono", "cangilon-calyon-natural-2l", "perfil-guia-cadena-elevador-marobera"],
+    "image": "/images/products/cadena-10b-bulones-prolongados-inox.webp",
+    "imageAlt": { "es": "Cadena 10B inoxidable con bulones prolongados para elevador de cangilones Marobera", "en": "10B stainless steel chain with extended pins for Marobera bucket elevator" },
+    "seo": {
+      "es": { "title": "Cadena para Elevador Marobera 10B Inox | Toromac", "description": "Cadena 10B inoxidable con bulones prolongados para elevadores de cangilones Marobera. Versiones para cangilón de 2L o de 5L, 7L y 10L. Solicite precio." },
+      "en": { "title": "Marobera Elevator Chain 10B Stainless Steel | Toromac", "description": "10B stainless chain with extended pins for Marobera bucket elevators. Versions for 2L or for 5L, 7L and 10L buckets. Request a price." }
+    }
+  },
+  {
+    "id": "cadena-elevador-marobera-10b-acero-carbono",
+    "slug": { "es": "cadena-elevador-marobera-10b-acero-carbono", "en": "marobera-elevator-chain-10b-carbon-steel" },
+    "category": "recambios-cangilones",
+    "brand": "Marobera",
+    "name": { "es": "Cadena para Elevador Marobera 10B Acero al Carbono", "en": "Marobera Elevator Chain 10B Carbon Steel" },
+    "shortDescription": {
+      "es": "Cadena de recambio 10B en acero al carbono con bulones prolongados, adaptada a elevadores de cangilones Marobera. Para líneas en entorno seco.",
+      "en": "10B carbon steel replacement chain with extended pins, adapted to Marobera bucket elevators. For lines in dry environments."
+    },
+    "longDescription": {
+      "es": [
+        "Cadena de rodillos simple ISO 606 10B-1 en acero al carbono para elevadores de cangilones Marobera. Los bulones prolongados sostienen el cangilón directamente sobre la cadena.",
+        "Se fabrica en dos versiones: para cangilón de 2L y para cangilones de 5L, 7L y 10L. Al solicitar presupuesto hay que indicar la capacidad del cangilón montado en el elevador.",
+        "Es la alternativa más económica a la versión inoxidable para elevadores Marobera que trabajan en seco y sin lavado con agua. Se suministra cortada a medida con eslabón de unión."
+      ],
+      "en": [
+        "ISO 606 10B-1 single-strand carbon steel roller chain for Marobera bucket elevators. The extended pins hold the bucket directly on the chain.",
+        "It comes in two versions: for the 2L bucket and for 5L, 7L and 10L buckets. When requesting a quote, state the capacity of the bucket fitted in the elevator.",
+        "It is the most economical alternative to the stainless version for Marobera elevators working dry and without water wash-down. Supplied cut to length with a connecting link."
+      ]
+    },
+    "applications": {
+      "es": ["Recambio de cadena en elevadores Marobera", "Producto seco: cereales, frutos secos, piensos", "Líneas sin limpieza con agua"],
+      "en": ["Chain replacement in Marobera elevators", "Dry product: cereals, nuts, feed", "Lines without water cleaning"]
+    },
+    "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores de cangilones Marobera", "en": "Marobera bucket elevators" } },
+      { "label": { "es": "Versiones", "en": "Versions" }, "value": { "es": "Para cangilón de 2L / Para cangilón de 5L, 7L y 10L", "en": "For 2L bucket / For 5L, 7L and 10L buckets" } },
+      { "label": { "es": "Norma", "en": "Standard" }, "value": "ISO 606 10B-1" },
+      { "label": { "es": "Paso", "en": "Pitch" }, "value": { "es": "15,875 mm (5/8\")", "en": "15.875 mm (5/8\")" } },
+      { "label": { "es": "Diámetro de rodillo", "en": "Roller diameter" }, "value": { "es": "10,16 mm", "en": "10.16 mm" } },
+      { "label": { "es": "Ancho interior", "en": "Inner width" }, "value": { "es": "9,65 mm", "en": "9.65 mm" } },
+      { "label": { "es": "Material", "en": "Material" }, "value": { "es": "Acero al carbono", "en": "Carbon steel" } },
+      { "label": { "es": "Bulones", "en": "Pins" }, "value": { "es": "Prolongados, a un lado", "en": "Extended, one side" } }
+    ],
+    "highlights": {
+      "es": ["Adaptada a elevadores de cangilones Marobera", "Versiones para cangilón de 2L o de 5L, 7L y 10L", "Opción más económica para entorno seco", "Cortada a medida con eslabón de unión"],
+      "en": ["Adapted to Marobera bucket elevators", "Versions for 2L or for 5L, 7L and 10L buckets", "Most economical option for dry environments", "Cut to length with connecting link"]
+    },
+    "faq": [
+      {
+        "question": { "es": "¿Esta cadena sirve para cualquier elevador de cangilones Marobera?", "en": "Does this chain fit any Marobera bucket elevator?" },
+        "answer": {
+          "es": "Sirve para los elevadores Marobera que trabajan con cadena 10B y bulones prolongados. Hay que elegir la versión según el cangilón: 2L, o bien 5L, 7L y 10L.",
+          "en": "It fits Marobera elevators running a 10B chain with extended pins. The version depends on the bucket: 2L, or 5L, 7L and 10L."
+        }
+      },
+      {
+        "question": { "es": "¿Cómo sé cuándo hay que cambiar la cadena del elevador?", "en": "How do I know when the elevator chain needs replacing?" },
+        "answer": {
+          "es": "Las señales habituales son el alargamiento de la cadena, el agotamiento del recorrido del tensor, los saltos sobre el piñón y la holgura visible entre bulón y casquillo.",
+          "en": "The usual signs are chain elongation, a tensioner at the end of its travel, jumping on the sprocket and visible play between pin and bushing."
+        }
+      },
+      {
+        "question": { "es": "¿Cómo se calcula la longitud de cadena que hay que pedir?", "en": "How is the chain length to order calculated?" },
+        "answer": {
+          "es": "Se mide el desarrollo completo de la cadena instalada o se cuentan los eslabones y se multiplican por el paso de 15,875 mm. Si el elevador lleva dos ramales de cadena, hay que pedir la longitud de ambos.",
+          "en": "Measure the full run of the installed chain, or count the links and multiply by the 15.875 mm pitch. If the elevator uses two chain strands, order the length of both."
+        }
+      }
+    ],
+    "related": ["cadena-elevador-marobera-10b-inox", "cangilon-calyon-natural-2l", "perfil-guia-cadena-elevador-marobera"],
+    "image": "/images/products/cadena-10b-bulones-prolongados-acero-carbono.webp",
+    "imageAlt": { "es": "Cadena 10B de acero al carbono con bulones prolongados para elevador de cangilones Marobera", "en": "10B carbon steel chain with extended pins for Marobera bucket elevator" },
+    "seo": {
+      "es": { "title": "Cadena Elevador Marobera 10B Acero al Carbono | Toromac", "description": "Cadena de recambio 10B en acero al carbono para elevadores de cangilones Marobera. Bulones prolongados, cortada a medida. Solicite precio." },
+      "en": { "title": "Marobera Elevator Chain 10B Carbon Steel | Toromac", "description": "10B carbon steel replacement chain for Marobera bucket elevators. Extended pins, cut to length. Request a price." }
+    }
+  },
+  {
+    "id": "perfil-guia-cadena-elevador-marobera",
+    "slug": { "es": "perfil-guia-cadena-elevador-marobera", "en": "marobera-elevator-chain-guide-profile" },
+    "category": "recambios-cangilones",
+    "brand": "Marobera",
+    "name": { "es": "Perfil Guía de Cadena para Elevador Marobera", "en": "Marobera Elevator Chain Guide Profile" },
+    "shortDescription": {
+      "es": "Perfil guía de recambio en UHMW-PE para la cadena 10B de los elevadores de cangilones Marobera. Baja fricción y alta resistencia al desgaste.",
+      "en": "UHMW-PE replacement guide profile for the 10B chain of Marobera bucket elevators. Low friction and high wear resistance."
+    },
+    "longDescription": {
+      "es": [
+        "Perfil guía mecanizado en polietileno de ultra alto peso molecular (UHMW-PE) con canal escalonado para el guiado de la cadena de rodillos 10B en elevadores de cangilones Marobera.",
+        "El material es autolubricante y de bajo coeficiente de fricción: la cadena desliza sin contacto metal con metal, con menos ruido y menos desgaste de rodillos y placas.",
+        "Es una pieza de desgaste. Lleva taladros avellanados para tornillería inoxidable y se suministra según la longitud de cada tramo del elevador."
+      ],
+      "en": [
+        "Guide profile machined in ultra-high molecular weight polyethylene (UHMW-PE) with a stepped channel for guiding the 10B roller chain in Marobera bucket elevators.",
+        "The material is self-lubricating with a low friction coefficient: the chain slides without metal-to-metal contact, with less noise and less wear on rollers and plates.",
+        "It is a wear part. It has countersunk holes for stainless fasteners and is supplied according to the length of each elevator section."
+      ]
+    },
+    "applications": {
+      "es": ["Recambio de guías en elevadores Marobera", "Tramos rectos de cadena 10B", "Líneas alimentarias sin lubricación"],
+      "en": ["Guide replacement in Marobera elevators", "Straight sections of 10B chain", "Food lines without lubrication"]
+    },
+    "specs": [
+      { "label": { "es": "Marca", "en": "Brand" }, "value": "Marobera" },
+      { "label": { "es": "Compatibilidad", "en": "Compatibility" }, "value": { "es": "Elevadores de cangilones Marobera", "en": "Marobera bucket elevators" } },
+      { "label": { "es": "Material", "en": "Material" }, "value": "UHMW-PE" },
+      { "label": { "es": "Cadena compatible", "en": "Compatible chain" }, "value": "10B-1" },
+      { "label": { "es": "Longitud", "en": "Length" }, "value": { "es": "Según tramo", "en": "To suit each section" } },
+      { "label": { "es": "Color", "en": "Colour" }, "value": { "es": "Verde", "en": "Green" } },
+      { "label": { "es": "Fijación", "en": "Fastening" }, "value": { "es": "Taladros avellanados", "en": "Countersunk holes" } }
+    ],
+    "highlights": {
+      "es": ["Adaptado a elevadores de cangilones Marobera", "Baja fricción, sin lubricación", "Reduce el ruido y el desgaste de la cadena", "Taladros avellanados para tornillería inoxidable"],
+      "en": ["Adapted to Marobera bucket elevators", "Low friction, no lubrication", "Reduces chain noise and wear", "Countersunk holes for stainless fasteners"]
+    },
+    "faq": [
+      {
+        "question": { "es": "¿Para qué cadena sirve este perfil guía?", "en": "Which chain is this guide profile for?" },
+        "answer": {
+          "es": "Para la cadena de rodillos 10B que montan los elevadores de cangilones Marobera, tanto en acero al carbono como en acero inoxidable.",
+          "en": "For the 10B roller chain used in Marobera bucket elevators, in both carbon steel and stainless steel."
+        }
+      },
+      {
+        "question": { "es": "¿Cuándo hay que sustituir el perfil guía?", "en": "When should the guide profile be replaced?" },
+        "answer": {
+          "es": "Cuando el canal presenta surcos, holgura lateral o pérdida de material que permite el contacto de la cadena con la estructura. Se revisa junto con la cadena en cada mantenimiento.",
+          "en": "When the channel shows grooves, side play or material loss that lets the chain touch the structure. It is inspected together with the chain at each maintenance."
+        }
+      },
+      {
+        "question": { "es": "¿Se puede cortar a medida?", "en": "Can it be cut to length?" },
+        "answer": {
+          "es": "Sí. El UHMW-PE se corta y se taladra con herramienta convencional, de modo que el perfil se ajusta en planta a la longitud de cada tramo.",
+          "en": "Yes. UHMW-PE can be cut and drilled with conventional tools, so the profile is adjusted on site to the length of each section."
+        }
+      }
+    ],
+    "related": ["cadena-elevador-marobera-10b-inox", "cadena-elevador-marobera-10b-acero-carbono", "cangilon-calyon-natural-5l"],
+    "image": "/images/products/perfil-guia-cadena-uhmw-pe.webp",
+    "imageAlt": { "es": "Perfil guía UHMW-PE verde para cadena 10B de elevador de cangilones Marobera", "en": "Green UHMW-PE guide profile for the 10B chain of a Marobera bucket elevator" },
+    "seo": {
+      "es": { "title": "Perfil Guía de Cadena para Elevador Marobera | Toromac", "description": "Perfil guía en UHMW-PE para la cadena 10B de elevadores de cangilones Marobera. Baja fricción y alta resistencia al desgaste. Solicite precio." },
+      "en": { "title": "Marobera Elevator Chain Guide Profile UHMW-PE | Toromac", "description": "UHMW-PE guide profile for the 10B chain of Marobera bucket elevators. Low friction and high wear resistance. Request a price." }
     }
   },
 

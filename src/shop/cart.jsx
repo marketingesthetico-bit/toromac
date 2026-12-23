@@ -1,5 +1,5 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { getShopProductById, lineTotals, SHIPPING, VAT } from './catalog';
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
+import { getShopProductById, hasValidOptions, lineTotals, SHIPPING, VAT } from './catalog';
 
 // Carrito de la tienda (VISTA PREVIA): vive en el navegador, sin backend.
 // Se guarda en localStorage para sobrevivir a recargas. El estado inicial es
@@ -20,29 +20,36 @@ export function CartProvider({ children }) {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [lastAdded, setLastAdded] = useState(null);
   const [shippingMethod, setShippingMethod] = useState('standard');
-  const loaded = useRef(false);
+  // Estado (no ref): evita guardar el carrito vacío inicial antes de leer el guardado.
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
     try {
       const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || 'null');
       if (saved?.lines) {
-        setLines(saved.lines.filter((l) => getShopProductById(l.id)));
+        // Descarta líneas de productos u opciones que ya no existen.
+        setLines(
+          saved.lines.filter((l) => {
+            const p = getShopProductById(l.id);
+            return p && hasValidOptions(p, l.options);
+          })
+        );
         if (saved.shippingMethod) setShippingMethod(saved.shippingMethod);
       }
     } catch {
       // almacenamiento no disponible: carrito solo en memoria
     }
-    loaded.current = true;
+    setLoaded(true);
   }, []);
 
   useEffect(() => {
-    if (!loaded.current) return;
+    if (!loaded) return;
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ lines, shippingMethod }));
     } catch {
       // ignorar
     }
-  }, [lines, shippingMethod]);
+  }, [loaded, lines, shippingMethod]);
 
   const add = useCallback((id, options, qty) => {
     const key = lineKey(id, options);
