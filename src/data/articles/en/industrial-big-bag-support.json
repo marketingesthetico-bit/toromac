@@ -1,0 +1,595 @@
+{
+  "id": "soporte-big-bag-industrial",
+  "slug": {
+    "es": "soporte-big-bag-industrial",
+    "en": "industrial-big-bag-support"
+  },
+  "publishedAt": "2026-12-24T08:02:03.194Z",
+  "updatedAt": "2026-12-24T08:02:03.194Z",
+  "author": "Equipo Toromac",
+  "category": "dosificacion",
+  "relatedProduct": "soporte-big-bags",
+  "title": {
+    "es": "Soporte big bag industrial: tipos, carga y selección",
+    "en": "Industrial big bag support: types, capacity and selection"
+  },
+  "metaDescription": {
+    "es": "Soporte big bag industrial: tipos, capacidad, materiales, descarga y criterios de selección con ejemplo de cálculo para plantas de alimentación, farma y química.",
+    "en": "Industrial big bag support: types, capacity, materials, discharge and selection criteria with a worked example for food, pharma and chemical plants."
+  },
+  "heroImage": "/images/products/soporte-big-bags.jpg",
+  "heroImageAlt": {
+    "es": "Soporte big bag industrial de acero con big bag suspendido sobre boca de descarga",
+    "en": "Industrial steel big bag support holding a suspended big bag above a discharge outlet"
+  },
+  "seo": {
+    "es": {
+      "title": "Soporte big bag industrial: tipos y selección",
+      "description": "Soporte big bag industrial: tipos, capacidad, materiales, descarga y criterios de selección con ejemplo de cálculo para alimentación, farma y química."
+    },
+    "en": {
+      "title": "Industrial big bag support: types and selection",
+      "description": "Industrial big bag support: types, capacity, materials, discharge and selection criteria with a worked example for food, pharma and chemical plants."
+    }
+  },
+  "content": {
+    "es": [
+      {
+        "type": "p",
+        "text": "Un soporte big bag industrial es una estructura, normalmente metálica, que mantiene suspendido un saco flexible a granel (FIBC) por sus asas o cintas de elevación para llenarlo, vaciarlo, pesarlo o dosificarlo sin apoyar el saco en el suelo. Parece un elemento sencillo, pero determina la seguridad del operario, la fluidez de la descarga, la limpieza del proceso y la repetibilidad de la dosificación. Un soporte infradimensionado, sin acceso para carretilla o con una geometría inadecuada para el producto provoca paros por puentes de material, derrames y, en el peor caso, colapso estructural. Este artículo recoge los tipos disponibles, los criterios de carga, los materiales, las configuraciones de descarga, los requisitos normativos y un método de selección con cálculo orientativo."
+      },
+      {
+        "type": "h2",
+        "text": "Qué es un soporte big bag y qué función cumple en planta"
+      },
+      {
+        "type": "p",
+        "text": "El soporte big bag, también denominado porta big bag, bastidor o estación de descarga, cumple cuatro funciones: suspensión, posicionamiento, contención y, en muchas configuraciones, interfaz con el proceso. La suspensión se resuelve con ganchos, barras o pasadores que sujetan las cuatro asas del saco. El posicionamiento alinea la boca inferior del big bag con el equipo receptor (tolva, dosificador, tornillo, mezcladora o reactor). La contención limita el movimiento lateral del saco cuando se vibra, se amasa o se golpea. La interfaz incluye conexiones estancas, guías de manga y sistemas de extracción de polvo."
+      },
+      {
+        "type": "p",
+        "text": "Los usos principales son tres. En descarga, el soporte permite vaciar el saco por gravedad hacia un equipo situado debajo. En llenado, mantiene el saco abierto y tenso bajo una boquilla de carga, a menudo sobre una plataforma de pesaje. En almacenamiento o filtrado, mantiene el saco en posición durante operaciones auxiliares como la dosificación por pérdida de peso o el tamizado de producto. Cada uso condiciona el diseño: la descarga exige altura libre, el llenado exige estabilidad y compatibilidad con báscula, y el almacenamiento exige apilabilidad o ahorro de espacio."
+      },
+      {
+        "type": "h2",
+        "text": "Tipos de soporte big bag industrial"
+      },
+      {
+        "type": "p",
+        "text": "La oferta se agrupa en familias según la geometría y el grado de integración con el proceso. La elección depende de la frecuencia de cambio de saco, del espacio disponible, de si el soporte es fijo o móvil y de si el producto fluye bien o requiere asistencia mecánica."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bastidor de cuatro postes con marco superior: es la configuración básica. Cuatro columnas verticales y un marco superior con ganchos o barras. El saco se eleva con carretilla y se engancha en el marco, o se coloca el saco en el suelo y se eleva el marco. Es robusto y de bajo mantenimiento.",
+          "Soporte de dos postes en voladizo o en C: deja un lateral libre para introducir el saco con carretilla elevadora o transpaleta. Reduce el tiempo de cambio, pero introduce momentos de flexión en la estructura que obligan a sobredimensionar la base y a anclarla.",
+          "Soporte con polipasto o carro de elevación integrado: incorpora un polipasto eléctrico o neumático sobre viga. Permite izar el saco sin carretilla, útil en salas blancas, entreplantas o zonas con restricción de tráfico.",
+          "Soporte con tolva o tanque inferior: integra una tolva de recepción bajo el saco. Contiene el producto, facilita la conexión a un transporte posterior y permite descargar en continuo mientras se cambia el saco.",
+          "Soporte desmontable o modular: marco y postes atornillados que se transportan en piezas y se reconfiguran para varias alturas o formatos de saco. Es adecuado para plantas con productos y formatos variables.",
+          "Soporte móvil sobre ruedas o transpaleta: se desplaza entre puestos de trabajo. Exige freno, base ancha y limitación de carga dinámica."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Existen además estaciones de descarga especializadas con marco de masaje o de sacudida, manga estanca con anillo de sujeción, válvula de pellizco o iris y extracción de polvo integrada. Se emplean cuando el producto es pulverulento, higroscópico o con riesgo de exposición del operario, como principios activos farmacéuticos, aditivos o pigmentos."
+      },
+      {
+        "type": "h2",
+        "text": "Capacidad de carga y dimensionado estructural"
+      },
+      {
+        "type": "p",
+        "text": "La capacidad nominal de un soporte debe expresarse como carga máxima de trabajo (SWL) del conjunto, no solo como peso del saco lleno. Los big bags estándar se fabrican para 500, 1000, 1500 o 2000 kg de carga nominal, con un factor de seguridad de 5:1 o 6:1 según el tipo de uso (uso único o reutilizable) conforme a la norma ISO 21898. El soporte no debe quedar por debajo de la capacidad del saco que va a alojar, y debe considerar las cargas añadidas: peso del saco vacío, producto adherido, equipos montados sobre el marco y acciones dinámicas."
+      },
+      {
+        "type": "p",
+        "text": "Las acciones dinámicas son la causa más frecuente de fallo. Un vibrador o un marco de masaje introduce un factor dinámico que, a efectos de cálculo orientativo, se sitúa entre 1,3 y 2,0 sobre la carga estática. El enganche brusco con carretilla, el balanceo del saco o el impacto al soltar el producto también generan picos. Además, en soportes en voladizo, el momento de vuelco sobre la base depende del brazo de carga y exige anclaje al suelo o contrapeso calculado."
+      },
+      {
+        "type": "p",
+        "text": "Las dimensiones del saco también condicionan el diseño. Un big bag de 1000 kg suele medir entre 900 x 900 mm y 1000 x 1000 mm en planta, con alturas de 1000 a 1800 mm según la densidad del producto. La luz libre entre postes debe superar la anchura del saco lleno, que se hincha lateralmente, normalmente entre 50 y 100 mm adicionales por lado. La altura libre bajo el soporte debe sumar la altura del saco vacío elevado, la manga de descarga y el equipo receptor."
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: especifique la capacidad del soporte como mínimo 1,5 veces la carga nominal del saco si va a emplear vibración o masaje, y 1,25 veces si solo hay maniobra con carretilla. Confirme siempre que el fabricante certifica la carga por poste y por marco, no solo la total."
+      },
+      {
+        "type": "h2",
+        "text": "Materiales y acabados: acero al carbono, galvanizado e inoxidable"
+      },
+      {
+        "type": "p",
+        "text": "El material depende del producto, del ambiente y del nivel de higiene exigido. En entornos secos y no corrosivos, el acero al carbono S235JR o S275JR con pintura epoxi o poliuretano es suficiente y económico. En naves con humedad, exteriores o atmósferas con vapores ligeros, el galvanizado en caliente según UNE-EN ISO 1461 protege la estructura durante años sin mantenimiento. Una limitación del galvanizado es que su superficie es rugosa y no resulta adecuada para zonas con requisitos de limpieza estrictos."
+      },
+      {
+        "type": "p",
+        "text": "En alimentación, farmacia y cosmética se emplea acero inoxidable AISI 304 y, cuando hay cloruros, ácidos o productos de limpieza agresivos, AISI 316L. Se exigen soldaduras continuas, esquinas redondeadas, ausencia de zonas de acumulación, perfiles cerrados con tapones y acabado superficial con rugosidad controlada, habitualmente Ra de 0,8 a 1,6 micras en superficies de contacto o próximas al producto. Los materiales en contacto con el alimento deben cumplir el Reglamento (CE) 1935/2004 y, en su caso, el Reglamento (UE) 10/2011 para plásticos. Los diseños higiénicos se alinean con los criterios de EN 1672-2 y EN ISO 14159."
+      },
+      {
+        "type": "p",
+        "text": "La tornillería debe ser de la misma calidad que la estructura para evitar par galvánico. En soportes desmontables, los pasadores y ganchos de suspensión son los puntos de mayor desgaste y deben poder inspeccionarse y sustituirse. En entornos con riesgo de atmósfera explosiva, además, hay que considerar la puesta a tierra de la estructura y del saco antiestático."
+      },
+      {
+        "type": "h2",
+        "text": "Comparativa técnica de configuraciones"
+      },
+      {
+        "type": "p",
+        "text": "La siguiente tabla resume los rasgos de las configuraciones más habituales. Los valores son orientativos y deben confirmarse con el fabricante según el proyecto concreto."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Configuración",
+          "Carga típica (kg)",
+          "Uso principal",
+          "Cambio de saco",
+          "Limitación principal"
+        ],
+        "rows": [
+          [
+            "Cuatro postes con marco superior",
+            "500 - 2000",
+            "Descarga y llenado básicos",
+            "Carretilla o puente grúa",
+            "Acceso por una cara si hay tolva"
+          ],
+          [
+            "Dos postes en voladizo",
+            "500 - 1500",
+            "Cambio rápido con carretilla",
+            "Carretilla lateral",
+            "Momento de vuelco, requiere anclaje"
+          ],
+          [
+            "Con polipasto integrado",
+            "500 - 2000",
+            "Salas con poco tráfico, entreplantas",
+            "Polipasto eléctrico",
+            "Mayor altura y coste, mantenimiento del polipasto"
+          ],
+          [
+            "Con tolva inferior",
+            "500 - 1500",
+            "Descarga a transporte o dosificador",
+            "Carretilla o polipasto",
+            "Mayor volumen y limpieza más compleja"
+          ],
+          [
+            "Desmontable galvanizado",
+            "500 - 1000",
+            "Plantas con formatos variables",
+            "Carretilla",
+            "Rigidez menor si no se atornilla con par controlado"
+          ],
+          [
+            "Estación inox con manga y extracción",
+            "500 - 1500",
+            "Producto pulverulento, farma y alimentación",
+            "Polipasto o carretilla",
+            "Coste elevado, exige sistema de aspiración"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Configuraciones de descarga: boca, manga, válvula y asistencia al flujo"
+      },
+      {
+        "type": "p",
+        "text": "El soporte solo resuelve una parte de la descarga; el resto depende de la interfaz saco-equipo. El big bag puede tener falda de descarga (spout) con cierre de cordón, boca completamente abierta o fondo plano con costuras para corte. La manga se conecta al equipo receptor mediante anillos de apriete, bridas o cuellos neumáticos. Para evitar emisión de polvo, la conexión debe ser estanca y, cuando proceda, contar con extracción localizada que mantenga una ligera depresión en la zona de descarga."
+      },
+      {
+        "type": "p",
+        "text": "Los productos que no fluyen bien (azúcares, almidones, harinas, polvos finos, productos higroscópicos) forman puentes y tubos de rata en el interior del saco. Para corregirlo se emplean varias soluciones: marcos de masaje con palas que presionan alternativamente las caras del saco, barras de aplastamiento o de sacudida, y vibradores de baja frecuencia. El soporte debe estar previsto para estas acciones desde el diseño, no añadidas a posteriori, porque modifican las cargas y exigen aislamiento antivibratorio respecto al equipo receptor, normalmente mediante manga flexible."
+      },
+      {
+        "type": "p",
+        "text": "Cuando la descarga alimenta un dosificador, la manga flexible y la báscula influyen en la precisión. Si el soporte forma parte de un sistema de dosificación por pérdida de peso, la estructura se apoya en células de carga y el contacto de la manga con elementos fijos introduce errores. En ese caso se utilizan conexiones flexibles con mínima rigidez y se calibra el sistema con el saco montado."
+      },
+      {
+        "type": "h2",
+        "text": "Llenado de big bags con soporte: pesaje, compactación y desaireación"
+      },
+      {
+        "type": "p",
+        "text": "En llenado, el soporte mantiene el saco abierto, centrado bajo la boquilla y a la altura adecuada. Se emplean cuatro ganchos con tensión regulable y, en muchas instalaciones, una plataforma de pesaje con células de carga que corta el flujo al alcanzar el peso objetivo. La precisión típica de llenado con célula de carga es de ±0,1 a ±0,25 % del peso objetivo según el producto y el caudal."
+      },
+      {
+        "type": "p",
+        "text": "La estabilidad del saco lleno depende de la compactación y la desaireación. Productos pulverulentos con alta retención de aire dan sacos blandos que se deforman y son difíciles de apilar. Una mesa vibrante o un sistema de desaireación por vacío bajo la plataforma mejora la densidad de llenado hasta un 10 a 20 % en algunos productos y reduce la altura del saco. Si el soporte está preparado para ello, el saco queda más uniforme, lo que facilita el transporte y el almacenaje."
+      },
+      {
+        "type": "p",
+        "text": "Los sistemas de llenado en sectores regulados añaden manga con cierre estanco, extracción de polvo y, en producto sensible, atmósfera inerte con nitrógeno. El soporte debe permitir la conexión de estos elementos sin forzar la geometría ni crear puntos de acumulación de producto."
+      },
+      {
+        "type": "h2",
+        "text": "Seguridad, normativa y riesgos operativos"
+      },
+      {
+        "type": "p",
+        "text": "Un soporte big bag se considera máquina o cuasi-máquina según su grado de integración. Debe cumplir la Directiva de Máquinas 2006/42/CE (y el Reglamento (UE) 2023/1230 que la sustituirá a partir de enero de 2027), con análisis de riesgos conforme a EN ISO 12100. Si incluye polipasto, se aplican además los requisitos de elevación de la serie EN 14492 y la verificación de los elementos de suspensión. En zonas con polvo combustible o disolventes, el equipo debe ajustarse a la Directiva ATEX 2014/34/UE y a la clasificación de zona de la planta."
+      },
+      {
+        "type": "p",
+        "text": "Los riesgos más habituales en operación son caída del saco por desenganche de asas, atrapamiento durante el ajuste del marco, exposición a polvo al abrir la manga, carga electrostática y vuelco del soporte por desplazamiento de la carga. Las medidas de mitigación incluyen ganchos con seguro, enclavamientos, barreras físicas, extracción localizada, puesta a tierra y señalización de capacidad máxima. Debe verificarse que los sacos utilizados disponen de asas con la resistencia adecuada y que no están dañados, y que los sacos antiestáticos (tipos B, C o D según IEC 61340-4-4) se usan cuando la zona lo exige."
+      },
+      {
+        "type": "callout",
+        "text": "Regla práctica: antes de cada uso, compruebe que las cuatro asas del saco están enganchadas con tensión uniforme y que ninguna presenta cortes, deshilachados o degradación por UV. Un solo asa cargada de forma desigual puede superar el 50 % de la carga del saco."
+      },
+      {
+        "type": "h2",
+        "text": "Criterios de selección y ejemplo de cálculo"
+      },
+      {
+        "type": "p",
+        "text": "El proceso de selección parte de siete datos: formato y carga nominal del saco, densidad aparente y fluidez del producto, caudal de descarga requerido, frecuencia de cambio de saco, medio de manipulación (carretilla, grúa, polipasto), ambiente de instalación y requisitos de higiene o ATEX. Con ellos se define la geometría, la capacidad, el material y la interfaz de descarga."
+      },
+      {
+        "type": "p",
+        "text": "Ejemplo orientativo. Un saco de 1000 kg con producto de densidad aparente 0,6 t/m³ ocupa 1,67 m³; con sección de 0,9 x 0,9 m, su altura aproximada llena es de 2,06 m si se llena por completo, por lo que en la práctica se emplea un formato de 1,1 x 1,1 m con altura de 1,4 m. Se prevé vibrador para evitar puentes, con factor dinámico 1,5. La carga de cálculo es 1000 kg x 1,5 = 1500 kg, más 15 kg del saco, el marco y el vibrador, hasta 1515 kg, redondeable a 1600 kg. Repartida entre cuatro postes, resulta una carga axial de unos 400 kg por poste, que debe verificarse a pandeo con la altura real de los postes y la rigidez de la unión con la base."
+      },
+      {
+        "type": "p",
+        "text": "Para el caudal: si el dosificador aguas abajo consume 20 kg/min, un saco de 1000 kg se vacía en 50 minutos. Con un cambio de saco de 5 minutos, el soporte único obliga a una parada de proceso del 9 % del tiempo. Si la línea no admite paradas, se opta por dos soportes en paralelo o un soporte con tolva intermedia de al menos 100 kg, equivalente a 5 minutos de consumo, que cubra la maniobra de cambio."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Defina la carga de cálculo con el factor dinámico del sistema de asistencia al flujo.",
+          "Verifique la altura libre sumando saco elevado, manga, conexión y equipo receptor.",
+          "Confirme el acceso de la carretilla y el radio de giro en planta.",
+          "Seleccione acabado y material según producto, limpieza y ambiente.",
+          "Prevea el anclaje al suelo en soportes en voladizo o con vibración.",
+          "Valore la integración con célula de carga si hay dosificación gravimétrica."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Instalación, mantenimiento e inspección periódica"
+      },
+      {
+        "type": "p",
+        "text": "La instalación comienza por una base nivelada y con capacidad portante suficiente. Los soportes con vibración o en voladizo se anclan con tacos químicos o mecánicos según el fabricante, con par de apriete verificado. Las uniones atornilladas se revisan tras las primeras 50 horas de funcionamiento y después con una periodicidad que depende de la intensidad de uso, normalmente trimestral. En soportes con polipasto, la verificación del polipasto y de sus elementos de carga se realiza conforme al manual y a la normativa de elevación aplicable."
+      },
+      {
+        "type": "p",
+        "text": "El mantenimiento preventivo incluye inspección visual de soldaduras, deformaciones en postes y marco, estado de ganchos y pasadores, juego en articulaciones, estado de la protección anticorrosión y limpieza. En entornos higiénicos se añade el control de residuos de producto en zonas de difícil acceso y la verificación de juntas y mangas. Se recomienda registrar las inspecciones y la sustitución de piezas de desgaste, en especial ganchos, bulones y elementos de seguridad."
+      },
+      {
+        "type": "h2",
+        "text": "Integración en línea y especificación con Toromac"
+      },
+      {
+        "type": "p",
+        "text": "El soporte big bag raramente funciona de forma aislada. Alimenta transportadores de tornillo, elevadores de cangilones, sistemas neumáticos, mezcladoras, tamices o dosificadores, y la compatibilidad geométrica y de flujo entre ellos define el rendimiento global. Un diseño coordinado evita adaptaciones posteriores, reduce las emisiones de polvo y asegura que el caudal real coincida con el de proyecto."
+      },
+      {
+        "type": "p",
+        "text": "Toromac diseña y fabrica soportes big bag a medida en acero al carbono, galvanizado e inoxidable AISI 304 y 316L, con configuraciones de cuatro postes, voladizo, polipasto o tolva, y con opciones de manga estanca, vibración, masaje y célula de carga. Si desea definir un soporte adecuado a su producto y a su línea, consulte la ficha del soporte big bags de Toromac y envíe los datos de saco, producto y caudal para recibir una propuesta técnica ajustada."
+      }
+    ],
+    "en": [
+      {
+        "type": "p",
+        "text": "An industrial big bag support is a structure, usually metallic, that keeps a flexible intermediate bulk container (FIBC) suspended by its lifting loops so that it can be filled, emptied, weighed or dosed without resting on the floor. It looks like a simple item, but it determines operator safety, discharge flow, process cleanliness and dosing repeatability. An undersized support, one without forklift access, or one whose geometry does not suit the product causes downtime from bridging, spillage and, in the worst case, structural collapse. This article covers the available types, load criteria, materials, discharge configurations, regulatory requirements and a selection method with an indicative calculation."
+      },
+      {
+        "type": "h2",
+        "text": "What a big bag support is and its role in the plant"
+      },
+      {
+        "type": "p",
+        "text": "The big bag support, also called a big bag frame, rack or discharge station, performs four functions: suspension, positioning, containment and, in many configurations, process interface. Suspension is achieved with hooks, bars or pins that hold the four lifting loops. Positioning aligns the bottom outlet of the bag with the receiving equipment (hopper, feeder, screw conveyor, mixer or reactor). Containment limits lateral movement when the bag is vibrated, massaged or struck. The interface covers sealed connections, spout guides and dust extraction."
+      },
+      {
+        "type": "p",
+        "text": "There are three main uses. In discharge, the support allows the bag to empty by gravity into equipment below. In filling, it keeps the bag open and taut under a filling spout, often on a weighing platform. In storage or auxiliary operations, it holds the bag in position during loss-in-weight dosing or product sieving. Each use shapes the design: discharge requires free height, filling requires stability and scale compatibility, and storage requires stackability or space savings."
+      },
+      {
+        "type": "h2",
+        "text": "Types of industrial big bag support"
+      },
+      {
+        "type": "p",
+        "text": "The market groups into families according to geometry and degree of process integration. The choice depends on bag change frequency, available space, whether the support is fixed or mobile, and whether the product flows freely or needs mechanical assistance."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Four-post frame with top frame: the basic configuration. Four vertical columns and a top frame with hooks or bars. The bag is lifted by forklift and hooked onto the frame, or placed on the floor while the frame is raised. It is robust and low maintenance.",
+          "Two-post cantilever or C-type support: leaves one side free so that a forklift or pallet truck can introduce the bag. It shortens changeover time but introduces bending moments that require an oversized base and anchoring.",
+          "Support with integrated hoist or lifting trolley: incorporates an electric or pneumatic hoist on a beam. It lifts the bag without a forklift, which is useful in clean rooms, mezzanines or areas with traffic restrictions.",
+          "Support with lower hopper or tank: integrates a receiving hopper under the bag. It contains the product, eases connection to downstream conveying and allows continuous discharge while the bag is changed.",
+          "Demountable or modular support: bolted frame and posts that ship in pieces and can be reconfigured for different heights or bag formats. Suitable for plants with variable products and formats.",
+          "Mobile support on wheels or pallet truck: moves between work stations. It requires brakes, a wide base and limited dynamic load."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Specialised discharge stations also exist, with massage or shaker frames, sealed spout with clamping ring, pinch or iris valve and integrated dust extraction. They are used when the product is powdery, hygroscopic or poses an operator exposure risk, such as pharmaceutical active ingredients, additives or pigments."
+      },
+      {
+        "type": "h2",
+        "text": "Load capacity and structural sizing"
+      },
+      {
+        "type": "p",
+        "text": "Support capacity should be stated as the safe working load (SWL) of the whole assembly, not just the weight of the filled bag. Standard big bags are made for 500, 1000, 1500 or 2000 kg nominal load, with a safety factor of 5:1 or 6:1 depending on use (single-trip or reusable) under ISO 21898. The support must not fall below the capacity of the bag it holds and must account for added loads: empty bag weight, adhered product, equipment mounted on the frame and dynamic actions."
+      },
+      {
+        "type": "p",
+        "text": "Dynamic actions are the most frequent cause of failure. A vibrator or massage frame introduces a dynamic factor that, for indicative calculation, ranges from 1.3 to 2.0 over the static load. Abrupt forklift hooking, bag swinging or impact when product releases also produce peaks. In cantilever supports, the overturning moment on the base depends on the load arm and requires floor anchoring or a calculated counterweight."
+      },
+      {
+        "type": "p",
+        "text": "Bag dimensions also shape the design. A 1000 kg big bag usually measures between 900 x 900 mm and 1000 x 1000 mm in plan, with heights from 1000 to 1800 mm depending on product density. The clear span between posts must exceed the width of the filled bag, which bulges laterally by typically 50 to 100 mm per side. Clear height under the support must add the lifted empty bag height, the discharge spout and the receiving equipment."
+      },
+      {
+        "type": "callout",
+        "text": "Practical rule: specify support capacity at no less than 1.5 times the nominal bag load if vibration or massage will be used, and 1.25 times if only forklift handling is involved. Always confirm that the manufacturer certifies load per post and per frame, not only the total."
+      },
+      {
+        "type": "h2",
+        "text": "Materials and finishes: carbon steel, galvanised and stainless"
+      },
+      {
+        "type": "p",
+        "text": "Material depends on the product, the environment and the required hygiene level. In dry, non-corrosive settings, S235JR or S275JR carbon steel with epoxy or polyurethane paint is sufficient and economical. In humid buildings, outdoors or in atmospheres with light vapours, hot-dip galvanising to EN ISO 1461 protects the structure for years without maintenance. One limitation of galvanising is its rough surface, which is unsuitable for areas with strict cleanliness requirements."
+      },
+      {
+        "type": "p",
+        "text": "In food, pharmaceutical and cosmetic applications, AISI 304 stainless steel is used and, where chlorides, acids or aggressive cleaning agents are present, AISI 316L. Requirements include continuous welds, rounded corners, no accumulation zones, closed profiles with end caps and a controlled surface finish, typically Ra 0.8 to 1.6 micrometres on contact or near-contact surfaces. Food-contact materials must comply with Regulation (EC) 1935/2004 and, where applicable, Regulation (EU) 10/2011 for plastics. Hygienic designs follow the criteria of EN 1672-2 and EN ISO 14159."
+      },
+      {
+        "type": "p",
+        "text": "Fasteners should match the structure grade to avoid galvanic coupling. In demountable supports, suspension pins and hooks are the highest-wear points and must be inspectable and replaceable. In environments with explosive atmosphere risk, earthing of the structure and the use of antistatic bags must also be considered."
+      },
+      {
+        "type": "h2",
+        "text": "Technical comparison of configurations"
+      },
+      {
+        "type": "p",
+        "text": "The following table summarises the features of the most common configurations. Values are indicative and must be confirmed with the manufacturer for the specific project."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Configuration",
+          "Typical load (kg)",
+          "Main use",
+          "Bag change",
+          "Main limitation"
+        ],
+        "rows": [
+          [
+            "Four-post with top frame",
+            "500 - 2000",
+            "Basic discharge and filling",
+            "Forklift or overhead crane",
+            "Single-side access if hopper fitted"
+          ],
+          [
+            "Two-post cantilever",
+            "500 - 1500",
+            "Fast change with forklift",
+            "Side forklift entry",
+            "Overturning moment, requires anchoring"
+          ],
+          [
+            "With integrated hoist",
+            "500 - 2000",
+            "Low-traffic rooms, mezzanines",
+            "Electric hoist",
+            "Greater height and cost, hoist maintenance"
+          ],
+          [
+            "With lower hopper",
+            "500 - 1500",
+            "Discharge to conveyor or feeder",
+            "Forklift or hoist",
+            "Larger volume, harder cleaning"
+          ],
+          [
+            "Demountable galvanised",
+            "500 - 1000",
+            "Plants with variable formats",
+            "Forklift",
+            "Lower stiffness unless bolted to controlled torque"
+          ],
+          [
+            "Stainless station with spout and extraction",
+            "500 - 1500",
+            "Powdery product, pharma and food",
+            "Hoist or forklift",
+            "High cost, needs dust extraction system"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Discharge configurations: outlet, spout, valve and flow assistance"
+      },
+      {
+        "type": "p",
+        "text": "The support solves only part of the discharge; the rest depends on the bag-to-equipment interface. The big bag may have a discharge spout with drawstring closure, a fully open top or a flat bottom with seams for cutting. The spout connects to the receiving equipment through clamping rings, flanges or pneumatic collars. To prevent dust emission, the connection must be sealed and, where relevant, include local extraction that keeps a slight negative pressure at the discharge zone."
+      },
+      {
+        "type": "p",
+        "text": "Products with poor flow (sugars, starches, flours, fine powders, hygroscopic products) form bridges and rat-holes inside the bag. Several solutions correct this: massage frames with paddles that alternately press the bag faces, squeeze or shaker bars, and low-frequency vibrators. The support must be designed for these actions from the start, not retrofitted, because they modify loads and require vibration isolation from the receiving equipment, typically through a flexible spout."
+      },
+      {
+        "type": "p",
+        "text": "When discharge feeds a feeder, the flexible spout and scale affect accuracy. If the support is part of a loss-in-weight system, the structure rests on load cells and contact between the spout and fixed elements introduces errors. In that case, low-stiffness flexible connections are used and the system is calibrated with the bag mounted."
+      },
+      {
+        "type": "h2",
+        "text": "Filling big bags with a support: weighing, compaction and deaeration"
+      },
+      {
+        "type": "p",
+        "text": "In filling, the support keeps the bag open, centred under the spout and at the right height. Four hooks with adjustable tension are used and, in many installations, a weighing platform with load cells that cuts the flow at target weight. Typical filling accuracy with load cells is ±0.1 to ±0.25 % of target weight depending on product and flow rate."
+      },
+      {
+        "type": "p",
+        "text": "Filled bag stability depends on compaction and deaeration. Powders with high air retention give soft bags that deform and are hard to stack. A vibrating table or a vacuum deaeration system under the platform can improve fill density by 10 to 20 % in some products and reduces bag height. If the support is prepared for it, the bag is more uniform, which eases transport and storage."
+      },
+      {
+        "type": "p",
+        "text": "Filling systems in regulated sectors add a sealed spout, dust extraction and, for sensitive product, inert nitrogen atmosphere. The support must allow these elements to be connected without forcing the geometry or creating product accumulation points."
+      },
+      {
+        "type": "h2",
+        "text": "Safety, regulations and operating risks"
+      },
+      {
+        "type": "p",
+        "text": "A big bag support is considered a machine or partly completed machine depending on its level of integration. It must comply with the Machinery Directive 2006/42/EC (and Regulation (EU) 2023/1230, which replaces it from January 2027), with risk assessment under EN ISO 12100. If it includes a hoist, lifting requirements such as the EN 14492 series and verification of suspension elements also apply. In areas with combustible dust or solvents, equipment must meet ATEX Directive 2014/34/EU and the plant zone classification."
+      },
+      {
+        "type": "p",
+        "text": "The most common operating risks are bag drop from loop disengagement, entrapment during frame adjustment, dust exposure when opening the spout, electrostatic charge and support tipping due to load shift. Mitigation measures include hooks with safety latches, interlocks, physical barriers, local extraction, earthing and maximum capacity signage. Verify that the bags used have loops of adequate strength and are not damaged, and that antistatic bags (types B, C or D per IEC 61340-4-4) are used when the area requires it."
+      },
+      {
+        "type": "callout",
+        "text": "Practical rule: before each use, check that all four bag loops are hooked with even tension and that none shows cuts, fraying or UV degradation. A single unevenly loaded loop can carry more than 50 % of the bag load."
+      },
+      {
+        "type": "h2",
+        "text": "Selection criteria and worked example"
+      },
+      {
+        "type": "p",
+        "text": "Selection starts from seven data points: bag format and nominal load, bulk density and flowability of the product, required discharge rate, bag change frequency, handling means (forklift, crane, hoist), installation environment and hygiene or ATEX requirements. These define geometry, capacity, material and discharge interface."
+      },
+      {
+        "type": "p",
+        "text": "Indicative example. A 1000 kg bag with product of bulk density 0.6 t/m³ occupies 1.67 m³; with a 0.9 x 0.9 m section its filled height would be about 2.06 m, so in practice a 1.1 x 1.1 m format with 1.4 m height is used. A vibrator is planned to avoid bridging, with a dynamic factor of 1.5. The design load is 1000 kg x 1.5 = 1500 kg, plus 15 kg for bag, frame and vibrator, giving 1515 kg, rounded to 1600 kg. Shared among four posts, the axial load is about 400 kg per post, to be checked for buckling at the actual post height and base connection stiffness."
+      },
+      {
+        "type": "p",
+        "text": "For flow rate: if the downstream feeder consumes 20 kg/min, a 1000 kg bag empties in 50 minutes. With a 5-minute bag change, a single support causes a process stoppage of 9 % of the time. If the line cannot stop, two supports in parallel or a support with an intermediate hopper of at least 100 kg, equal to 5 minutes of consumption, is chosen to cover the changeover."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Define the design load with the dynamic factor of the flow assistance system.",
+          "Verify clear height by adding lifted bag, spout, connection and receiving equipment.",
+          "Confirm forklift access and turning radius on the plant floor.",
+          "Select finish and material according to product, cleaning and environment.",
+          "Provide floor anchoring for cantilever or vibrated supports.",
+          "Assess load cell integration if gravimetric dosing is involved."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Installation, maintenance and periodic inspection"
+      },
+      {
+        "type": "p",
+        "text": "Installation starts with a level base of sufficient bearing capacity. Supports with vibration or cantilever design are anchored with chemical or mechanical anchors according to the manufacturer, with verified tightening torque. Bolted joints are checked after the first 50 operating hours and then at an interval that depends on usage intensity, normally quarterly. On supports with a hoist, hoist verification and its load-bearing elements follow the manual and the applicable lifting regulations."
+      },
+      {
+        "type": "p",
+        "text": "Preventive maintenance includes visual inspection of welds, deformation of posts and frame, condition of hooks and pins, play in articulations, state of corrosion protection and cleaning. In hygienic environments, it adds control of product residue in hard-to-reach areas and verification of seals and spouts. Inspections and replacement of wear parts, especially hooks, pins and safety elements, should be recorded."
+      },
+      {
+        "type": "h2",
+        "text": "Line integration and specification with Toromac"
+      },
+      {
+        "type": "p",
+        "text": "The big bag support rarely works in isolation. It feeds screw conveyors, bucket elevators, pneumatic systems, mixers, sieves or feeders, and the geometric and flow compatibility between them defines overall performance. A coordinated design avoids later adaptations, reduces dust emissions and ensures that actual flow rate matches the design value."
+      },
+      {
+        "type": "p",
+        "text": "Toromac designs and manufactures custom big bag supports in carbon steel, galvanised steel and AISI 304 and 316L stainless steel, with four-post, cantilever, hoist or hopper configurations, and with options for sealed spout, vibration, massage and load cell. To define a support suited to your product and line, consult the Toromac big bag support product page and send the bag, product and flow rate data to receive an adjusted technical proposal."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": {
+        "es": "¿Qué capacidad debe tener un soporte para big bag de 1000 kg?",
+        "en": "What capacity should a support for a 1000 kg big bag have?"
+      },
+      "answer": {
+        "es": "Como mínimo debe soportar 1000 kg más el peso del saco y los equipos montados, pero en la práctica se especifica con margen. Si solo hay maniobra con carretilla, se recomienda 1,25 veces la carga nominal, es decir, unos 1250 kg. Si se emplea vibrador o marco de masaje, el factor aconsejable es 1,5 o superior, lo que lleva a 1500 kg o más. Solicite al fabricante la carga por poste y por marco, y verifique que la estructura está calculada a pandeo y que la base admite el momento de vuelco en configuraciones en voladizo.",
+        "en": "It must carry at least 1000 kg plus the weight of the bag and mounted equipment, but in practice it is specified with margin. If only forklift handling is involved, 1.25 times the nominal load is recommended, about 1250 kg. If a vibrator or massage frame is used, a factor of 1.5 or higher is advisable, giving 1500 kg or more. Ask the manufacturer for load per post and per frame, and verify that the structure is calculated for buckling and that the base withstands the overturning moment in cantilever configurations."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cuándo conviene un soporte de acero inoxidable frente a uno galvanizado?",
+        "en": "When is a stainless steel support preferable to a galvanised one?"
+      },
+      "answer": {
+        "es": "El acero inoxidable es preferible cuando existen requisitos de higiene (alimentación, farmacia, cosmética), cuando el producto es corrosivo o cuando la limpieza se realiza con agua a presión y productos químicos. El AISI 304 sirve para la mayoría de usos alimentarios y el AISI 316L para ambientes con cloruros o ácidos. El galvanizado en caliente es adecuado para productos no sensibles, almacenes, exteriores y entornos húmedos sin requisitos sanitarios, con menor coste inicial. Su superficie rugosa dificulta la limpieza y no es recomendable en contacto o proximidad con producto regulado.",
+        "en": "Stainless steel is preferable when hygiene requirements apply (food, pharmaceutical, cosmetics), when the product is corrosive or when cleaning uses pressure water and chemicals. AISI 304 suits most food uses and AISI 316L suits environments with chlorides or acids. Hot-dip galvanising is appropriate for non-sensitive products, warehouses, outdoor and humid environments without sanitary requirements, at lower initial cost. Its rough surface hinders cleaning and is not recommended in contact with or near regulated product."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Cómo se evita que el producto forme puentes dentro del big bag?",
+        "en": "How can product bridging inside the big bag be avoided?"
+      },
+      "answer": {
+        "es": "Se combinan medidas de producto, saco y soporte. En el saco, se pueden usar formatos con deflectores internos o faldones adecuados al diámetro de descarga. En el soporte, se instalan marcos de masaje, barras de sacudida o vibradores de baja frecuencia, diseñados con el factor dinámico correspondiente. La boca de descarga debe tener un diámetro suficiente, normalmente superior a 200 mm en polvos cohesivos. También ayuda estirar el saco con tensión regular y controlar la humedad del producto. La solución debe validarse con ensayos del producto real.",
+        "en": "Product, bag and support measures are combined. In the bag, formats with internal baffles or spouts matched to discharge diameter can be used. In the support, massage frames, shaker bars or low-frequency vibrators are installed, designed with the corresponding dynamic factor. The discharge outlet must have sufficient diameter, normally above 200 mm for cohesive powders. Stretching the bag with even tension and controlling product moisture also helps. The solution should be validated with tests on the actual product."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Qué normativa aplica a un soporte big bag industrial?",
+        "en": "Which regulations apply to an industrial big bag support?"
+      },
+      "answer": {
+        "es": "Con carácter general aplica la Directiva de Máquinas 2006/42/CE y el análisis de riesgos según EN ISO 12100. Si incorpora polipasto, se añaden requisitos de elevación y verificación de elementos de carga. En atmósferas con polvo combustible o disolventes, aplica la Directiva ATEX 2014/34/UE. Para contacto con alimentos, el Reglamento (CE) 1935/2004 y criterios de diseño higiénico de EN 1672-2 y EN ISO 14159. Los sacos deben cumplir ISO 21898 y, si son antiestáticos, IEC 61340-4-4. Conserve la declaración de conformidad y el manual.",
+        "en": "In general, the Machinery Directive 2006/42/EC and risk assessment under EN ISO 12100 apply. If it includes a hoist, lifting requirements and load-bearing element verification are added. In atmospheres with combustible dust or solvents, ATEX Directive 2014/34/EU applies. For food contact, Regulation (EC) 1935/2004 and hygienic design criteria from EN 1672-2 and EN ISO 14159. Bags must meet ISO 21898 and, if antistatic, IEC 61340-4-4. Keep the declaration of conformity and the manual on file."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Se puede integrar un soporte big bag con dosificación por pérdida de peso?",
+        "en": "Can a big bag support be integrated with loss-in-weight dosing?"
+      },
+      "answer": {
+        "es": "Sí. La estructura se apoya sobre células de carga y el conjunto saco, soporte y dosificador se pesa de forma continua para calcular el caudal real por diferencia. Es imprescindible que las conexiones con elementos fijos sean flexibles y de baja rigidez, que no haya contactos mecánicos que alteren la medida y que el sistema de masaje o vibración esté aislado o se desactive durante la lectura. Se debe calibrar con el saco montado. La precisión típica alcanza ±0,5 % del caudal en condiciones estables, según producto y resolución de las células.",
+        "en": "Yes. The structure rests on load cells and the bag, support and feeder assembly is weighed continuously to calculate actual flow by difference. Connections to fixed elements must be flexible and low in stiffness, no mechanical contacts may disturb the measurement, and the massage or vibration system must be isolated or disabled during reading. Calibration is done with the bag mounted. Typical accuracy reaches ±0.5 % of flow rate under stable conditions, depending on product and load cell resolution."
+      }
+    },
+    {
+      "question": {
+        "es": "¿Con qué frecuencia debe inspeccionarse un soporte big bag?",
+        "en": "How often should a big bag support be inspected?"
+      },
+      "answer": {
+        "es": "Se recomienda una comprobación visual antes de cada turno (ganchos, asas, deformaciones, anclajes) y una inspección detallada trimestral que incluya soldaduras, par de apriete de uniones, desgaste de pasadores y ganchos, y estado del recubrimiento. En soportes con vibración o uso intensivo, la revisión de tornillería debe ser mensual. Los polipastos se verifican según su manual y la normativa de elevación vigente. Cualquier deformación permanente, fisura en soldadura o gancho desgastado obliga a retirar el soporte de servicio hasta su reparación. Registre cada inspección.",
+        "en": "A visual check before each shift is recommended (hooks, loops, deformation, anchors), plus a detailed quarterly inspection covering welds, joint tightening torque, wear of pins and hooks, and coating condition. On supports with vibration or intensive use, bolt checks should be monthly. Hoists are verified according to their manual and current lifting regulations. Any permanent deformation, weld crack or worn hook requires taking the support out of service until repaired. Record every inspection."
+      }
+    }
+  ],
+  "tags": {
+    "es": [
+      "soporte big bag",
+      "big bag industrial",
+      "porta big bag",
+      "estación de descarga",
+      "FIBC",
+      "manipulación de sólidos a granel",
+      "elevación y transporte"
+    ],
+    "en": [
+      "big bag support",
+      "industrial big bag",
+      "big bag frame",
+      "discharge station",
+      "FIBC",
+      "bulk solids handling",
+      "lifting and transport"
+    ]
+  }
+}
